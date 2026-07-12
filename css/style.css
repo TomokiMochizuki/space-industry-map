@@ -58,11 +58,16 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 12px 22px;
+  gap: 10px 16px;
+  padding: 10px 22px;
   background: var(--bg-panel);
   border-bottom: 1px solid var(--line);
   flex-wrap: wrap;
+}
+
+.site-header .header-title {
+  min-width: 0;
+  flex-shrink: 1;
 }
 
 .eyebrow {
@@ -88,22 +93,25 @@ body {
 
 .region-nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 2px;
   background: var(--bg-inset);
   border: 1px solid var(--line);
   border-radius: 10px;
   padding: 3px;
+  max-width: 100%;
 }
 
 .nav-link {
-  padding: 6px 16px;
+  padding: 6px 12px;
   border-radius: 7px;
   text-decoration: none;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: var(--ink-2);
   line-height: 1;
   display: flex;
   align-items: center;
+  white-space: nowrap;
 }
 
 .nav-link:hover { color: var(--ink); background: var(--bg-hover); }
