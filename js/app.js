@@ -1,0 +1,507 @@
+/* ==========================================================================
+   宇宙スタートアップ相関図 — アプリ本体
+   window.GRAPH_DATA（js/data.js）と <body data-region> を読み、
+   D3 force simulation でインタラクティブなネットワーク図を描画する。
+   ========================================================================== */
+
+(function () {
+  'use strict';
+
+  // ---------- 大分類の定義 ----------
+
+  const SECTORS = {
+    'launch':            { label: '打上げ・宇宙輸送', color: 'var(--sector-launch)' },
+    'satellite':         { label: '衛星開発・製造', color: 'var(--sector-satellite)' },
+    'earth-observation': { label: '地球観測・データ解析', color: 'var(--sector-earth-observation)' },
+    'debris':            { label: '軌道上サービス・デブリ除去', color: 'var(--sector-debris)' },
+    'exploration':       { label: '探査・有人・ステーション', color: 'var(--sector-exploration)' },
+    'manufacturing':     { label: '部品・コンポーネント製造', color: 'var(--sector-manufacturing)' },
+    'ground':            { label: '通信・地上インフラ', color: 'var(--sector-ground)' },
+    'services':          { label: 'その他サービス', color: 'var(--sector-services)' },
+  };
+
+  const KINDS = {
+    'startup':     { label: 'スタートアップ', shape: 'circle' },
+    'corporation': { label: '大手企業', shape: 'square' },
+    'agency':      { label: '宇宙機関', shape: 'star' },
+    'government':  { label: '政府・公的機関', shape: 'cross' },
+    'university':  { label: '大学・研究機関', shape: 'triangle' },
+    'vc':          { label: '投資家・VC', shape: 'diamond' },
+  };
+
+  const LINK_TYPES = {
+    'investment':      { label: '出資', dash: null },
+    'partnership':     { label: '提携・共同開発', dash: '6 4' },
+    'customer':        { label: '顧客・契約', dash: '2 3' },
+    'launch-contract': { label: '打上げ契約', dash: '10 4' },
+    'grant':           { label: '公的プログラム・助成', dash: '6 3 2 3' },
+    'spinoff':         { label: 'スピンオフ・出自', dash: '1 4' },
+  };
+
+  const REGIONS = {
+    'japan':  { label: '日本' },
+    'usa':    { label: 'アメリカ' },
+    'africa': { label: 'アフリカ' },
+    'other':  { label: '欧州・その他' },
+  };
+
+  const SHAPE_SYMBOLS = {
+    circle:   d3.symbolCircle,
+    square:   d3.symbolSquare,
+    star:     d3.symbolStar,
+    cross:    d3.symbolCross,
+    triangle: d3.symbolTriangle,
+    diamond:  d3.symbolDiamond,
+  };
+
+  const MAJOR_LABEL_DEGREE = 5;
+
+  // ---------- データ読み込み・整形 ----------
+
+  const rawData = window.GRAPH_DATA;
+  if (!rawData || !Array.isArray(rawData.nodes) || !Array.isArray(rawData.links)) {
+    document.querySelector('.graph-area').insertAdjacentHTML(
+      'afterbegin',
+      '<p style="padding:24px;color:var(--ink-2)">データ（js/data.js）が読み込めませんでした。</p>'
+    );
+    return;
+  }
+
+  const pageRegion = document.body.dataset.region || 'all';
+
+  function buildPageData() {
+    const nodeById = new Map(rawData.nodes.map((n) => [n.id, n]));
+    const validLinks = rawData.links.filter(
+      (l) => nodeById.has(l.source) && nodeById.has(l.target)
+    );
+
+    if (pageRegion === 'all') {
+      return { nodes: rawData.nodes.slice(), links: validLinks.slice() };
+    }
+
+    // 地域ページ: その地域のノード + それらと直接つながる域外ノード
+    const inRegion = new Set(
+      rawData.nodes.filter((n) => n.region === pageRegion).map((n) => n.id)
+    );
+    const keep = new Set(inRegion);
+    validLinks.forEach((l) => {
+      if (inRegion.has(l.source)) keep.add(l.target);
+      if (inRegion.has(l.target)) keep.add(l.source);
+    });
+    const nodes = rawData.nodes.filter((n) => keep.has(n.id));
+    const links = validLinks.filter(
+      (l) => inRegion.has(l.source) || inRegion.has(l.target)
+    );
+    return { nodes, links };
+  }
+
+  const pageData = buildPageData();
+
+  // 次数（接続数）を数えてノードサイズ・ラベル強調に使う
+  const degree = new Map();
+  pageData.links.forEach((l) => {
+    degree.set(l.source, (degree.get(l.source) || 0) + 1);
+    degree.set(l.target, (degree.get(l.target) || 0) + 1);
+  });
+
+  // ---------- フィルタ状態（イミュータブルに更新） ----------
+
+  let filterState = createDefaultFilterState();
+
+  function createDefaultFilterState() {
+    return {
+      regions: new Set(Object.keys(REGIONS)),
+      sectors: new Set(Object.keys(SECTORS)),
+      kinds: new Set(Object.keys(KINDS)),
+      linkTypes: new Set(Object.keys(LINK_TYPES)),
+    };
+  }
+
+  function updateFilter(group, key, isOn) {
+    const next = new Set(filterState[group]);
+    if (isOn) next.add(key); else next.delete(key);
+    filterState = { ...filterState, [group]: next };
+    applyFilters();
+  }
+
+  function regionKey(n) {
+    return REGIONS[n.region] ? n.region : 'other';
+  }
+
+  function nodeVisible(n) {
+    if (!filterState.regions.has(regionKey(n))) return false;
+    if (!filterState.kinds.has(n.kind)) return false;
+    if (n.kind === 'startup' && n.sector && !filterState.sectors.has(n.sector)) return false;
+    return true;
+  }
+
+  // ---------- フィルタUIの生成 ----------
+
+  function countNodesBy(fn) {
+    const counts = {};
+    pageData.nodes.forEach((n) => {
+      const k = fn(n);
+      if (k) counts[k] = (counts[k] || 0) + 1;
+    });
+    return counts;
+  }
+
+  function renderFilterGroup(containerId, defs, group, counts, swatchHtmlFn) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    Object.entries(defs).forEach(([key, def]) => {
+      if (!counts[key]) return; // このページに存在しない分類は表示しない
+      const label = document.createElement('label');
+      label.className = 'filter-item';
+      label.innerHTML =
+        `<input type="checkbox" checked data-group="${group}" data-key="${key}">` +
+        (swatchHtmlFn ? swatchHtmlFn(key, def) : '') +
+        `<span>${def.label}</span><span class="count">${counts[key]}</span>`;
+      container.appendChild(label);
+    });
+    container.addEventListener('change', (e) => {
+      const input = e.target;
+      if (input.dataset && input.dataset.group === group) {
+        updateFilter(group, input.dataset.key, input.checked);
+      }
+    });
+  }
+
+  const sectorCounts = countNodesBy((n) => (n.kind === 'startup' ? n.sector : null));
+  const kindCounts = countNodesBy((n) => n.kind);
+  const regionCounts = countNodesBy(regionKey);
+  const linkTypeCounts = {};
+  pageData.links.forEach((l) => {
+    linkTypeCounts[l.type] = (linkTypeCounts[l.type] || 0) + 1;
+  });
+
+  renderFilterGroup('region-filters', REGIONS, 'regions', regionCounts, null);
+  renderFilterGroup('sector-filters', SECTORS, 'sectors', sectorCounts,
+    (key, def) => `<span class="swatch" style="background:${def.color};color:${def.color}"></span>`);
+  renderFilterGroup('kind-filters', KINDS, 'kinds', kindCounts,
+    (key, def) => `<span class="swatch shape-${def.shape}" style="background:var(--kind-neutral)"></span>`);
+  renderFilterGroup('link-filters', LINK_TYPES, 'linkTypes', linkTypeCounts,
+    (key, def) => `<span class="link-sample${def.dash ? ' dashed' : ''}"></span>`);
+
+  // ---------- 統計 ----------
+
+  (function renderStats() {
+    const el = document.getElementById('stats');
+    if (!el) return;
+    const startups = pageData.nodes.filter((n) => n.kind === 'startup').length;
+    el.innerHTML =
+      `スタートアップ <strong>${startups}</strong> 社<br>` +
+      `掲載組織 <strong>${pageData.nodes.length}</strong><br>` +
+      `関係（線） <strong>${pageData.links.length}</strong> 本`;
+  })();
+
+  // ---------- SVG・シミュレーション ----------
+
+  const svg = d3.select('#graph');
+  const graphArea = document.querySelector('.graph-area');
+  const width = graphArea.clientWidth;
+  const height = graphArea.clientHeight;
+  svg.attr('viewBox', [0, 0, width, height]);
+
+  const rootGroup = svg.append('g');
+
+  const zoom = d3.zoom()
+    .scaleExtent([0.2, 5])
+    .on('zoom', (event) => rootGroup.attr('transform', event.transform));
+  svg.call(zoom);
+
+  // d3.forceLink は source/target をオブジェクト参照へ置換するため複製を渡す
+  const simNodes = pageData.nodes.map((n) => ({ ...n }));
+  const simLinks = pageData.links.map((l) => ({ ...l }));
+
+  function nodeRadius(n) {
+    const d = degree.get(n.id) || 0;
+    return 6 + Math.min(10, Math.sqrt(d) * 2.2);
+  }
+
+  function nodeColor(n) {
+    if (n.kind === 'startup' && SECTORS[n.sector]) return SECTORS[n.sector].color;
+    if (n.kind === 'agency' || n.kind === 'government') return 'var(--kind-agency)';
+    return 'var(--kind-neutral)';
+  }
+
+  // CSS変数をSVGの drop-shadow で使うために実値へ解決する
+  function resolveColor(cssValue) {
+    if (!cssValue.startsWith('var(')) return cssValue;
+    const name = cssValue.slice(4, -1).trim();
+    return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  }
+
+  function nodeSymbolPath(n) {
+    const shape = (KINDS[n.kind] || KINDS.startup).shape;
+    const r = nodeRadius(n);
+    return d3.symbol().type(SHAPE_SYMBOLS[shape]).size(r * r * Math.PI)();
+  }
+
+  const simulation = d3.forceSimulation(simNodes)
+    .force('link', d3.forceLink(simLinks).id((d) => d.id).distance(90).strength(0.35))
+    .force('charge', d3.forceManyBody().strength(-280))
+    .force('center', d3.forceCenter(width / 2, height / 2))
+    .force('x', d3.forceX(width / 2).strength(0.05))
+    .force('y', d3.forceY(height / 2).strength(0.07))
+    .force('collide', d3.forceCollide().radius((d) => nodeRadius(d) + 16));
+
+  const linkSel = rootGroup.append('g')
+    .selectAll('line')
+    .data(simLinks)
+    .join('line')
+    .attr('class', 'link-line')
+    .attr('stroke-dasharray', (d) => (LINK_TYPES[d.type] || {}).dash || null);
+
+  const nodeSel = rootGroup.append('g')
+    .selectAll('path')
+    .data(simNodes)
+    .join('path')
+    .attr('class', 'node-shape')
+    .attr('d', nodeSymbolPath)
+    .attr('fill', nodeColor)
+    .style('filter', (d) =>
+      d.kind === 'startup' ? `drop-shadow(0 0 6px ${resolveColor(nodeColor(d))})` : null)
+    .call(d3.drag()
+      .on('start', onDragStart)
+      .on('drag', onDrag)
+      .on('end', onDragEnd));
+
+  const labelSel = rootGroup.append('g')
+    .selectAll('text')
+    .data(simNodes)
+    .join('text')
+    .attr('class', (d) =>
+      'node-label' + ((degree.get(d.id) || 0) >= MAJOR_LABEL_DEGREE ? ' major' : ''))
+    .attr('text-anchor', 'middle')
+    .text((d) => d.name);
+
+  simulation.on('tick', () => {
+    linkSel
+      .attr('x1', (d) => d.source.x)
+      .attr('y1', (d) => d.source.y)
+      .attr('x2', (d) => d.target.x)
+      .attr('y2', (d) => d.target.y);
+    nodeSel.attr('transform', (d) => `translate(${d.x},${d.y})`);
+    labelSel
+      .attr('x', (d) => d.x)
+      .attr('y', (d) => d.y + nodeRadius(d) + 12);
+  });
+
+  function onDragStart(event, d) {
+    if (!event.active) simulation.alphaTarget(0.25).restart();
+    d.fx = d.x;
+    d.fy = d.y;
+  }
+
+  function onDrag(event, d) {
+    d.fx = event.x;
+    d.fy = event.y;
+  }
+
+  function onDragEnd(event, d) {
+    if (!event.active) simulation.alphaTarget(0);
+    d.fx = null;
+    d.fy = null;
+  }
+
+  // ---------- フィルタ適用 ----------
+
+  function linkVisible(l) {
+    if (!filterState.linkTypes.has(l.type)) return false;
+    return nodeVisible(l.source) && nodeVisible(l.target);
+  }
+
+  function applyFilters() {
+    nodeSel.attr('display', (d) => (nodeVisible(d) ? null : 'none'));
+    labelSel.attr('display', (d) => (nodeVisible(d) ? null : 'none'));
+    linkSel.attr('display', (d) => (linkVisible(d) ? null : 'none'));
+  }
+
+  // ---------- ハイライト（ホバー・選択） ----------
+
+  const neighborIds = new Map();
+  pageData.links.forEach((l) => {
+    if (!neighborIds.has(l.source)) neighborIds.set(l.source, new Set());
+    if (!neighborIds.has(l.target)) neighborIds.set(l.target, new Set());
+    neighborIds.get(l.source).add(l.target);
+    neighborIds.get(l.target).add(l.source);
+  });
+
+  let selectedId = null;
+
+  function focusNode(id) {
+    const neighbors = neighborIds.get(id) || new Set();
+    nodeSel.classed('dimmed', (d) => d.id !== id && !neighbors.has(d.id));
+    labelSel.classed('dimmed', (d) => d.id !== id && !neighbors.has(d.id));
+    linkSel
+      .classed('dimmed', (d) => d.source.id !== id && d.target.id !== id)
+      .classed('highlighted', (d) => d.source.id === id || d.target.id === id);
+    nodeSel.classed('selected', (d) => d.id === id);
+  }
+
+  function clearFocus() {
+    nodeSel.classed('dimmed', false).classed('selected', false);
+    labelSel.classed('dimmed', false);
+    linkSel.classed('dimmed', false).classed('highlighted', false);
+  }
+
+  // ---------- ツールチップ ----------
+
+  const tooltip = document.getElementById('tooltip');
+
+  function showTooltip(event, d) {
+    const sector = d.kind === 'startup' && SECTORS[d.sector]
+      ? SECTORS[d.sector].label
+      : (KINDS[d.kind] || {}).label || '';
+    const region = (REGIONS[regionKey(d)] || {}).label || '';
+    tooltip.innerHTML =
+      `<div class="tt-name">${escapeHtml(d.name)}</div>` +
+      `<div class="tt-sub">${[sector, region, d.hq].filter(Boolean).map(escapeHtml).join(' / ')}</div>`;
+    tooltip.hidden = false;
+    const rect = graphArea.getBoundingClientRect();
+    const x = Math.min(event.clientX - rect.left + 14, rect.width - 290);
+    const y = Math.min(event.clientY - rect.top + 10, rect.height - 80);
+    tooltip.style.left = `${x}px`;
+    tooltip.style.top = `${y}px`;
+  }
+
+  function hideTooltip() { tooltip.hidden = true; }
+
+  nodeSel
+    .on('mouseenter', (event, d) => {
+      showTooltip(event, d);
+      if (!selectedId) focusNode(d.id);
+    })
+    .on('mousemove', (event, d) => showTooltip(event, d))
+    .on('mouseleave', () => {
+      hideTooltip();
+      if (!selectedId) clearFocus();
+      else focusNode(selectedId);
+    })
+    .on('click', (event, d) => {
+      event.stopPropagation();
+      selectNode(d.id);
+    });
+
+  svg.on('click', () => deselect());
+
+  // ---------- 詳細パネル ----------
+
+  const detailPanel = document.getElementById('detail-panel');
+  const detailContent = document.getElementById('detail-content');
+  document.getElementById('detail-close').addEventListener('click', deselect);
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+    }[c]));
+  }
+
+  function nodeRelations(id) {
+    return pageData.links.filter((l) => l.source === id || l.target === id);
+  }
+
+  function selectNode(id) {
+    const n = pageData.nodes.find((x) => x.id === id);
+    if (!n) return;
+    selectedId = id;
+    focusNode(id);
+
+    const sectorDef = n.kind === 'startup' ? SECTORS[n.sector] : null;
+    const badges =
+      (sectorDef
+        ? `<span class="detail-badge" style="background:${sectorDef.color}">${sectorDef.label}</span>`
+        : `<span class="detail-badge outline">${escapeHtml((KINDS[n.kind] || {}).label || n.kind)}</span>`) +
+      `<span class="detail-badge outline">${(REGIONS[regionKey(n)] || {}).label}</span>`;
+
+    const metaRows = [
+      ['設立', n.founded],
+      ['本拠地', n.hq],
+      ['出自', n.origin],
+      ['累計調達', n.funding],
+      ['上場', n.listed],
+    ].filter(([, v]) => v != null && v !== '');
+
+    const meta = metaRows.length
+      ? `<dl class="detail-meta">${metaRows.map(([k, v]) =>
+          `<dt>${k}</dt><dd>${escapeHtml(v)}</dd>`).join('')}</dl>`
+      : '';
+
+    const relations = nodeRelations(id)
+      .map((l) => {
+        const partnerId = l.source === id ? l.target : l.source;
+        const partner = pageData.nodes.find((x) => x.id === partnerId);
+        if (!partner) return '';
+        const typeLabel = (LINK_TYPES[l.type] || {}).label || l.type;
+        const year = l.year ? `（${l.year}年）` : '';
+        return `<div class="relation-item" data-node="${partner.id}">` +
+          `<div class="rel-partner">${escapeHtml(partner.name)}</div>` +
+          `<div class="rel-label">${escapeHtml(l.label || '')}${year}</div>` +
+          `<div class="rel-type">${escapeHtml(typeLabel)}</div></div>`;
+      })
+      .join('');
+
+    detailContent.innerHTML =
+      badges +
+      `<h3>${escapeHtml(n.name)}</h3>` +
+      (n.nameEn ? `<div class="detail-name-en">${escapeHtml(n.nameEn)}</div>` : '') +
+      (n.description ? `<p class="detail-desc">${escapeHtml(n.description)}</p>` : '') +
+      meta +
+      (relations
+        ? `<div class="detail-links"><h4>関係 (${nodeRelations(id).length})</h4>${relations}</div>`
+        : '');
+
+    detailPanel.hidden = false;
+
+    detailContent.querySelectorAll('.relation-item').forEach((el) => {
+      el.addEventListener('click', () => {
+        selectNode(el.dataset.node);
+        centerOnNode(el.dataset.node);
+      });
+    });
+  }
+
+  function deselect() {
+    selectedId = null;
+    detailPanel.hidden = true;
+    clearFocus();
+  }
+
+  // ---------- 検索 ----------
+
+  const searchBox = document.getElementById('search-box');
+  searchBox.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter') return;
+    const q = searchBox.value.trim().toLowerCase();
+    if (!q) return;
+    const hit = pageData.nodes.find((n) =>
+      n.name.toLowerCase().includes(q) ||
+      (n.nameEn || '').toLowerCase().includes(q));
+    if (hit) {
+      selectNode(hit.id);
+      centerOnNode(hit.id);
+    }
+  });
+
+  function centerOnNode(id) {
+    const n = simNodes.find((x) => x.id === id);
+    if (!n) return;
+    const scale = 1.2;
+    const t = d3.zoomIdentity
+      .translate(width / 2 - n.x * scale, height / 2 - n.y * scale)
+      .scale(scale);
+    svg.transition().duration(500).call(zoom.transform, t);
+  }
+
+  // ---------- リセット ----------
+
+  document.getElementById('reset-view').addEventListener('click', () => {
+    deselect();
+    searchBox.value = '';
+    svg.transition().duration(400).call(zoom.transform, d3.zoomIdentity);
+    document.querySelectorAll('.filter-item input').forEach((el) => { el.checked = true; });
+    filterState = createDefaultFilterState();
+    applyFilters();
+  });
+})();
