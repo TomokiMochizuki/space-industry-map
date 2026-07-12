@@ -42,6 +42,22 @@ window.GRAPH_DATA = {
     { id: 'space-quarters', name: 'Space Quarters', nameEn: 'Space Quarters', kind: 'startup', sector: 'manufacturing', region: 'japan', founded: 2023, hq: '東京都', origin: null, funding: null, listed: null, description: '電子ビーム溶接技術を用いた軌道上での大型構造物の建築（宇宙建築）を目指す。将来の宇宙ステーションや大型プラットフォームの軌道上製造技術を開発する。' },
     { id: 'space-power-technologies', name: 'Space Power Technologies', nameEn: 'Space Power Technologies', kind: 'startup', sector: 'manufacturing', region: 'japan', founded: 2019, hq: '京都府', origin: '京都大学発', funding: null, listed: null, description: 'マイクロ波無線給電技術を開発する京都大学発スタートアップ。将来の宇宙太陽光発電や衛星・月面機器への無線送電の実現を目指す。' },
     { id: 'dymon', name: 'ダイモン', nameEn: 'Dymon', kind: 'startup', sector: 'exploration', region: 'japan', founded: 2012, hq: '東京都', origin: null, funding: null, listed: null, description: '超小型・軽量の月面探査ローバー「YAOKI」を開発。498gの世界最小級ローバーで月面の縦孔・洞窟探査などを構想する。' },
+    { id: 'sagri', name: 'サグリ', nameEn: 'Sagri', kind: 'startup', sector: 'earth-observation', region: 'japan', founded: 2018, hq: '兵庫県', origin: '岐阜大学発', funding: '累計約12億円', listed: null, url: 'https://sagri.tokyo/', description: '衛星データとAIで農地を解析するアグリテック企業。耕作放棄地検出アプリ「ACTABA」や作付け調査「デタバ」を自治体・農業関係者に提供し、東南アジアにも展開する。' },
+    { id: 'marble-visions', name: 'Marble Visions', nameEn: 'Marble Visions', kind: 'startup', sector: 'earth-observation', region: 'japan', founded: 2024, hq: '東京都', origin: 'NTTデータ・パスコ・キヤノン電子の合弁', funding: '資本金10億円（50億円へ増資予定）', listed: null, url: 'https://marble-visions.com/jp/', description: 'NTTデータらが設立した衛星3D観測の新会社。高分解能光学衛星8機体制の構築を目指し、全世界デジタル3D地図「AW3D」を発展させたデジタルツイン事業を展開する。' },
+    { id: 'amanogi', name: '天の技', nameEn: 'Amanogi', kind: 'startup', sector: 'manufacturing', region: 'japan', founded: 2018, hq: '東京都', origin: '東京工業大学出身者が創業', funding: '約5,000万円', listed: null, url: 'https://amanogi.space/', description: '超小型衛星向けのスタートラッカー（恒星センサ）など姿勢制御部品を国産・低価格で開発する大田区のスタートアップ。衛星画像のAI解析サービスも手がける。' },
+    { id: 'space-cubics', name: 'Space Cubics', nameEn: 'Space Cubics', kind: 'startup', sector: 'manufacturing', region: 'japan', founded: 2018, hq: '北海道', origin: 'JAXA発ベンチャー', funding: null, listed: null, url: 'https://spacecubics.com/', description: '札幌拠点のJAXA発ベンチャー。ISSで培った信頼性設計技術をもとに、キューブサット向け宇宙用オンボードコンピュータ（OBC）の開発・販売を行う。' },
+    { id: 'space-entertainment-laboratory', name: 'スペースエンターテインメントラボラトリー', nameEn: 'Space Entertainment Laboratory', kind: 'startup', sector: 'manufacturing', region: 'japan', founded: 2014, hq: '福島県', origin: null, funding: null, listed: null, url: 'https://www.selab.jp/', description: '福島県南相馬市の航空宇宙スタートアップ。水上で自動離着水できる飛行艇型無人機「HAMADORI」シリーズを開発し、海洋観測や物流への活用を目指す。' },
+    { id: 'amulapo', name: 'amulapo', nameEn: 'amulapo', kind: 'startup', sector: 'services', region: 'japan', founded: 2020, hq: '東京都', origin: null, funding: null, listed: null, url: 'https://www.amulapo-inc.com/', description: 'XR・AI・ロボットを使った宇宙体験コンテンツを制作するスタートアップ。バーチャル宇宙飛行士選抜試験や、鳥取砂丘を月面に見立てたAR体験ツアーなどを展開する。' },
+    { id: 'yspace', name: 'Yspace', nameEn: 'Yspace', kind: 'startup', sector: 'services', region: 'japan', founded: 2018, hq: '東京都', origin: null, funding: null, listed: null, url: 'https://yspace.co.jp/', description: '「かぐや」やNASA LROのデータをもとに月面環境をVR空間に再現する「月面3D地図」を開発。月面探査シミュレーションや宇宙VR教育事業を行う。' },
+    { id: 'pd-aerospace', name: 'PDエアロスペース', nameEn: 'PD AeroSpace', kind: 'startup', sector: 'launch', region: 'japan', founded: 2007, hq: '愛知県', origin: null, funding: '累計約10億円', listed: null, url: 'https://pdas.co.jp/', description: 'ジェット燃焼とロケット燃焼を切り替えるパルスデトネーションエンジン搭載のスペースプレーンを開発。沖縄・下地島を拠点に宇宙旅行・宇宙輸送の実現を目指す。' },
+    { id: 'terra-space', name: 'テラスペース', nameEn: 'TERRA SPACE', kind: 'startup', sector: 'satellite', region: 'japan', founded: 2020, hq: '京都府', origin: '京都大学発', funding: null, listed: null, url: 'https://www.terraspace.jp/', description: '京都大学構内に本社を置く超小型衛星の開発ベンチャー。低価格・短納期の汎用衛星量産を目指し、醍醐寺と共同の「宇宙寺院」計画でも知られる。' },
+    { id: 'iddk', name: 'IDDK', nameEn: 'IDDK', kind: 'startup', sector: 'services', region: 'japan', founded: 2017, hq: '東京都', origin: '東芝からのスピンアウト', funding: '累計約5億円', listed: null, url: 'https://iddk.co.jp/', description: 'レンズを使わない半導体センサー型顕微観察技術「MID」を核に、人工衛星内で微生物・細胞培養を観察する民間宇宙バイオ実験プラットフォームの構築を進める。' },
+    { id: 'new-space-intelligence', name: 'New Space Intelligence', nameEn: 'New Space Intelligence', kind: 'startup', sector: 'earth-observation', region: 'japan', founded: 2021, hq: '山口県', origin: '山口大学発', funding: '約3,000万円', listed: null, url: 'https://www.newspaceint.com/', description: '山口県宇部市の衛星データ解析スタートアップ。複数衛星のデータを補正・統合する「Satellite Data Pipeline」をインフラ監視・防災・環境モニタリングに応用する。' },
+    { id: 'space-ntk', name: 'SPACE NTK', nameEn: 'Space NTK', kind: 'startup', sector: 'services', region: 'japan', founded: 2017, hq: '東京都', origin: null, funding: null, listed: null, url: 'https://space-ntk.com/', description: '遺骨やゆかりの品を人工衛星に載せて宇宙に送る「宇宙葬」を手がける。2022年にSpaceXのFalcon 9で世界初の宇宙散骨衛星「MAGOKORO号」を打ち上げた。' },
+    { id: 'where-penetrator', name: 'WHERE（旧Penetrator）', nameEn: 'WHERE Inc.', kind: 'startup', sector: 'earth-observation', region: 'japan', founded: 2022, hq: '東京都', origin: 'JAXA認定ベンチャー', funding: 'シリーズAで5.5億円', listed: null, url: 'https://pntwhere.com/', description: '衛星データとAIで開発余地のある土地・不動産をワンクリックで特定する不動産仕入れDX SaaS「WHERE」を提供。大手デベロッパーが顧客。' },
+    { id: 'towing', name: 'TOWING', nameEn: 'TOWING', kind: 'startup', sector: 'services', region: 'japan', founded: 2020, hq: '愛知県', origin: '名古屋大学発', funding: '累計約29.5億円', listed: null, url: 'https://towing.co.jp/', description: '高機能バイオ炭人工土壌「宙炭」で土づくりを約1か月に短縮する名古屋大学発アグリテック企業。月面基地での食料生産など宇宙農業の研究開発にも参画する。' },
+    { id: 'sorano-me', name: 'sorano me', nameEn: 'sorano me', kind: 'startup', sector: 'services', region: 'japan', founded: 2019, hq: '東京都', origin: '宇宙メディア「宙畑」出身メンバーらが創業', funding: null, listed: null, url: 'https://soranome.com/', description: '宇宙事業の伴走型支援と宇宙ビジネス人材基盤構築サービスを展開するスタートアップ。' },
+    { id: 'locationmind', name: 'LocationMind', nameEn: 'LocationMind', kind: 'startup', sector: 'services', region: 'japan', founded: 2019, hq: '東京都', origin: '東京大学発（柴崎研究室）', funding: '累計約67億円', listed: null, url: 'https://locationmind.com/', description: '位置情報AI×衛星インテリジェンス企業。人流解析や衛星測位信号の認証によるGNSSセキュリティサービスを提供する。' },
 
     // ================= アメリカのスタートアップ =================
     { id: 'spacex', name: 'スペースX', nameEn: 'SpaceX', kind: 'startup', sector: 'launch', region: 'usa', founded: 2002, hq: 'テキサス州スターベース', origin: 'イーロン・マスク氏創業', funding: '2026年6月のIPOで約860億ドル調達', listed: 'NASDAQ', description: 'ファルコン9/スターシップによる打上げとスターリンク衛星通信を展開する業界最大手。世界中のスタートアップの衛星・探査機を打ち上げるインフラでもある。' },
@@ -121,6 +137,9 @@ window.GRAPH_DATA = {
     { id: 'space-compass', name: 'Space Compass', nameEn: 'Space Compass', kind: 'corporation', sector: null, region: 'japan', founded: 2022, hq: '東京都', origin: 'NTTとスカパーJSATの合弁会社', funding: null, listed: null, url: 'https://space-compass.com', description: 'NTTとスカパーJSATが設立した宇宙統合コンピューティング・ネットワーク事業会社。静止軌道光データ中継など宇宙データセンター構想を推進し、宇宙戦略基金のデータ中継テーマ（支援規模235億円）に採択された。' },
     { id: 'nihon-leo-shachu', name: '日本低軌道社中', nameEn: 'Japan LEO Shachu', kind: 'startup', sector: 'exploration', region: 'japan', founded: 2023, hq: '東京都', origin: null, funding: null, listed: null, url: 'https://www.jls.co.jp', description: 'ポストISSの商業宇宙ステーション（低軌道モジュール）と物資補給システムの開発を目指す日本企業。宇宙戦略基金の低軌道モジュール・物資補給・船外利用の3テーマに採択されている。' },
     { id: 'space-cotan', name: 'SPACE COTAN', nameEn: 'SPACE COTAN', kind: 'corporation', sector: null, region: 'japan', founded: 2021, hq: '北海道', origin: null, funding: null, listed: null, url: 'https://hokkaidospaceport.com', description: '北海道大樹町の「北海道スペースポート（HOSPO）」を運営する宇宙港会社。宇宙戦略基金で高頻度打上げに対応する地上系基盤技術（上限105億円程度）に採択された。' },
+    { id: 'ntt-data', name: 'NTTデータ', nameEn: 'NTT DATA', kind: 'corporation', sector: null, region: 'japan', founded: 1988, hq: '東京都', origin: null, funding: null, listed: null, url: 'https://www.nttdata.com/global/ja/', description: 'ITサービス大手。全世界デジタル3D地図「AW3D」を展開し、衛星3D観測会社Marble Visionsを設立した。' },
+    { id: 'ana-holdings', name: 'ANAホールディングス', nameEn: 'ANA Holdings', kind: 'corporation', sector: null, region: 'japan', founded: 1952, hq: '東京都', origin: null, funding: null, listed: '東証プライム', url: 'https://www.ana.co.jp/group/', description: '航空大手。宇宙輸送・宇宙旅行分野への参入を見据えPDエアロスペースに出資する。' },
+    { id: 'toshiba', name: '東芝', nameEn: 'Toshiba', kind: 'corporation', sector: null, region: 'japan', founded: 1875, hq: '東京都', origin: null, funding: null, listed: null, url: 'https://www.global.toshiba/jp/top.html', description: '総合電機大手。半導体センサー型顕微観察技術のIDDKをスピンアウトさせ、出資・業務提携を行う。' },
 
     // ================= 大手企業（米国・その他） =================
     { id: 'northrop-grumman', name: 'ノースロップ・グラマン', nameEn: 'Northrop Grumman', kind: 'corporation', sector: null, region: 'usa', founded: 1994, hq: 'バージニア州フォールズチャーチ', origin: null, funding: null, listed: 'NYSE', description: '米防衛・宇宙大手。ISS補給船シグナスを運用し、ファイアフライへの出資・共同開発など新興企業との連携に積極的。' },
@@ -160,7 +179,8 @@ window.GRAPH_DATA = {
     { id: 'hokkaido-university', name: '北海道大学', nameEn: 'Hokkaido University', kind: 'university', sector: null, region: 'japan', founded: 1918, hq: '北海道', origin: null, funding: null, listed: null, description: 'ハイブリッドロケット推進の研究拠点。Letaraの創業母体となった。' },
     { id: 'tokyo-university-of-science', name: '東京理科大学', nameEn: 'Tokyo University of Science', kind: 'university', sector: null, region: 'japan', founded: 1881, hq: '東京都', origin: null, funding: null, listed: null, description: 'スペースコロニー研究などで知られ、SPACE WALKERの創業母体となった。' },
     { id: 'chiba-tech', name: '千葉工業大学', nameEn: 'Chiba Institute of Technology', kind: 'university', sector: null, region: 'japan', founded: 1942, hq: '千葉県', origin: null, funding: null, listed: null, description: '惑星探査研究センターなどを持ち、AstroXとロックーン方式ロケットを共同研究する。' },
-    { id: 'kyoto-university', name: '京都大学', nameEn: 'Kyoto University', kind: 'university', sector: null, region: 'japan', founded: 1897, hq: '京都府', origin: null, funding: null, listed: null, description: '宇宙太陽光発電・マイクロ波無線給電研究の拠点。Space Power Technologiesの創業母体となった。' },
+    { id: 'kyoto-university', name: '京都大学', nameEn: 'Kyoto University', kind: 'university', sector: null, region: 'japan', founded: 1897, hq: '京都府', origin: null, funding: null, listed: null, description: '宇宙太陽光発電・マイクロ波無線給電研究の拠点。Space Power Technologiesやテラスペースなどのベンチャーの創業母体となった。' },
+    { id: 'nagoya-university', name: '名古屋大学', nameEn: 'Nagoya University', kind: 'university', sector: null, region: 'japan', founded: 1939, hq: '愛知県', origin: null, funding: null, listed: null, url: 'https://www.nagoya-u.ac.jp', description: '航空宇宙工学の研究拠点。宇宙農業のTOWINGを輩出し、宇宙戦略基金の衛星編隊飛行技術にも採択されている。' },
     { id: 'stellenbosch-university', name: 'ステレンボッシュ大学', nameEn: 'Stellenbosch University', kind: 'university', sector: null, region: 'africa', founded: 1918, hq: '南アフリカ・ステレンボッシュ', origin: null, funding: null, listed: null, description: 'アフリカ有数の衛星工学研究拠点。キューブスペースなど南アフリカの宇宙スタートアップ集積の中核を担う。', url: 'https://www.sun.ac.za' },
 
     // ================= ヨーロッパのスタートアップ =================
@@ -372,6 +392,27 @@ window.GRAPH_DATA = {
     { source: 'jaxa', target: 'nihon-leo-shachu', type: 'grant', label: '宇宙戦略基金（低軌道モジュール・物資補給・船外利用）に採択', year: 2024 },
     { source: 'jaxa', target: 'space-cotan', type: 'grant', label: '宇宙戦略基金（将来輸送の地上系基盤技術・上限105億円程度）に採択', year: 2025 },
     { source: 'interstellar-technologies', target: 'space-cotan', type: 'partnership', label: '北海道大樹町の北海道スペースポート（HOSPO）を打上げ拠点として利用', year: null },
+
+    // ================= 日本: 追加スタートアップ =================
+    { source: 'global-brain', target: 'sagri', type: 'investment', label: 'シリーズAで約10億円を調達（SMBC-VC・島津製作所CVCらと）', year: 2024 },
+    { source: 'ntt-data', target: 'marble-visions', type: 'investment', label: 'NTTデータが60%出資し設立（パスコ30%・キヤノン電子10%）', year: 2024 },
+    { source: 'canon-electronics', target: 'marble-visions', type: 'investment', label: '設立時に10%出資', year: 2024 },
+    { source: 'jaxa', target: 'marble-visions', type: 'grant', label: '宇宙戦略基金「高分解能・高頻度光学衛星観測システム」に採択', year: 2024 },
+    { source: 'amanogi', target: 'science-tokyo', type: 'spinoff', label: '東京工業大学（現・東京科学大学）出身者が創業', year: 2018 },
+    { source: 'jaxa', target: 'amanogi', type: 'partnership', label: '革新的衛星技術実証2号機の実証テーマに選定・宇宙実証', year: 2021 },
+    { source: 'space-cubics', target: 'jaxa', type: 'spinoff', label: 'JAXA発ベンチャーとして設立、宇宙用OBCを共同検討', year: 2018 },
+    { source: 'jaxa', target: 'yspace', type: 'partnership', label: '月面スポーツVRハッカソンでJAXA賞受賞', year: 2019 },
+    { source: 'ana-holdings', target: 'pd-aerospace', type: 'investment', label: '宇宙輸送事業を見据えた資本提携・追加出資', year: 2016 },
+    { source: 'terra-space', target: 'kyoto-university', type: 'spinoff', label: '京都大学構内に本社を置く京大発ベンチャー', year: 2020 },
+    { source: 'terra-space', target: 'space-one', type: 'launch-contract', label: '衛星「TATARA-1」をカイロスロケット2号機で打上げ', year: 2024 },
+    { source: 'iddk', target: 'elevationspace', type: 'partnership', label: '宇宙バイオ実験環境「Micro Bio Space LAB」の共同開発', year: 2021 },
+    { source: 'toshiba', target: 'iddk', type: 'investment', label: '東芝スピンアウト企業へ出資・業務提携', year: 2020 },
+    { source: 'space-ntk', target: 'spacex', type: 'launch-contract', label: 'Falcon 9で宇宙葬衛星「MAGOKORO号」を打上げ', year: 2022 },
+    { source: 'sky-perfect-jsat', target: 'where-penetrator', type: 'investment', label: 'シリーズA（総額5.5億円）に宇宙フロンティアファンド等と参画', year: 2024 },
+    { source: 'towing', target: 'nagoya-university', type: 'spinoff', label: '名古屋大学発ベンチャーとして創業', year: 2020 },
+    { source: 'cao-space-policy', target: 'towing', type: 'grant', label: 'スターダストプログラム関連の月面農業研究開発に参画', year: null },
+    { source: 'jaxa', target: 'sorano-me', type: 'partnership', label: '衛星地球観測コンソーシアム（CONSEO）に参画', year: 2023 },
+    { source: 'locationmind', target: 'university-of-tokyo', type: 'spinoff', label: '東大空間情報科学研究センター柴崎研究室の技術を事業化', year: 2019 },
 
     // ================= 日米・国際: 打上げ・提携 =================
     { source: 'synspective', target: 'rocket-lab', type: 'launch-contract', label: 'StriX衛星計21機のElectron専用打上げ契約（2030年まで）', year: 2025 },

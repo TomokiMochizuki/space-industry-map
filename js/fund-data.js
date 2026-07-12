@@ -103,11 +103,11 @@ window.FUND_DATA = {
         ] },
         { title: '高精度衛星編隊飛行技術', phase: '第1期', ministry: '文部科学省', budget: '1件あたり上限15億円程度・最大3件', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme30/', adoptions: [
           { org: '東京大学', nodeId: 'university-of-tokyo', year: 2024, note: 'SEIRIOSによる超高精度編隊飛行衛星制御技術の獲得' },
-          { org: '名古屋大学', nodeId: null, year: 2024, note: '半永久的Software Defined編隊飛行と宇宙MIMO通信への展開' },
+          { org: '名古屋大学', nodeId: 'nagoya-university', year: 2024, note: '半永久的Software Defined編隊飛行と宇宙MIMO通信への展開' },
           { org: 'インターステラテクノロジズ', nodeId: 'interstellar-technologies', year: 2024, note: '超多数機の精密制御が可能な編隊飛行技術の構築' },
         ] },
         { title: '高分解能・高頻度な光学衛星観測システム', phase: '第1期', ministry: '文部科学省', budget: '1件あたり上限280億円程度', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme27/', adoptions: [
-          { org: 'Marble Visions', nodeId: null, year: 2024, note: '40cm級分解能の小型光学衛星システム構築と世界最高水準の3次元空間情報生成' },
+          { org: 'Marble Visions', nodeId: 'marble-visions', year: 2024, note: '40cm級分解能の小型光学衛星システム構築と世界最高水準の3次元空間情報生成' },
         ] },
         { title: '高出力レーザの宇宙適用による革新的衛星ライダー技術', phase: '第1期', ministry: '文部科学省', budget: '1件あたり上限25億円程度', sourceUrl: 'https://fund.jaxa.jp/techlist/theme9/', adoptions: [
           { org: '京都大学', nodeId: 'kyoto-university', year: 2024, note: 'フォトニック結晶レーザと固体結晶融合による革新的衛星ライダー技術の開発' },
@@ -176,7 +176,7 @@ window.FUND_DATA = {
           { org: 'Space Tech Accelerator', nodeId: null, year: 2026, note: 'アジア発サステナブル調達基盤構築' },
           { org: '住友林業', nodeId: null, year: 2026, note: '衛星観測と現地計測を相互補完する持続的泥炭地管理システム' },
           { org: '東京海上レジリエンス', nodeId: null, year: 2026, note: '保険と衛星ソリューションの一体提供による防災基盤強化' },
-          { org: 'Location Mind', nodeId: null, year: 2026, note: 'GNSSとイベント情報テキスト解析による臨時輸送需要予測' },
+          { org: 'Location Mind', nodeId: 'locationmind', year: 2026, note: 'GNSSとイベント情報テキスト解析による臨時輸送需要予測' },
           { org: 'リモート・センシング技術センター', nodeId: null, year: 2026, note: '高空間分解能地理空間基盤モデルの開発ほか（2件採択）' },
           { org: 'クロスユー', nodeId: null, year: 2026, note: '日本発の衛星データ利用共通基盤によるアフリカ社会課題解決手法の確立' },
           { org: 'デロイトトーマツスペースアンドセキュリティ', nodeId: null, year: 2026, note: '日豪・太平洋島嶼国における衛星事業プラットフォームの構築・推進' },
