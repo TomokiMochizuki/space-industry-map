@@ -89,7 +89,7 @@
     const entries = [['all', { label: allLabel }], ...Object.entries(defs)];
     container.innerHTML = entries.map(([key, def]) =>
       `<button type="button" class="dir-chip${filterState[stateKey] === key ? ' active' : ''}"
-        data-key="${key}">${def.label}</button>`).join('');
+        data-key="${key}">${lbl(def)}</button>`).join('');
     container.querySelectorAll('.dir-chip').forEach((btn) => {
       btn.addEventListener('click', () => setFilter({ [stateKey]: btn.dataset.key }));
     });
@@ -116,7 +116,7 @@
     if (filterState.query) {
       const q = normalizeForSearch(filterState.query);
       const haystack = normalizeForSearch(
-        [n.name, n.nameEn, n.description, n.hq, n.origin].filter(Boolean).join(' '));
+        [n.name, n.nameEn, n.description, n.descriptionEn, n.hq, n.origin].filter(Boolean).join(' '));
       if (!haystack.includes(q)) return false;
     }
     return true;
@@ -126,44 +126,48 @@
     const sectorDef = n.kind === 'startup' ? SECTORS[n.sector] : null;
     const accent = sectorDef ? `var(${sectorDef.cssVar})` : 'var(--kind-neutral)';
     const badge = sectorDef
-      ? `<span class="detail-badge" style="background:${accent}">${sectorDef.label}</span>`
-      : `<span class="detail-badge outline">${KINDS[n.kind].label}</span>`;
-    const regionBadge = `<span class="detail-badge outline">${REGIONS[regionKey(n)].label}</span>`;
+      ? `<span class="detail-badge" style="background:${accent}">${lbl(sectorDef)}</span>`
+      : `<span class="detail-badge outline">${lbl(KINDS[n.kind])}</span>`;
+    const regionBadge = `<span class="detail-badge outline">${lbl(REGIONS[regionKey(n)])}</span>`;
 
     const facts = [
-      n.founded ? `${n.founded}年設立` : null,
+      n.founded ? (EN ? `Founded ${n.founded}` : `${n.founded}年設立`) : null,
       n.hq || null,
-      n.funding ? `調達 ${n.funding}` : null,
-      n.listed ? `上場: ${n.listed}` : null,
+      n.funding ? (EN ? `Funding: ${n.funding}` : `調達 ${n.funding}`) : null,
+      n.listed ? (EN ? `Listed: ${n.listed}` : `上場: ${n.listed}`) : null,
     ].filter(Boolean).map(escapeHtml).join('　·　');
 
     const relCount = degree.get(n.id) || 0;
     const mapLink = relCount > 0
-      ? `<a class="dir-map-link" href="index.html#${encodeURIComponent(n.id)}">相関図で見る（関係 ${relCount}件）→</a>`
+      ? `<a class="dir-map-link" href="index.html#${encodeURIComponent(n.id)}">${T('d.map')}（${relCount}）→</a>`
       : '';
     const siteLink = n.url
-      ? `<a class="dir-map-link" href="${escapeHtml(n.url)}" target="_blank" rel="noopener noreferrer">公式サイト ↗</a>`
+      ? `<a class="dir-map-link" href="${escapeHtml(n.url)}" target="_blank" rel="noopener noreferrer">${T('d.site')}</a>`
       : '';
+
+    const mainName = EN ? (n.nameEn || n.name) : n.name;
+    const subName = EN ? n.name : (n.nameEn || '');
+    const desc = EN ? (n.descriptionEn || n.description) : n.description;
 
     return `<article class="company-card" style="--card-accent:${accent}">
       <div class="card-badges">${badge}${regionBadge}</div>
-      <h2 class="card-name">${escapeHtml(n.name)}</h2>
-      <div class="card-name-en">${escapeHtml(n.nameEn || '')}</div>
+      <h2 class="card-name">${escapeHtml(mainName)}</h2>
+      <div class="card-name-en">${escapeHtml(subName)}</div>
       ${facts ? `<div class="card-facts">${facts}</div>` : ''}
-      ${n.origin ? `<div class="card-origin">出自: ${escapeHtml(n.origin)}</div>` : ''}
-      <p class="card-desc">${escapeHtml(n.description || '')}</p>
+      ${n.origin ? `<div class="card-origin">${T('d.origin')}: ${escapeHtml(n.origin)}</div>` : ''}
+      <p class="card-desc">${escapeHtml(desc || '')}</p>
       <div class="card-links">${siteLink}${mapLink}</div>
     </article>`;
   }
 
   function render() {
-    renderChips('dir-region-filters', REGIONS, 'region', 'すべての地域');
-    renderChips('dir-kind-filters', KINDS, 'kind', 'すべての種類');
-    renderChips('dir-sector-filters', SECTORS, 'sector', 'すべての分野');
+    renderChips('dir-region-filters', REGIONS, 'region', T('dir.all.region'));
+    renderChips('dir-kind-filters', KINDS, 'kind', T('dir.all.kind'));
+    renderChips('dir-sector-filters', SECTORS, 'sector', T('dir.all.sector'));
 
     const visible = sortedNodes.filter(matches);
     document.getElementById('dir-grid').innerHTML = visible.map(cardHtml).join('');
-    document.getElementById('dir-count').textContent = `${visible.length} / ${sortedNodes.length} 組織`;
+    document.getElementById('dir-count').textContent = `${visible.length} / ${sortedNodes.length} ${T('dir.orgs')}`;
     document.getElementById('dir-empty').hidden = visible.length > 0;
   }
 

@@ -33,14 +33,14 @@
     const phaseClass = t.phase.includes('公募中') ? 'open' : '';
     const meta = [t.ministry, t.budget].filter(Boolean).map(escapeHtml).join('　·　');
     const source = t.sourceUrl
-      ? `<a class="fund-source-link" href="${escapeHtml(t.sourceUrl)}" target="_blank" rel="noopener noreferrer">出典 ↗</a>`
+      ? `<a class="fund-source-link" href="${escapeHtml(t.sourceUrl)}" target="_blank" rel="noopener noreferrer">${T('f.source')}</a>`
       : '';
     const adoptions = t.adoptions.length
       ? `<ul class="fund-adoptions">${t.adoptions.map((a) =>
           `<li><span class="fund-org">${orgHtml(a)}</span>` +
-          `<span class="fund-year">${a.year ? `（${a.year}年採択）` : ''}</span>` +
+          `<span class="fund-year">${a.year ? (EN ? ` (awarded ${a.year})` : `（${a.year}年採択）`) : ''}</span>` +
           `<span class="fund-note">${escapeHtml(a.note)}</span></li>`).join('')}</ul>`
-      : '<p class="fund-no-adoption">現在公募中（採択発表前）</p>';
+      : `<p class="fund-no-adoption">${T('f.noAdoption')}</p>`;
     return `<article class="fund-theme">
       <div class="fund-theme-head">
         <span class="fund-phase ${phaseClass}">${escapeHtml(t.phase)}</span>
@@ -56,14 +56,19 @@
     `<div class="fund-stat"><div class="fund-stat-value">${escapeHtml(s.value)}</div>` +
     `<div class="fund-stat-label">${escapeHtml(s.label)}</div></div>`).join('')}</div>`;
 
+  const enNote = EN
+    ? `<p class="fund-en-note">${escapeHtml(T('f.jaNote'))}</p>`
+    : '';
+
   const overviewHtml = `<section class="fund-section">
-    <h2>概要</h2>
+    <h2>${T('f.overview')}</h2>
+    ${enNote}
     ${statsHtml}
     <p>${escapeHtml(data.overview.purpose)}</p>
     <p>${escapeHtml(data.overview.total)}</p>
-    <h3>経緯</h3>
+    <h3>${T('f.history')}</h3>
     <p>${escapeHtml(data.overview.history)}</p>
-    <h3>実施体制</h3>
+    <h3>${T('f.scheme')}</h3>
     <p>${escapeHtml(data.overview.scheme)}</p>
     <div class="fund-scheme-flow">
       <span>内閣府<small>基本方針・全体調整</small></span><span class="arrow">→</span>
@@ -74,19 +79,19 @@
   </section>`;
 
   const fieldsHtml = data.fields.map((f) => `<section class="fund-section">
-    <h2>分野: ${escapeHtml(f.name)}<span class="fund-theme-count">${f.themes.length}テーマ</span></h2>
+    <h2>${T('f.field')}: ${escapeHtml(f.name)}<span class="fund-theme-count">${f.themes.length}${T('f.themes')}</span></h2>
     <p>${escapeHtml(f.description)}</p>
     <div class="fund-themes">${f.themes.map(themeHtml).join('')}</div>
   </section>`).join('');
 
   const recentHtml = `<section class="fund-section">
-    <h2>直近の動き</h2>
+    <h2>${T('f.recent')}</h2>
     <ol class="fund-timeline">${data.recent.map((r) =>
       `<li><span class="fund-date">${escapeHtml(r.date)}</span><span>${escapeHtml(r.text)}</span></li>`).join('')}</ol>
   </section>`;
 
   const sourcesHtml = `<section class="fund-section">
-    <h2>根拠資料</h2>
+    <h2>${T('f.sources')}</h2>
     <ul class="fund-sources">${data.sources.map((s) =>
       `<li><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.title)} ↗</a></li>`).join('')}</ul>
   </section>`;

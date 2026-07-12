@@ -15,49 +15,50 @@
   <header class="site-header">
     <div class="header-title">
       <div class="eyebrow">SPACE INDUSTRY MAP — JAPAN</div>
-      <h1>日本の宇宙開発</h1>
-      <p class="subtitle">日本のスタートアップを中心に、JAXA・省庁・大企業・大学・投資家、および直接関係する海外組織を表示</p>
+      <h1 data-i18n="title.japan">日本の宇宙開発</h1>
+      <p class="subtitle" data-i18n="sub.japan">日本のスタートアップを中心に、JAXA・省庁・大企業・大学・投資家、および直接関係する海外組織を表示</p>
     </div>
     <nav class="region-nav" aria-label="地域ページ">
-      <a href="index.html" class="nav-link">全体</a>
-      <a href="japan.html" class="nav-link active">日本</a>
-      <a href="usa.html" class="nav-link">アメリカ</a>
-      <a href="europe.html" class="nav-link">ヨーロッパ</a>
-      <a href="china.html" class="nav-link">中国</a>
-      <a href="africa.html" class="nav-link">アフリカ</a>
-      <a href="companies.html" class="nav-link">企業一覧</a>
-      <a href="fund.html" class="nav-link">宇宙戦略基金</a>
+      <a href="index.html" class="nav-link" data-i18n="nav.all">全体</a>
+      <a href="japan.html" class="nav-link active" data-i18n="nav.jp">日本</a>
+      <a href="usa.html" class="nav-link" data-i18n="nav.us">アメリカ</a>
+      <a href="europe.html" class="nav-link" data-i18n="nav.eu">ヨーロッパ</a>
+      <a href="china.html" class="nav-link" data-i18n="nav.cn">中国</a>
+      <a href="africa.html" class="nav-link" data-i18n="nav.af">アフリカ</a>
+      <a href="companies.html" class="nav-link" data-i18n="nav.dir">企業一覧</a>
+      <a href="fund.html" class="nav-link" data-i18n="nav.fund">宇宙戦略基金</a>
     </nav>
     <div class="header-controls">
-      <input type="search" id="search-box" placeholder="企業名で検索…" autocomplete="off" aria-label="企業名で検索">
-      <button id="reset-view" type="button" title="表示をリセット">リセット</button>
+      <input type="search" id="search-box" data-i18n-ph="search.ph" placeholder="企業名で検索…" autocomplete="off" aria-label="企業名で検索">
+      <button id="lang-toggle" type="button" class="lang-btn" aria-label="Language"></button>
+      <button id="reset-view" type="button" title="表示をリセット" data-i18n="reset">リセット</button>
     </div>
   </header>
 
   <div class="app-layout">
     <aside class="sidebar" id="sidebar">
       <details class="howto">
-        <summary>この図の見方</summary>
-        <p>丸いノードがスタートアップで、色は<strong>事業分野（大分類）</strong>を表します。■大手企業・★宇宙機関・✚政府・▲大学・◆投資家は形で区別しています。線は組織間の関係（出資・提携・契約など）で、ノードをクリックすると詳細が見られます。</p>
+        <summary data-i18n="howto.summary">この図の見方</summary>
+        <p data-i18n-html="howto.body">丸いノードがスタートアップで、色は<strong>事業分野（大分類）</strong>を表します。■大手企業・★宇宙機関・✚政府・▲大学・◆投資家は形で区別しています。線は組織間の関係（出資・提携・契約など）で、ノードをクリックすると詳細が見られます。</p>
       </details>
       <section class="filter-section">
-        <h2>地域</h2>
+        <h2 data-i18n="sb.region">地域</h2>
         <div id="region-filters" class="filter-list" role="group" aria-label="地域フィルタ"></div>
       </section>
       <section class="filter-section">
-        <h2>事業分野（大分類）</h2>
+        <h2 data-i18n="sb.sector">事業分野（大分類）</h2>
         <div id="sector-filters" class="filter-list" role="group" aria-label="分野フィルタ"></div>
       </section>
       <section class="filter-section">
-        <h2>組織の種類</h2>
+        <h2 data-i18n="sb.kind">組織の種類</h2>
         <div id="kind-filters" class="filter-list" role="group" aria-label="組織種別フィルタ"></div>
       </section>
       <section class="filter-section">
-        <h2>関係の種類</h2>
+        <h2 data-i18n="sb.link">関係の種類</h2>
         <div id="link-filters" class="filter-list" role="group" aria-label="関係種別フィルタ"></div>
       </section>
       <section class="stats-section">
-        <h2>統計</h2>
+        <h2 data-i18n="sb.stats">統計</h2>
         <div id="stats" class="stats-body"></div>
       </section>
     </aside>
@@ -65,7 +66,7 @@
     <main class="graph-area">
       <svg id="graph" role="img" aria-label="日本の宇宙スタートアップの相関図ネットワーク"></svg>
       <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
-      <div class="graph-hint">ドラッグで移動・スクロールで拡大縮小・ノードをクリックで詳細表示</div>
+      <div class="graph-hint" data-i18n="hint">ドラッグで移動・スクロールで拡大縮小・ノードをクリックで詳細表示</div>
     </main>
 
     <aside class="detail-panel" id="detail-panel" hidden>
@@ -75,9 +76,10 @@
   </div>
 
   <footer class="site-footer">
-    <p>データは公開情報をもとに作成（2026年時点の調査）。出資・提携情報は変動するため、正確な情報は各社の公式発表をご確認ください。</p>
+    <p data-i18n="footer.map">データは公開情報をもとに作成（2026年時点の調査）。出資・提携情報は変動するため、正確な情報は各社の公式発表をご確認ください。</p>
   </footer>
 
+  <script src="js/i18n.js"></script>
   <script src="js/data.js"></script>
   <script src="js/app.js"></script>
 </body>

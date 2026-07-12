@@ -141,7 +141,7 @@ input:focus-visible,
 
 #search-box::placeholder { color: var(--ink-3); }
 
-#reset-view {
+#reset-view, .lang-btn {
   padding: 7px 14px;
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -152,7 +152,13 @@ input:focus-visible,
   cursor: pointer;
 }
 
-#reset-view:hover { border-color: var(--line-strong); color: var(--ink); }
+#reset-view:hover, .lang-btn:hover { border-color: var(--line-strong); color: var(--ink); }
+
+.lang-btn {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+}
 
 /* ---------- レイアウト ---------- */
 

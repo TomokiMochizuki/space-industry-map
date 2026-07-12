@@ -14,19 +14,22 @@
   <header class="site-header">
     <div class="header-title">
       <div class="eyebrow">SPACE INDUSTRY MAP — SPACE STRATEGY FUND</div>
-      <h1>宇宙戦略基金</h1>
-      <p class="subtitle">JAXAに造成された総額1兆円規模の基金の現在地 — テーマ・採択企業・直近の動き（2026年7月時点）</p>
+      <h1 data-i18n="title.fund">宇宙戦略基金</h1>
+      <p class="subtitle" data-i18n="sub.fund">JAXAに造成された総額1兆円規模の基金の現在地 — テーマ・採択企業・直近の動き（2026年7月時点）</p>
     </div>
     <nav class="region-nav" aria-label="ページ">
-      <a href="index.html" class="nav-link">全体</a>
-      <a href="japan.html" class="nav-link">日本</a>
-      <a href="usa.html" class="nav-link">アメリカ</a>
-      <a href="europe.html" class="nav-link">ヨーロッパ</a>
-      <a href="china.html" class="nav-link">中国</a>
-      <a href="africa.html" class="nav-link">アフリカ</a>
-      <a href="companies.html" class="nav-link">企業一覧</a>
-      <a href="fund.html" class="nav-link active">宇宙戦略基金</a>
+      <a href="index.html" class="nav-link" data-i18n="nav.all">全体</a>
+      <a href="japan.html" class="nav-link" data-i18n="nav.jp">日本</a>
+      <a href="usa.html" class="nav-link" data-i18n="nav.us">アメリカ</a>
+      <a href="europe.html" class="nav-link" data-i18n="nav.eu">ヨーロッパ</a>
+      <a href="china.html" class="nav-link" data-i18n="nav.cn">中国</a>
+      <a href="africa.html" class="nav-link" data-i18n="nav.af">アフリカ</a>
+      <a href="companies.html" class="nav-link" data-i18n="nav.dir">企業一覧</a>
+      <a href="fund.html" class="nav-link active" data-i18n="nav.fund">宇宙戦略基金</a>
     </nav>
+    <div class="header-controls">
+      <button id="lang-toggle" type="button" class="lang-btn" aria-label="Language"></button>
+    </div>
   </header>
 
   <main class="directory-main">
@@ -34,9 +37,10 @@
   </main>
 
   <footer class="site-footer">
-    <p>2026年7月時点の公開情報をもとに作成。最新の公募・採択状況はページ末尾の根拠資料（JAXA宇宙戦略基金公式サイト等）をご確認ください。</p>
+    <p data-i18n="footer.fund">2026年7月時点の公開情報をもとに作成。最新の公募・採択状況はページ末尾の根拠資料（JAXA宇宙戦略基金公式サイト等）をご確認ください。</p>
   </footer>
 
+  <script src="js/i18n.js"></script>
   <script src="js/data.js"></script>
   <script src="js/fund-data.js"></script>
   <script src="js/fund.js"></script>

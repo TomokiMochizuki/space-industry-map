@@ -7,44 +7,62 @@
 (function () {
   'use strict';
 
+  // ---------- 言語 ----------
+
+  const LANG = (window.I18N && window.I18N.lang) || 'ja';
+  const T = window.I18N ? window.I18N.t : (k) => k;
+  const EN = LANG === 'en';
+
+  function lbl(def) {
+    return EN && def.labelEn ? def.labelEn : def.label;
+  }
+
+  function displayName(n) {
+    return EN ? (n.nameEn || n.name) : n.name;
+  }
+
+  function displayDesc(n) {
+    return EN ? (n.descriptionEn || n.description) : n.description;
+  }
+
   // ---------- 大分類の定義 ----------
 
   const SECTORS = {
-    'launch':            { label: '打上げ・宇宙輸送', color: 'var(--sector-launch)' },
-    'satellite':         { label: '衛星開発・製造', color: 'var(--sector-satellite)' },
-    'earth-observation': { label: '地球観測・データ解析', color: 'var(--sector-earth-observation)' },
-    'debris':            { label: '軌道上サービス・デブリ除去', color: 'var(--sector-debris)' },
-    'exploration':       { label: '探査・有人・ステーション', color: 'var(--sector-exploration)' },
-    'manufacturing':     { label: '部品・コンポーネント製造', color: 'var(--sector-manufacturing)' },
-    'ground':            { label: '通信・地上インフラ', color: 'var(--sector-ground)' },
-    'services':          { label: 'その他サービス', color: 'var(--sector-services)' },
+    'launch':            { label: '打上げ・宇宙輸送', labelEn: 'Launch & Transportation', color: 'var(--sector-launch)' },
+    'satellite':         { label: '衛星開発・製造', labelEn: 'Satellite Development', color: 'var(--sector-satellite)' },
+    'earth-observation': { label: '地球観測・データ解析', labelEn: 'Earth Observation & Data', color: 'var(--sector-earth-observation)' },
+    'debris':            { label: '軌道上サービス・デブリ除去', labelEn: 'On-orbit Services & Debris', color: 'var(--sector-debris)' },
+    'exploration':       { label: '探査・有人・ステーション', labelEn: 'Exploration, Human & Stations', color: 'var(--sector-exploration)' },
+    'manufacturing':     { label: '部品・コンポーネント製造', labelEn: 'Components & Manufacturing', color: 'var(--sector-manufacturing)' },
+    'ground':            { label: '通信・地上インフラ', labelEn: 'Comms & Ground Infrastructure', color: 'var(--sector-ground)' },
+    'services':          { label: 'その他サービス', labelEn: 'Other Services', color: 'var(--sector-services)' },
   };
 
   const KINDS = {
-    'startup':     { label: 'スタートアップ', shape: 'circle' },
-    'corporation': { label: '大手企業', shape: 'square' },
-    'agency':      { label: '宇宙機関', shape: 'star' },
-    'government':  { label: '政府・公的機関', shape: 'cross' },
-    'university':  { label: '大学・研究機関', shape: 'triangle' },
-    'vc':          { label: '投資家・VC', shape: 'diamond' },
+    'startup':     { label: 'スタートアップ', labelEn: 'Startup', shape: 'circle' },
+    'corporation': { label: '大手企業', labelEn: 'Major Company', shape: 'square' },
+    'agency':      { label: '宇宙機関', labelEn: 'Space Agency', shape: 'star' },
+    'government':  { label: '政府・公的機関', labelEn: 'Government', shape: 'cross' },
+    'university':  { label: '大学・研究機関', labelEn: 'University & Research', shape: 'triangle' },
+    'vc':          { label: '投資家・VC', labelEn: 'Investor / VC', shape: 'diamond' },
   };
 
   const LINK_TYPES = {
-    'investment':      { label: '出資', dash: null },
-    'partnership':     { label: '提携・共同開発', dash: '6 4' },
-    'customer':        { label: '顧客・契約', dash: '2 3' },
-    'launch-contract': { label: '打上げ契約', dash: '10 4' },
-    'grant':           { label: '公的プログラム・助成', dash: '6 3 2 3' },
-    'spinoff':         { label: 'スピンオフ・出自', dash: '1 4' },
+    'investment':      { label: '出資', labelEn: 'Investment', dash: null },
+    'partnership':     { label: '提携・共同開発', labelEn: 'Partnership', dash: '6 4' },
+    'customer':        { label: '顧客・契約', labelEn: 'Customer & Contracts', dash: '2 3' },
+    'launch-contract': { label: '打上げ契約', labelEn: 'Launch Contract', dash: '10 4' },
+    'grant':           { label: '公的プログラム・助成', labelEn: 'Public Program & Grant', dash: '6 3 2 3' },
+    'spinoff':         { label: 'スピンオフ・出自', labelEn: 'Spin-off & Origin', dash: '1 4' },
   };
 
   const REGIONS = {
-    'japan':  { label: '日本' },
-    'usa':    { label: 'アメリカ' },
-    'europe': { label: 'ヨーロッパ' },
-    'china':  { label: '中国' },
-    'africa': { label: 'アフリカ' },
-    'other':  { label: 'その他' },
+    'japan':  { label: '日本', labelEn: 'Japan' },
+    'usa':    { label: 'アメリカ', labelEn: 'USA' },
+    'europe': { label: 'ヨーロッパ', labelEn: 'Europe' },
+    'china':  { label: '中国', labelEn: 'China' },
+    'africa': { label: 'アフリカ', labelEn: 'Africa' },
+    'other':  { label: 'その他', labelEn: 'Other' },
   };
 
   const SHAPE_SYMBOLS = {
@@ -158,7 +176,7 @@
       label.innerHTML =
         `<input type="checkbox" checked data-group="${group}" data-key="${key}">` +
         (swatchHtmlFn ? swatchHtmlFn(key, def) : '') +
-        `<span>${def.label}</span><span class="count">${counts[key]}</span>`;
+        `<span>${lbl(def)}</span><span class="count">${counts[key]}</span>`;
       container.appendChild(label);
     });
     container.addEventListener('change', (e) => {
@@ -191,10 +209,13 @@
     const el = document.getElementById('stats');
     if (!el) return;
     const startups = pageData.nodes.filter((n) => n.kind === 'startup').length;
-    el.innerHTML =
-      `スタートアップ <strong>${startups}</strong> 社<br>` +
-      `掲載組織 <strong>${pageData.nodes.length}</strong><br>` +
-      `関係（線） <strong>${pageData.links.length}</strong> 本`;
+    el.innerHTML = EN
+      ? `Startups <strong>${startups}</strong><br>` +
+        `Organizations <strong>${pageData.nodes.length}</strong><br>` +
+        `Relationships <strong>${pageData.links.length}</strong>`
+      : `スタートアップ <strong>${startups}</strong> 社<br>` +
+        `掲載組織 <strong>${pageData.nodes.length}</strong><br>` +
+        `関係（線） <strong>${pageData.links.length}</strong> 本`;
   })();
 
   // ---------- SVG・シミュレーション ----------
@@ -276,7 +297,7 @@
     .attr('class', (d) =>
       'node-label' + ((degree.get(d.id) || 0) >= MAJOR_LABEL_DEGREE ? ' major' : ''))
     .attr('text-anchor', 'middle')
-    .text((d) => d.name);
+    .text((d) => displayName(d));
 
   simulation.on('tick', () => {
     linkSel
@@ -354,11 +375,11 @@
 
   function showTooltip(event, d) {
     const sector = d.kind === 'startup' && SECTORS[d.sector]
-      ? SECTORS[d.sector].label
-      : (KINDS[d.kind] || {}).label || '';
-    const region = (REGIONS[regionKey(d)] || {}).label || '';
+      ? lbl(SECTORS[d.sector])
+      : lbl(KINDS[d.kind] || {}) || '';
+    const region = lbl(REGIONS[regionKey(d)] || {}) || '';
     tooltip.innerHTML =
-      `<div class="tt-name">${escapeHtml(d.name)}</div>` +
+      `<div class="tt-name">${escapeHtml(displayName(d))}</div>` +
       `<div class="tt-sub">${[sector, region, d.hq].filter(Boolean).map(escapeHtml).join(' / ')}</div>`;
     tooltip.hidden = false;
     const rect = graphArea.getBoundingClientRect();
@@ -413,16 +434,16 @@
     const sectorDef = n.kind === 'startup' ? SECTORS[n.sector] : null;
     const badges =
       (sectorDef
-        ? `<span class="detail-badge" style="background:${sectorDef.color}">${sectorDef.label}</span>`
-        : `<span class="detail-badge outline">${escapeHtml((KINDS[n.kind] || {}).label || n.kind)}</span>`) +
-      `<span class="detail-badge outline">${(REGIONS[regionKey(n)] || {}).label}</span>`;
+        ? `<span class="detail-badge" style="background:${sectorDef.color}">${lbl(sectorDef)}</span>`
+        : `<span class="detail-badge outline">${escapeHtml(lbl(KINDS[n.kind] || {}) || n.kind)}</span>`) +
+      `<span class="detail-badge outline">${lbl(REGIONS[regionKey(n)] || {})}</span>`;
 
     const metaRows = [
-      ['設立', n.founded],
-      ['本拠地', n.hq],
-      ['出自', n.origin],
-      ['累計調達', n.funding],
-      ['上場', n.listed],
+      [T('d.founded'), n.founded],
+      [T('d.hq'), n.hq],
+      [T('d.origin'), n.origin],
+      [T('d.funding'), n.funding],
+      [T('d.listed'), n.listed],
     ].filter(([, v]) => v != null && v !== '');
 
     const meta = metaRows.length
@@ -435,28 +456,31 @@
         const partnerId = l.source === id ? l.target : l.source;
         const partner = pageData.nodes.find((x) => x.id === partnerId);
         if (!partner) return '';
-        const typeLabel = (LINK_TYPES[l.type] || {}).label || l.type;
-        const year = l.year ? `（${l.year}年）` : '';
+        const typeLabel = lbl(LINK_TYPES[l.type] || {}) || l.type;
+        const year = l.year ? (EN ? ` (${l.year})` : `（${l.year}年）`) : '';
         return `<div class="relation-item" data-node="${partner.id}">` +
-          `<div class="rel-partner">${escapeHtml(partner.name)}</div>` +
+          `<div class="rel-partner">${escapeHtml(displayName(partner))}</div>` +
           `<div class="rel-label">${escapeHtml(l.label || '')}${year}</div>` +
           `<div class="rel-type">${escapeHtml(typeLabel)}</div></div>`;
       })
       .join('');
 
     const siteLink = n.url
-      ? `<a class="detail-site-link" href="${escapeHtml(n.url)}" target="_blank" rel="noopener noreferrer">公式サイト ↗</a>`
+      ? `<a class="detail-site-link" href="${escapeHtml(n.url)}" target="_blank" rel="noopener noreferrer">${T('d.site')}</a>`
       : '';
+
+    const subName = EN ? n.name : n.nameEn;
+    const desc = displayDesc(n);
 
     detailContent.innerHTML =
       badges +
-      `<h3>${escapeHtml(n.name)}</h3>` +
-      (n.nameEn ? `<div class="detail-name-en">${escapeHtml(n.nameEn)}</div>` : '') +
+      `<h3>${escapeHtml(displayName(n))}</h3>` +
+      (subName ? `<div class="detail-name-en">${escapeHtml(subName)}</div>` : '') +
       siteLink +
-      (n.description ? `<p class="detail-desc">${escapeHtml(n.description)}</p>` : '') +
+      (desc ? `<p class="detail-desc">${escapeHtml(desc)}</p>` : '') +
       meta +
       (relations
-        ? `<div class="detail-links"><h4>関係 (${nodeRelations(id).length})</h4>${relations}</div>`
+        ? `<div class="detail-links"><h4>${T('d.rel')} (${nodeRelations(id).length})</h4>${relations}</div>`
         : '');
 
     detailPanel.hidden = false;
