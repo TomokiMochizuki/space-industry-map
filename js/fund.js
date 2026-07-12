@@ -7,6 +7,12 @@
 (function () {
   'use strict';
 
+  // ---------- 言語 ----------
+
+  const LANG = (window.I18N && window.I18N.lang) || 'ja';
+  const T = window.I18N ? window.I18N.t : (k) => k;
+  const EN = LANG === 'en';
+
   const data = window.FUND_DATA;
   const container = document.getElementById('fund-content');
   if (!data || !container) return;

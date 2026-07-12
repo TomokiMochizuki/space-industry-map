@@ -7,33 +7,43 @@
 (function () {
   'use strict';
 
+  // ---------- 言語 ----------
+
+  const LANG = (window.I18N && window.I18N.lang) || 'ja';
+  const T = window.I18N ? window.I18N.t : (k) => k;
+  const EN = LANG === 'en';
+
+  function lbl(def) {
+    return EN && def.labelEn ? def.labelEn : def.label;
+  }
+
   const SECTORS = {
-    'launch':            { label: '打上げ・宇宙輸送', cssVar: '--sector-launch' },
-    'satellite':         { label: '衛星開発・製造', cssVar: '--sector-satellite' },
-    'earth-observation': { label: '地球観測・データ解析', cssVar: '--sector-earth-observation' },
-    'debris':            { label: '軌道上サービス・デブリ除去', cssVar: '--sector-debris' },
-    'exploration':       { label: '探査・有人・ステーション', cssVar: '--sector-exploration' },
-    'manufacturing':     { label: '部品・コンポーネント製造', cssVar: '--sector-manufacturing' },
-    'ground':            { label: '通信・地上インフラ', cssVar: '--sector-ground' },
-    'services':          { label: 'その他サービス', cssVar: '--sector-services' },
+    'launch':            { label: '打上げ・宇宙輸送', labelEn: 'Launch & Transportation', cssVar: '--sector-launch' },
+    'satellite':         { label: '衛星開発・製造', labelEn: 'Satellite Development', cssVar: '--sector-satellite' },
+    'earth-observation': { label: '地球観測・データ解析', labelEn: 'Earth Observation & Data', cssVar: '--sector-earth-observation' },
+    'debris':            { label: '軌道上サービス・デブリ除去', labelEn: 'On-orbit Services & Debris', cssVar: '--sector-debris' },
+    'exploration':       { label: '探査・有人・ステーション', labelEn: 'Exploration, Human & Stations', cssVar: '--sector-exploration' },
+    'manufacturing':     { label: '部品・コンポーネント製造', labelEn: 'Components & Manufacturing', cssVar: '--sector-manufacturing' },
+    'ground':            { label: '通信・地上インフラ', labelEn: 'Comms & Ground Infrastructure', cssVar: '--sector-ground' },
+    'services':          { label: 'その他サービス', labelEn: 'Other Services', cssVar: '--sector-services' },
   };
 
   const KINDS = {
-    'startup':     { label: 'スタートアップ' },
-    'corporation': { label: '大手企業' },
-    'agency':      { label: '宇宙機関' },
-    'government':  { label: '政府・公的機関' },
-    'university':  { label: '大学・研究機関' },
-    'vc':          { label: '投資家・VC' },
+    'startup':     { label: 'スタートアップ', labelEn: 'Startup' },
+    'corporation': { label: '大手企業', labelEn: 'Major Company' },
+    'agency':      { label: '宇宙機関', labelEn: 'Space Agency' },
+    'government':  { label: '政府・公的機関', labelEn: 'Government' },
+    'university':  { label: '大学・研究機関', labelEn: 'University & Research' },
+    'vc':          { label: '投資家・VC', labelEn: 'Investor / VC' },
   };
 
   const REGIONS = {
-    'japan':  { label: '日本' },
-    'usa':    { label: 'アメリカ' },
-    'europe': { label: 'ヨーロッパ' },
-    'china':  { label: '中国' },
-    'africa': { label: 'アフリカ' },
-    'other':  { label: 'その他' },
+    'japan':  { label: '日本', labelEn: 'Japan' },
+    'usa':    { label: 'アメリカ', labelEn: 'USA' },
+    'europe': { label: 'ヨーロッパ', labelEn: 'Europe' },
+    'china':  { label: '中国', labelEn: 'China' },
+    'africa': { label: 'アフリカ', labelEn: 'Africa' },
+    'other':  { label: 'その他', labelEn: 'Other' },
   };
 
   const rawData = window.GRAPH_DATA;
