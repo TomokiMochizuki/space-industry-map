@@ -275,6 +275,13 @@ window.GRAPH_DATA = {
     { id: 'csa', name: 'カナダ宇宙庁（CSA）', nameEn: 'Canadian Space Agency', kind: 'agency', sector: null, region: 'other', founded: 1989, hq: 'カナダ・ロンゲール', origin: null, funding: null, listed: null, url: 'https://www.asc-csa.gc.ca', description: 'カナダの宇宙機関。ISS・月ゲートウェイ向けロボットアーム「Canadarm」計画を主導し、国内宇宙産業を支援する。' },
     { id: 'isa', name: 'イスラエル宇宙庁', nameEn: 'Israel Space Agency', kind: 'agency', sector: null, region: 'other', founded: 1983, hq: 'イスラエル・テルアビブ', origin: null, funding: null, listed: null, url: null, description: 'イスラエルの宇宙機関。月資源利用や小型衛星技術など国内宇宙スタートアップへの助成を行う。' },
     { id: 'iai', name: 'イスラエル・エアロスペース・インダストリーズ', nameEn: 'Israel Aerospace Industries (IAI)', kind: 'corporation', sector: null, region: 'other', founded: 1953, hq: 'イスラエル・ロッド', origin: null, funding: null, listed: null, url: 'https://www.iai.co.il', description: 'イスラエルの航空宇宙・防衛最大手。偵察衛星や通信衛星を製造し、月着陸機ベレシートの共同開発も担った。' },
+
+    // ================= ヨーロッパの機関・射場（追加） =================
+    { id: 'andoya-space', name: 'アンドーヤ・スペース', nameEn: 'Andøya Space', kind: 'corporation', sector: null, region: 'europe', founded: 1962, hq: 'ノルウェー・アンドーヤ', origin: null, funding: null, listed: null, url: 'https://andoyaspace.no', description: 'ノルウェー政府系の射場・スペースポート運営会社。欧州本土初の軌道打上げ射場「アンドーヤ宇宙港」を運営し、イザール・エアロスペースの初打上げをホストした。' },
+    { id: 'saxavord', name: 'サクサヴォード宇宙港', nameEn: 'SaxaVord Spaceport', kind: 'corporation', sector: null, region: 'europe', founded: 2017, hq: '英国・シェトランド諸島', origin: null, funding: null, listed: null, url: 'https://saxavord.com', description: '英国シェトランド諸島の民間スペースポート。英国初の垂直軌道打上げライセンスを取得し、RFAやハイインパルスなど欧州ロケット各社が利用する。' },
+    { id: 'ssc-sweden', name: 'スウェーデン宇宙公社（SSC）', nameEn: 'Swedish Space Corporation', kind: 'corporation', sector: null, region: 'europe', founded: 1972, hq: 'スウェーデン・ソルナ', origin: null, funding: null, listed: null, url: 'https://sscspace.com', description: 'スウェーデン国有の宇宙サービス企業。エスレンジ宇宙センターと世界的な地上局網を運営し、欧州の軌道打上げ拠点化を進める。' },
+    { id: 'polish-mod', name: 'ポーランド国防省', nameEn: 'Polish Ministry of National Defence', kind: 'government', sector: null, region: 'europe', founded: null, hq: 'ポーランド・ワルシャワ', origin: null, funding: null, listed: null, url: 'https://www.gov.pl/web/national-defence', description: '欧州で宇宙防衛投資を急拡大する政府機関のひとつ。SAR偵察衛星の調達などで欧州宇宙スタートアップの大口顧客となっている。' },
+    { id: 'cdti-spain', name: 'スペイン政府（CDTI）', nameEn: 'CDTI (Spain)', kind: 'government', sector: null, region: 'europe', founded: 1977, hq: 'スペイン・マドリード', origin: null, funding: null, listed: null, url: 'https://www.cdti.es', description: 'スペインの産業技術開発センター。PERTE宇宙計画を通じて国内宇宙産業を支援し、PLDスペースのロケット開発に大型資金を供給した。' },
   ],
 
   links: [
@@ -557,6 +564,14 @@ window.GRAPH_DATA = {
     { source: 'helios-israel', target: 'ohb', type: 'partnership', label: '月着陸システムLSASに酸素生成装置を搭載する契約', year: 2021 },
     { source: 'mbrsc', target: 'spacex', type: 'launch-contract', label: '地球観測衛星MBZ-SATをFalcon 9で打上げ', year: 2025 },
     { source: 'mbrsc', target: 'firefly-aerospace', type: 'customer', label: '月面ローバー「ラシッド2」の月裏側輸送契約', year: 2026 },
+
+    // ================= ヨーロッパの機関・射場（追加） =================
+    { source: 'isar-aerospace', target: 'andoya-space', type: 'partnership', label: 'アンドーヤ宇宙港からSpectrumロケットを打上げ', year: 2025 },
+    { source: 'rocket-factory-augsburg', target: 'saxavord', type: 'partnership', label: 'RFA ONEの打上げ射場として利用予定', year: 2026 },
+    { source: 'hyimpulse', target: 'saxavord', type: 'partnership', label: '弾道ロケットSR75をサクサヴォードから打上げ', year: 2024 },
+    { source: 'perigee-aerospace', target: 'ssc-sweden', type: 'partnership', label: 'エスレンジ宇宙センターからのブルーホエール1打上げ契約', year: 2024 },
+    { source: 'polish-mod', target: 'iceye', type: 'customer', label: 'SAR偵察衛星3機とデータ利用の調達契約', year: 2024 },
+    { source: 'cdti-spain', target: 'pld-space', type: 'grant', label: 'PERTE宇宙計画でMIURA 5開発に4,050万ユーロを支援', year: 2022 },
   ],
 };
 
