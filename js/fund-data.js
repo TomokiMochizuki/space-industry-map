@@ -26,13 +26,13 @@ window.FUND_DATA = {
       description: '高頻度・低コストな宇宙輸送の実現に向け、ロケットの製造プロセス刷新、部品・コンポーネント開発、射場・地上系基盤、有人輸送の安全確保技術などを支援する分野（第1期配分は約360億円程度）。',
       themes: [
         { title: '宇宙輸送機の革新的な軽量・高性能化及びコスト低減技術', phase: '第1期', ministry: '文部科学省', budget: '1件あたり上限 A:40億円／B-1:50億円／B-2:30億円程度', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme44/', adoptions: [
-          { org: '三菱重工業', nodeId: null, year: 2025, note: 'WAAMを用いた軽量・低コストな大型極低温推進薬タンクの製造技術研究' },
+          { org: '三菱重工業', nodeId: 'mitsubishi-heavy', year: 2025, note: 'WAAMを用いた軽量・低コストな大型極低温推進薬タンクの製造技術研究' },
           { org: 'ニコン', nodeId: null, year: 2024, note: '将来ロケット搭載可能な大型精密部品への金属3D積層技術・装置開発' },
           { org: '清水建設', nodeId: 'shimizu-corp', year: 2024, note: '金属3D積層によるロケット用大型液体推進薬タンクの製造技術開発' },
           { org: '丸八', nodeId: null, year: 2024, note: '熱可塑CFRP製大型極低温推進薬タンクの設計・製造技術（DX活用）' },
         ] },
         { title: '将来輸送に向けた地上系基盤技術', phase: '第1期', ministry: '文部科学省', budget: '1件あたり上限 A:50億円程度／B:105億円程度', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme55/', adoptions: [
-          { org: 'SPACE COTAN（北海道スペースポート）', nodeId: null, year: 2025, note: '複数種ロケットの高頻度打上げを実現する射場（HOSPO）の地上系基盤技術開発（上限105億円程度）' },
+          { org: 'SPACE COTAN（北海道スペースポート）', nodeId: 'space-cotan', year: 2025, note: '複数種ロケットの高頻度打上げを実現する射場（HOSPO）の地上系基盤技術開発（上限105億円程度）' },
           { org: '日本郵船', nodeId: null, year: 2025, note: '再使用型ロケット利用に向けた洋上回収船の要素技術構築（海運会社初採択）' },
         ] },
         { title: '宇宙輸送システムの統合航法装置の開発', phase: '第1期', ministry: '経済産業省', budget: 'テーマ総額35億円以下', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme56/', adoptions: [
@@ -68,7 +68,7 @@ window.FUND_DATA = {
           { org: '岩谷技研', nodeId: 'iwaya-giken', year: 2026, note: 'A) 有人宇宙船汎用与圧キャビンシステム（キャビン構造・クルーシステム・ECLSS）' },
           { org: '宇宙システム開発', nodeId: null, year: 2026, note: 'A) 与圧キャビンECLSS（環境制御・生命維持）技術の確立' },
           { org: '将来宇宙輸送システム', nodeId: 'innovative-space-carrier', year: 2026, note: 'B) 有人宇宙輸送の安全性を支える可視化・検知・退避の基盤技術開発' },
-          { org: '三菱重工業', nodeId: null, year: 2026, note: 'B) 有人宇宙輸送の異常検知・緊急退避に係る技術実証' },
+          { org: '三菱重工業', nodeId: 'mitsubishi-heavy', year: 2026, note: 'B) 有人宇宙輸送の異常検知・緊急退避に係る技術実証' },
         ] },
         { title: 'スマート射場の実現に向けた基盤システム技術', phase: '第2期', ministry: '文部科学省', budget: '支援総額85億円程度', sourceUrl: 'https://fund.jaxa.jp/techlist/theme2_6/', adoptions: [
           { org: '（採択者なし）', nodeId: null, year: 2026, note: '2026年3月公表の審査結果では採択に至らず' },
@@ -86,7 +86,7 @@ window.FUND_DATA = {
           { org: 'QPS研究所', nodeId: 'qps-institute', year: 2024, note: '小型SAR衛星の量産加速化と機能強化（支援予定上限約212億円、2027年3月までの交付決定84億円）' },
           { org: 'Synspective', nodeId: 'synspective', year: 2024, note: '小型SAR衛星の量産・打上げと段階的性能向上（支援予定上限約237.9億円）' },
           { org: 'アークエッジ・スペース', nodeId: 'arkedge-space', year: 2024, note: 'RF/AIS/IoT等のセンサを搭載した多目的衛星コンステレーション群の構築' },
-          { org: '日本電気（NEC）', nodeId: null, year: 2024, note: '光通信衛星コンステレーション構築およびシステム実証に係る技術開発' },
+          { org: '日本電気（NEC）', nodeId: 'nec', year: 2024, note: '光通信衛星コンステレーション構築およびシステム実証に係る技術開発' },
         ] },
         { title: '衛星サプライチェーン構築のための衛星部品・コンポーネントの開発・実証', phase: '第1期', ministry: '経済産業省', budget: 'テーマ総額180億円以下（1件あたり支援額0.6億〜30億円）', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme49/', adoptions: [
           { org: '三菱電機', nodeId: 'mitsubishi-electric', year: 2025, note: '国産太陽電池セル・カバーガラスおよび搭載アレイの開発（補助・委託の2件採択）' },
@@ -116,7 +116,7 @@ window.FUND_DATA = {
           { org: '情報通信研究機構（NICT）', nodeId: null, year: 2024, note: '情報理論的安全な鍵共有を可能とする小型・低軌道衛星の研究開発' },
         ] },
         { title: '衛星コンステレーション構築に必要な通信技術（光ルータ）の実装支援', phase: '第1期', ministry: '総務省', budget: '1件あたり上限19億円程度', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme22/', adoptions: [
-          { org: '日本電気（NEC）', nodeId: null, year: 2024, note: '宇宙光通信ネットワーク実現に必要な光ルータ基盤技術開発' },
+          { org: '日本電気（NEC）', nodeId: 'nec', year: 2024, note: '宇宙光通信ネットワーク実現に必要な光ルータ基盤技術開発' },
         ] },
         { title: '衛星データ利用システム海外実証（FS）', phase: '第1期', ministry: '経済産業省', budget: 'テーマ総額10億円以下', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme36/', adoptions: [
           { org: 'Solafune', nodeId: 'solafune', year: 2025, note: '鉱山モニタリングAIとユーザビリティ改善に向けたLLM技術開発' },
@@ -128,14 +128,14 @@ window.FUND_DATA = {
           { org: '日本宇宙フォーラム', nodeId: null, year: 2025, note: '海外における衛星データ利用システムの開発・実証基盤の整備（委託）' },
         ] },
         { title: '衛星光通信を活用したデータ中継サービスの実現に向けた研究開発・実証', phase: '第2期', ministry: '総務省', budget: '支援規模235億円', sourceUrl: 'https://fund.jaxa.jp/techlist/theme2_1/', adoptions: [
-          { org: 'Space Compass', nodeId: null, year: 2025, note: '静止軌道光データ中継衛星による次世代データ中継サービス商用化に向けたマルチオービット時空間ネットワーク制御・監視技術' },
+          { org: 'Space Compass', nodeId: 'space-compass', year: 2025, note: '静止軌道光データ中継衛星による次世代データ中継サービス商用化に向けたマルチオービット時空間ネットワーク制御・監視技術' },
         ] },
         { title: '衛星光通信の導入・活用拡大に向けた端末間相互接続技術等の開発', phase: '第2期', ministry: '総務省', budget: '支援規模30億円', sourceUrl: 'https://fund.jaxa.jp/techlist/theme2_2/', adoptions: [
           { org: 'ワープスペース', nodeId: 'warpspace', year: 2025, note: '衛星光通信における端末間相互接続技術・光通信挙動シミュレーション技術の開発' },
         ] },
         { title: '衛星光通信の実装を見据えた衛星バス・光通信端末の開発・製造FS', phase: '第2期', ministry: '総務省', budget: '支援規模4億円', sourceUrl: 'https://fund.jaxa.jp/techlist/theme2_3/', adoptions: [
           { org: '情報通信研究機構（NICT）', nodeId: null, year: 2025, note: '長波長系光通信端末の開発・製造に関わるFS' },
-          { org: '日本電気（NEC）', nodeId: null, year: 2025, note: '光通信端末事業の商材国産化と世界シェア獲得に向けた調査分析' },
+          { org: '日本電気（NEC）', nodeId: 'nec', year: 2025, note: '光通信端末事業の商材国産化と世界シェア獲得に向けた調査分析' },
           { org: '三菱電機', nodeId: 'mitsubishi-electric', year: 2025, note: '静止軌道を衛星光通信中継ノードにしたネットワークと衛星バスの競争力向上検討' },
         ] },
         { title: '国際競争力ある通信ペイロードに関する技術の開発・実証', phase: '第2期', ministry: '総務省', budget: '支援規模58億円', sourceUrl: 'https://fund.jaxa.jp/techlist/theme2_4/', adoptions: [
@@ -164,7 +164,7 @@ window.FUND_DATA = {
           { org: 'アストロスケール', nodeId: 'astroscale', year: 2026, note: 'B) 静止軌道上サービスを見据えた電気推進薬の燃料補給技術の開発' },
           { org: '三菱電機', nodeId: 'mitsubishi-electric', year: 2026, note: 'A) 自律的RPOD技術を活用した汎用軌道間輸送機の開発' },
           { org: 'Pale Blue', nodeId: 'pale-blue', year: 2026, note: 'A) シスルナ以遠の枝線輸送を担う超小型軌道間輸送機の開発' },
-          { org: '日本電気（NEC）', nodeId: null, year: 2026, note: 'A) 多様な軌道で衛星・軌道上サービスを早期実現する軌道間輸送機の開発' },
+          { org: '日本電気（NEC）', nodeId: 'nec', year: 2026, note: 'A) 多様な軌道で衛星・軌道上サービスを早期実現する軌道間輸送機の開発' },
           { org: '横浜国立大学', nodeId: null, year: 2026, note: 'C) 宇宙ロジスティクスにおける意思決定支援のための学際的解析手法の開発' },
         ] },
         { title: '衛星データ利用システム実装加速化事業', phase: '第2期', ministry: '経済産業省', budget: '支援規模176億円', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme139/', adoptions: [
@@ -207,17 +207,17 @@ window.FUND_DATA = {
           { org: '東京科学大学', nodeId: 'science-tokyo', year: 2025, note: 'テラヘルツ波リモートセンシング衛星による月地下浅部の水氷・資源探査（初回公募は採択者なし、再公募を経て採択）' },
         ] },
         { title: '月-地球間通信システム開発・実証（FS）', phase: '第1期', ministry: '総務省', budget: '5億円', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme12/', adoptions: [
-          { org: 'KDDI', nodeId: null, year: 2024, note: '月-地球間および月面での大容量通信実現に向けた実現可能性検討' },
+          { org: 'KDDI', nodeId: 'kddi', year: 2024, note: '月-地球間および月面での大容量通信実現に向けた実現可能性検討' },
           { org: '福井工業大学', nodeId: null, year: 2024, note: '13.5m地上局を活用した月・深宇宙対応地球局システム設計' },
         ] },
         { title: '低軌道汎用実験システム技術', phase: '第1期', ministry: '文部科学省', budget: '20億円程度', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme14/', adoptions: [
           { org: 'Space BD', nodeId: 'space-bd', year: 2024, note: '宇宙利用を加速する低軌道自動細胞・結晶実験システムの開発' },
         ] },
         { title: '低軌道自律飛行型モジュールシステム技術', phase: '第1期', ministry: '文部科学省', budget: '100億円程度', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme15/', adoptions: [
-          { org: '日本低軌道社中', nodeId: null, year: 2024, note: 'ポストISSを見据えた自律飛行機能等を有する低軌道モジュール（商業宇宙ステーション）の基本システム設計' },
+          { org: '日本低軌道社中', nodeId: 'nihon-leo-shachu', year: 2024, note: 'ポストISSを見据えた自律飛行機能等を有する低軌道モジュール（商業宇宙ステーション）の基本システム設計' },
         ] },
         { title: '国際競争力と自立・自在性を有する物資補給システムに係る技術', phase: '第1期', ministry: '文部科学省', budget: '155億円程度', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme17/', adoptions: [
-          { org: '日本低軌道社中', nodeId: null, year: 2024, note: '米国商業宇宙ステーションへの物資補給システム・次世代近傍通信システム技術開発（三菱電機が連携機関）' },
+          { org: '日本低軌道社中', nodeId: 'nihon-leo-shachu', year: 2024, note: '米国商業宇宙ステーションへの物資補給システム・次世代近傍通信システム技術開発（三菱電機が連携機関）' },
           { org: 'IHIエアロスペース', nodeId: 'ihi-aerospace', year: 2024, note: '自動ドッキング機構のアクティブ機構検証システムの開発' },
         ] },
         { title: '再生型燃料電池システム', phase: '第1期', ministry: '文部科学省', budget: '230億円程度', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme11/', adoptions: [
@@ -244,7 +244,7 @@ window.FUND_DATA = {
           { org: 'SpaceBlast', nodeId: null, year: 2026, note: '高信頼性エッジコンピューティングによる軌道上データセンターの構築（民生部品の宇宙利用）' },
         ] },
         { title: '船外利用効率化技術', phase: '第2期', ministry: '文部科学省', budget: '65億円程度', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme106/', adoptions: [
-          { org: '日本低軌道社中', nodeId: null, year: 2025, note: '標準インタフェースを具備した船外利用プラットフォーム開発と軌道上実証' },
+          { org: '日本低軌道社中', nodeId: 'nihon-leo-shachu', year: 2025, note: '標準インタフェースを具備した船外利用プラットフォーム開発と軌道上実証' },
         ] },
         { title: '月・小惑星等の宇宙資源活用に向けた技術', phase: '第3期・公募中', ministry: '文部科学省', budget: '支援総額95億円程度', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_12/', adoptions: [] },
         { title: 'LEO利用促進技術', phase: '第3期・公募中', ministry: '文部科学省', budget: '支援総額112億円程度', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_10/', adoptions: [] },

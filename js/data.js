@@ -115,6 +115,12 @@ window.GRAPH_DATA = {
     { id: 'weathernews', name: 'ウェザーニューズ', nameEn: 'Weathernews', kind: 'corporation', sector: null, region: 'japan', founded: 1986, hq: '千葉県', origin: null, funding: null, listed: '東証プライム', description: '気象情報サービス大手。北極海航路の監視などのため独自の気象観測衛星をアクセルスペースと開発した。' },
     { id: 'mitsui-bussan', name: '三井物産', nameEn: 'Mitsui & Co.', kind: 'corporation', sector: null, region: 'japan', founded: 1947, hq: '東京都', origin: null, funding: null, listed: '東証プライム', description: '総合商社。ISS「きぼう」利用事業や商業宇宙ステーション検討に参画し、宇宙ビジネスを開拓する。' },
     { id: 'sky-perfect-jsat', name: 'スカパーJSAT', nameEn: 'SKY Perfect JSAT', kind: 'corporation', sector: null, region: 'japan', founded: 1994, hq: '東京都', origin: null, funding: null, listed: '東証プライム', description: 'アジア最大級の衛星通信事業者。レーザーデブリ除去事業をOrbital Lasersとしてカーブアウトした。' },
+    { id: 'nec', name: '日本電気（NEC）', nameEn: 'NEC', kind: 'corporation', sector: null, region: 'japan', founded: 1899, hq: '東京都', origin: null, funding: null, listed: '東証プライム', url: 'https://jpn.nec.com', description: '衛星システムの国内大手。地球観測衛星「だいち」等の開発実績を持ち、宇宙戦略基金では光通信衛星コンステレーション・光ルータ・軌道間輸送機など複数テーマに採択されている。' },
+    { id: 'mitsubishi-heavy', name: '三菱重工業', nameEn: 'Mitsubishi Heavy Industries', kind: 'corporation', sector: null, region: 'japan', founded: 1884, hq: '東京都', origin: null, funding: null, listed: '東証プライム', url: 'https://www.mhi.com/jp', description: '日本の基幹ロケット「H3」「H-IIA」の打上げ輸送サービスを担うプライムメーカー。宇宙戦略基金では大型タンク製造技術や有人輸送の安全確保技術に採択されている。' },
+    { id: 'kddi', name: 'KDDI', nameEn: 'KDDI', kind: 'corporation', sector: null, region: 'japan', founded: 1984, hq: '東京都', origin: null, funding: null, listed: '東証プライム', url: 'https://www.kddi.com', description: '通信大手。SpaceXのStarlinkを活用したau網の衛星直接通信を展開し、宇宙戦略基金では月-地球間通信システムのFSに採択されている。' },
+    { id: 'space-compass', name: 'Space Compass', nameEn: 'Space Compass', kind: 'corporation', sector: null, region: 'japan', founded: 2022, hq: '東京都', origin: 'NTTとスカパーJSATの合弁会社', funding: null, listed: null, url: 'https://space-compass.com', description: 'NTTとスカパーJSATが設立した宇宙統合コンピューティング・ネットワーク事業会社。静止軌道光データ中継など宇宙データセンター構想を推進し、宇宙戦略基金のデータ中継テーマ（支援規模235億円）に採択された。' },
+    { id: 'nihon-leo-shachu', name: '日本低軌道社中', nameEn: 'Japan LEO Shachu', kind: 'startup', sector: 'exploration', region: 'japan', founded: 2023, hq: '東京都', origin: null, funding: null, listed: null, url: 'https://www.jls.co.jp', description: 'ポストISSの商業宇宙ステーション（低軌道モジュール）と物資補給システムの開発を目指す日本企業。宇宙戦略基金の低軌道モジュール・物資補給・船外利用の3テーマに採択されている。' },
+    { id: 'space-cotan', name: 'SPACE COTAN', nameEn: 'SPACE COTAN', kind: 'corporation', sector: null, region: 'japan', founded: 2021, hq: '北海道', origin: null, funding: null, listed: null, url: 'https://hokkaidospaceport.com', description: '北海道大樹町の「北海道スペースポート（HOSPO）」を運営する宇宙港会社。宇宙戦略基金で高頻度打上げに対応する地上系基盤技術（上限105億円程度）に採択された。' },
 
     // ================= 大手企業（米国・その他） =================
     { id: 'northrop-grumman', name: 'ノースロップ・グラマン', nameEn: 'Northrop Grumman', kind: 'corporation', sector: null, region: 'usa', founded: 1994, hq: 'バージニア州フォールズチャーチ', origin: null, funding: null, listed: 'NYSE', description: '米防衛・宇宙大手。ISS補給船シグナスを運用し、ファイアフライへの出資・共同開発など新興企業との連携に積極的。' },
@@ -354,6 +360,18 @@ window.GRAPH_DATA = {
     { source: 'synspective', target: 'mod-japan', type: 'customer', label: 'SAR衛星画像提供の大型契約（約961億円）', year: null },
     { source: 'ispace', target: 'suzuki', type: 'partnership', label: 'HAKUTO-Rパートナー（ランダー構造解析協力）', year: 2019 },
     { source: 'ispace', target: 'takasago-thermal', type: 'partnership', label: '月面用水電解装置をHAKUTO-Rミッション2で月へ輸送', year: 2025 },
+
+    // ================= 日本: 宇宙戦略基金・大手企業（追加） =================
+    { source: 'jaxa', target: 'nec', type: 'grant', label: '宇宙戦略基金（光通信コンステ・光ルータ・軌道間輸送機等）に採択', year: 2024 },
+    { source: 'jaxa', target: 'mitsubishi-heavy', type: 'partnership', label: '基幹ロケットH3/H-IIAの開発・打上げ輸送サービス', year: null },
+    { source: 'jaxa', target: 'mitsubishi-heavy', type: 'grant', label: '宇宙戦略基金（大型タンク製造・有人輸送安全確保）に採択', year: 2025 },
+    { source: 'jaxa', target: 'kddi', type: 'grant', label: '宇宙戦略基金（月-地球間通信システムFS）に採択', year: 2024 },
+    { source: 'kddi', target: 'spacex', type: 'partnership', label: 'Starlinkを活用したau網の衛星直接通信サービス', year: 2023 },
+    { source: 'sky-perfect-jsat', target: 'space-compass', type: 'spinoff', label: 'NTTとの合弁会社として設立', year: 2022 },
+    { source: 'jaxa', target: 'space-compass', type: 'grant', label: '宇宙戦略基金（衛星光通信データ中継サービス・支援規模235億円）に採択', year: 2025 },
+    { source: 'jaxa', target: 'nihon-leo-shachu', type: 'grant', label: '宇宙戦略基金（低軌道モジュール・物資補給・船外利用）に採択', year: 2024 },
+    { source: 'jaxa', target: 'space-cotan', type: 'grant', label: '宇宙戦略基金（将来輸送の地上系基盤技術・上限105億円程度）に採択', year: 2025 },
+    { source: 'interstellar-technologies', target: 'space-cotan', type: 'partnership', label: '北海道大樹町の北海道スペースポート（HOSPO）を打上げ拠点として利用', year: null },
 
     // ================= 日米・国際: 打上げ・提携 =================
     { source: 'synspective', target: 'rocket-lab', type: 'launch-contract', label: 'StriX衛星計21機のElectron専用打上げ契約（2030年まで）', year: 2025 },
