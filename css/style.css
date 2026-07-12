@@ -673,6 +673,258 @@ input:focus-visible,
   text-align: center;
 }
 
+/* ---------- 宇宙戦略基金ページ ---------- */
+
+.fund-layout {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.fund-section {
+  margin-bottom: 34px;
+}
+
+.fund-section h2 {
+  font-size: 1.05rem;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 14px;
+}
+
+.fund-section h3 {
+  font-size: 0.9rem;
+  margin: 16px 0 6px;
+  color: var(--ink);
+}
+
+.fund-section p {
+  font-size: 0.85rem;
+  line-height: 1.85;
+  color: var(--ink-2);
+  margin-bottom: 8px;
+}
+
+.fund-theme-count {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-3);
+  margin-left: 10px;
+}
+
+.fund-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.fund-stat {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg-panel);
+  padding: 12px 14px;
+}
+
+.fund-stat-value {
+  font-family: var(--font-mono);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.fund-stat-label {
+  font-size: 0.7rem;
+  color: var(--ink-3);
+  margin-top: 3px;
+}
+
+.fund-scheme-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.fund-scheme-flow > span {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--bg-panel);
+  padding: 8px 12px;
+  font-size: 0.78rem;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.fund-scheme-flow > span small {
+  color: var(--ink-3);
+  font-size: 0.66rem;
+  margin-top: 2px;
+}
+
+.fund-scheme-flow > .arrow {
+  border: none;
+  background: none;
+  color: var(--ink-3);
+  padding: 0 2px;
+  align-self: center;
+}
+
+.fund-themes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fund-theme {
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--bg-panel);
+  padding: 12px 15px;
+}
+
+.fund-theme-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.fund-theme-head h4 {
+  font-size: 0.88rem;
+  flex: 1;
+  min-width: 200px;
+}
+
+.fund-phase {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  padding: 2px 9px;
+  border-radius: 99px;
+  border: 1px solid var(--line-strong);
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.fund-phase.open {
+  border-color: var(--sector-satellite);
+  color: var(--sector-satellite);
+}
+
+.fund-source-link, .fund-org-link {
+  font-size: 0.72rem;
+  color: var(--accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.fund-source-link:hover, .fund-org-link:hover { text-decoration: underline; }
+
+.fund-org-link { font-size: inherit; }
+
+.fund-theme-meta {
+  font-size: 0.72rem;
+  color: var(--ink-3);
+  margin: 4px 0 8px;
+}
+
+.fund-adoptions {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fund-adoptions li {
+  font-size: 0.79rem;
+  line-height: 1.6;
+  padding-left: 14px;
+  position: relative;
+  color: var(--ink-2);
+}
+
+.fund-adoptions li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.fund-org { font-weight: 700; color: var(--ink); }
+
+.fund-year {
+  font-size: 0.7rem;
+  color: var(--ink-3);
+  margin: 0 4px;
+}
+
+.fund-note { display: block; }
+
+.fund-no-adoption {
+  font-size: 0.75rem;
+  color: var(--ink-3);
+  font-style: normal;
+}
+
+.fund-timeline {
+  list-style: none;
+  border-left: 2px solid var(--line-strong);
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fund-timeline li {
+  font-size: 0.82rem;
+  line-height: 1.7;
+  color: var(--ink-2);
+  position: relative;
+}
+
+.fund-timeline li::before {
+  content: '';
+  position: absolute;
+  left: -23px;
+  top: 0.5em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--bg-page);
+}
+
+.fund-date {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  display: block;
+}
+
+.fund-sources {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.fund-sources a {
+  font-size: 0.8rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.fund-sources a:hover { text-decoration: underline; }
+
 /* ---------- モーション設定の尊重 ---------- */
 
 @media (prefers-reduced-motion: reduce) {
