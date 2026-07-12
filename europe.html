@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ヨーロッパの宇宙開発 | 宇宙スタートアップ相関図</title>
+  <meta name="description" content="ヨーロッパの宇宙スタートアップとESA・EU・大手企業・投資家の関係を可視化した相関図">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head>
+<body data-region="europe">
+  <header class="site-header">
+    <div class="header-title">
+      <div class="eyebrow">SPACE INDUSTRY MAP — EUROPE</div>
+      <h1>ヨーロッパの宇宙開発</h1>
+      <p class="subtitle">欧州のスタートアップを中心に、ESA・EU・各国宇宙機関・大手企業、および直接関係する海外組織を表示</p>
+    </div>
+    <nav class="region-nav" aria-label="地域ページ">
+      <a href="index.html" class="nav-link">全体</a>
+      <a href="japan.html" class="nav-link">日本</a>
+      <a href="usa.html" class="nav-link">アメリカ</a>
+      <a href="europe.html" class="nav-link active">ヨーロッパ</a>
+      <a href="china.html" class="nav-link">中国</a>
+      <a href="africa.html" class="nav-link">アフリカ</a>
+      <a href="companies.html" class="nav-link">企業一覧</a>
+    </nav>
+    <div class="header-controls">
+      <input type="search" id="search-box" placeholder="企業名で検索…" autocomplete="off" aria-label="企業名で検索">
+      <button id="reset-view" type="button" title="表示をリセット">リセット</button>
+    </div>
+  </header>
+
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <details class="howto">
+        <summary>この図の見方</summary>
+        <p>丸いノードがスタートアップで、色は<strong>事業分野（大分類）</strong>を表します。■大手企業・★宇宙機関・✚政府・▲大学・◆投資家は形で区別しています。線は組織間の関係（出資・提携・契約など）で、ノードをクリックすると詳細が見られます。</p>
+      </details>
+      <section class="filter-section">
+        <h2>地域</h2>
+        <div id="region-filters" class="filter-list" role="group" aria-label="地域フィルタ"></div>
+      </section>
+      <section class="filter-section">
+        <h2>事業分野（大分類）</h2>
+        <div id="sector-filters" class="filter-list" role="group" aria-label="分野フィルタ"></div>
+      </section>
+      <section class="filter-section">
+        <h2>組織の種類</h2>
+        <div id="kind-filters" class="filter-list" role="group" aria-label="組織種別フィルタ"></div>
+      </section>
+      <section class="filter-section">
+        <h2>関係の種類</h2>
+        <div id="link-filters" class="filter-list" role="group" aria-label="関係種別フィルタ"></div>
+      </section>
+      <section class="stats-section">
+        <h2>統計</h2>
+        <div id="stats" class="stats-body"></div>
+      </section>
+    </aside>
+
+    <main class="graph-area">
+      <svg id="graph" role="img" aria-label="ヨーロッパの宇宙スタートアップの相関図ネットワーク"></svg>
+      <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+      <div class="graph-hint">ドラッグで移動・スクロールで拡大縮小・ノードをクリックで詳細表示</div>
+    </main>
+
+    <aside class="detail-panel" id="detail-panel" hidden>
+      <button class="close-btn" id="detail-close" type="button" aria-label="閉じる">×</button>
+      <div id="detail-content"></div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>データは公開情報をもとに作成（2026年時点の調査）。出資・提携情報は変動するため、正確な情報は各社の公式発表をご確認ください。</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

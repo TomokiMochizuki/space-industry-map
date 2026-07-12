@@ -1,0 +1,170 @@
+/* ==========================================================================
+   宇宙スタートアップ相関図 — 企業一覧（図鑑）ページ
+   window.GRAPH_DATA（js/data.js）を読み、フィルタ・検索付きの
+   カード一覧を描画する。各カードから相関図（index.html#id）へ飛べる。
+   ========================================================================== */
+
+(function () {
+  'use strict';
+
+  const SECTORS = {
+    'launch':            { label: '打上げ・宇宙輸送', cssVar: '--sector-launch' },
+    'satellite':         { label: '衛星開発・製造', cssVar: '--sector-satellite' },
+    'earth-observation': { label: '地球観測・データ解析', cssVar: '--sector-earth-observation' },
+    'debris':            { label: '軌道上サービス・デブリ除去', cssVar: '--sector-debris' },
+    'exploration':       { label: '探査・有人・ステーション', cssVar: '--sector-exploration' },
+    'manufacturing':     { label: '部品・コンポーネント製造', cssVar: '--sector-manufacturing' },
+    'ground':            { label: '通信・地上インフラ', cssVar: '--sector-ground' },
+    'services':          { label: 'その他サービス', cssVar: '--sector-services' },
+  };
+
+  const KINDS = {
+    'startup':     { label: 'スタートアップ' },
+    'corporation': { label: '大手企業' },
+    'agency':      { label: '宇宙機関' },
+    'government':  { label: '政府・公的機関' },
+    'university':  { label: '大学・研究機関' },
+    'vc':          { label: '投資家・VC' },
+  };
+
+  const REGIONS = {
+    'japan':  { label: '日本' },
+    'usa':    { label: 'アメリカ' },
+    'europe': { label: 'ヨーロッパ' },
+    'china':  { label: '中国' },
+    'africa': { label: 'アフリカ' },
+    'other':  { label: 'その他' },
+  };
+
+  const rawData = window.GRAPH_DATA;
+  if (!rawData || !Array.isArray(rawData.nodes)) {
+    document.getElementById('dir-grid').innerHTML =
+      '<p style="color:var(--ink-2)">データ（js/data.js）が読み込めませんでした。</p>';
+    return;
+  }
+
+  // 関係数（相関図での接続数）を「関係 n件」表示に使う
+  const degree = new Map();
+  (rawData.links || []).forEach((l) => {
+    degree.set(l.source, (degree.get(l.source) || 0) + 1);
+    degree.set(l.target, (degree.get(l.target) || 0) + 1);
+  });
+
+  function regionKey(n) {
+    return REGIONS[n.region] ? n.region : 'other';
+  }
+
+  // 表示順: スタートアップ（分野順）→ 機関 → 大手 → VC → 政府 → 大学
+  const KIND_ORDER = ['startup', 'agency', 'corporation', 'vc', 'government', 'university'];
+  const SECTOR_ORDER = Object.keys(SECTORS);
+
+  const sortedNodes = rawData.nodes.slice().sort((a, b) => {
+    const ka = KIND_ORDER.indexOf(a.kind) - KIND_ORDER.indexOf(b.kind);
+    if (ka !== 0) return ka;
+    if (a.kind === 'startup') {
+      const sa = SECTOR_ORDER.indexOf(a.sector) - SECTOR_ORDER.indexOf(b.sector);
+      if (sa !== 0) return sa;
+    }
+    return (degree.get(b.id) || 0) - (degree.get(a.id) || 0);
+  });
+
+  // ---------- フィルタ状態 ----------
+
+  let filterState = {
+    region: 'all',
+    kind: 'all',
+    sector: 'all',
+    query: '',
+  };
+
+  function setFilter(patch) {
+    filterState = { ...filterState, ...patch };
+    render();
+  }
+
+  // ---------- フィルタUI（単一選択チップ） ----------
+
+  function renderChips(containerId, defs, stateKey, allLabel) {
+    const container = document.getElementById(containerId);
+    const entries = [['all', { label: allLabel }], ...Object.entries(defs)];
+    container.innerHTML = entries.map(([key, def]) =>
+      `<button type="button" class="dir-chip${filterState[stateKey] === key ? ' active' : ''}"
+        data-key="${key}">${def.label}</button>`).join('');
+    container.querySelectorAll('.dir-chip').forEach((btn) => {
+      btn.addEventListener('click', () => setFilter({ [stateKey]: btn.dataset.key }));
+    });
+  }
+
+  // ---------- カード描画 ----------
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+    }[c]));
+  }
+
+  function matches(n) {
+    if (filterState.region !== 'all' && regionKey(n) !== filterState.region) return false;
+    if (filterState.kind !== 'all' && n.kind !== filterState.kind) return false;
+    if (filterState.sector !== 'all' &&
+        !(n.kind === 'startup' && n.sector === filterState.sector)) return false;
+    if (filterState.query) {
+      const q = filterState.query.toLowerCase();
+      const haystack = [n.name, n.nameEn, n.description, n.hq, n.origin]
+        .filter(Boolean).join(' ').toLowerCase();
+      if (!haystack.includes(q)) return false;
+    }
+    return true;
+  }
+
+  function cardHtml(n) {
+    const sectorDef = n.kind === 'startup' ? SECTORS[n.sector] : null;
+    const accent = sectorDef ? `var(${sectorDef.cssVar})` : 'var(--kind-neutral)';
+    const badge = sectorDef
+      ? `<span class="detail-badge" style="background:${accent}">${sectorDef.label}</span>`
+      : `<span class="detail-badge outline">${KINDS[n.kind].label}</span>`;
+    const regionBadge = `<span class="detail-badge outline">${REGIONS[regionKey(n)].label}</span>`;
+
+    const facts = [
+      n.founded ? `${n.founded}年設立` : null,
+      n.hq || null,
+      n.funding ? `調達 ${n.funding}` : null,
+      n.listed ? `上場: ${n.listed}` : null,
+    ].filter(Boolean).map(escapeHtml).join('　·　');
+
+    const relCount = degree.get(n.id) || 0;
+    const mapLink = relCount > 0
+      ? `<a class="dir-map-link" href="index.html#${encodeURIComponent(n.id)}">相関図で見る（関係 ${relCount}件）→</a>`
+      : '';
+    const siteLink = n.url
+      ? `<a class="dir-map-link" href="${escapeHtml(n.url)}" target="_blank" rel="noopener noreferrer">公式サイト ↗</a>`
+      : '';
+
+    return `<article class="company-card" style="--card-accent:${accent}">
+      <div class="card-badges">${badge}${regionBadge}</div>
+      <h2 class="card-name">${escapeHtml(n.name)}</h2>
+      <div class="card-name-en">${escapeHtml(n.nameEn || '')}</div>
+      ${facts ? `<div class="card-facts">${facts}</div>` : ''}
+      ${n.origin ? `<div class="card-origin">出自: ${escapeHtml(n.origin)}</div>` : ''}
+      <p class="card-desc">${escapeHtml(n.description || '')}</p>
+      <div class="card-links">${siteLink}${mapLink}</div>
+    </article>`;
+  }
+
+  function render() {
+    renderChips('dir-region-filters', REGIONS, 'region', 'すべての地域');
+    renderChips('dir-kind-filters', KINDS, 'kind', 'すべての種類');
+    renderChips('dir-sector-filters', SECTORS, 'sector', 'すべての分野');
+
+    const visible = sortedNodes.filter(matches);
+    document.getElementById('dir-grid').innerHTML = visible.map(cardHtml).join('');
+    document.getElementById('dir-count').textContent = `${visible.length} / ${sortedNodes.length} 組織`;
+    document.getElementById('dir-empty').hidden = visible.length > 0;
+  }
+
+  document.getElementById('dir-search').addEventListener('input', (e) => {
+    setFilter({ query: e.target.value.trim() });
+  });
+
+  render();
+})();

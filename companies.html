@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>企業一覧 | 宇宙スタートアップ相関図</title>
+  <meta name="description" content="日本・アメリカ・アフリカの宇宙スタートアップ・宇宙機関・投資家の事業内容を一覧で紹介">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="directory-page">
+  <header class="site-header">
+    <div class="header-title">
+      <div class="eyebrow">SPACE INDUSTRY MAP — DIRECTORY</div>
+      <h1>企業一覧</h1>
+      <p class="subtitle">掲載している各組織がどんな事業をしているのかを一覧で紹介</p>
+    </div>
+    <nav class="region-nav" aria-label="ページ">
+      <a href="index.html" class="nav-link">全体</a>
+      <a href="japan.html" class="nav-link">日本</a>
+      <a href="usa.html" class="nav-link">アメリカ</a>
+      <a href="europe.html" class="nav-link">ヨーロッパ</a>
+      <a href="china.html" class="nav-link">中国</a>
+      <a href="africa.html" class="nav-link">アフリカ</a>
+      <a href="companies.html" class="nav-link active">企業一覧</a>
+    </nav>
+    <div class="header-controls">
+      <input type="search" id="dir-search" placeholder="企業名・事業内容で検索…" autocomplete="off" aria-label="企業名・事業内容で検索">
+    </div>
+  </header>
+
+  <main class="directory-main">
+    <div class="dir-toolbar">
+      <div class="dir-filter-group" id="dir-region-filters" role="group" aria-label="地域フィルタ"></div>
+      <div class="dir-filter-group" id="dir-kind-filters" role="group" aria-label="組織種別フィルタ"></div>
+      <div class="dir-filter-group" id="dir-sector-filters" role="group" aria-label="分野フィルタ"></div>
+      <div class="dir-count" id="dir-count"></div>
+    </div>
+    <div class="dir-grid" id="dir-grid"></div>
+    <p class="dir-empty" id="dir-empty" hidden>該当する組織が見つかりませんでした。フィルタや検索語を変えてみてください。</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>データは公開情報をもとに作成（2026年時点の調査）。出資・提携情報は変動するため、正確な情報は各社の公式発表をご確認ください。</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/directory.js"></script>
+</body>
+</html>

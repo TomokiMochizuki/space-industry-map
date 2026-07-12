@@ -41,8 +41,10 @@
   const REGIONS = {
     'japan':  { label: '日本' },
     'usa':    { label: 'アメリカ' },
+    'europe': { label: 'ヨーロッパ' },
+    'china':  { label: '中国' },
     'africa': { label: 'アフリカ' },
-    'other':  { label: '欧州・その他' },
+    'other':  { label: 'その他' },
   };
 
   const SHAPE_SYMBOLS = {
@@ -442,10 +444,15 @@
       })
       .join('');
 
+    const siteLink = n.url
+      ? `<a class="detail-site-link" href="${escapeHtml(n.url)}" target="_blank" rel="noopener noreferrer">公式サイト ↗</a>`
+      : '';
+
     detailContent.innerHTML =
       badges +
       `<h3>${escapeHtml(n.name)}</h3>` +
       (n.nameEn ? `<div class="detail-name-en">${escapeHtml(n.nameEn)}</div>` : '') +
+      siteLink +
       (n.description ? `<p class="detail-desc">${escapeHtml(n.description)}</p>` : '') +
       meta +
       (relations
@@ -493,6 +500,16 @@
       .scale(scale);
     svg.transition().duration(500).call(zoom.transform, t);
   }
+
+  // ---------- URLハッシュによるノード指定（企業一覧ページからのリンク） ----------
+
+  (function selectFromHash() {
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    if (!id || !pageData.nodes.some((n) => n.id === id)) return;
+    selectNode(id);
+    // 力学レイアウトの位置が落ち着いてからズームする
+    setTimeout(() => centerOnNode(id), 900);
+  })();
 
   // ---------- リセット ----------
 

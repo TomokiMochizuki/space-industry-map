@@ -1,15 +1,18 @@
 # 宇宙スタートアップ相関図 (Space Industry Map)
 
-日本・アメリカ・アフリカの宇宙関連スタートアップと、大手企業・宇宙機関・政府・大学・投資家のつながりを可視化するインタラクティブなWebサイトです。ビルド不要の静的サイトで、GitHub Pagesでそのまま公開できます。
+日本・アメリカ・ヨーロッパ・中国・アフリカの宇宙関連スタートアップと、大手企業・宇宙機関・政府・大学・投資家のつながりを可視化するインタラクティブなWebサイトです。ビルド不要の静的サイトで、GitHub Pagesでそのまま公開できます。
 
 ## ページ構成
 
 | ページ | 内容 |
 |---|---|
-| `index.html` | 全体マップ（全地域・約115組織・約140の関係） |
+| `index.html` | 全体マップ（全地域の相関図） |
 | `japan.html` | 日本の宇宙開発（日本のスタートアップ＋JAXA・省庁・大企業・大学・投資家＋直接関係する海外組織） |
 | `usa.html` | アメリカの宇宙開発（NASA・宇宙軍・VC・大手企業を含む） |
+| `europe.html` | ヨーロッパの宇宙開発（ESA・CNES・DLR・ASI等の機関を含む） |
+| `china.html` | 中国の宇宙開発（商業宇宙スタートアップと国有大手・政府系ファンド） |
 | `africa.html` | アフリカの宇宙開発（各国宇宙機関・アフリカ宇宙庁を含む） |
+| `companies.html` | 企業一覧（各組織の事業内容を紹介する図鑑ページ。フィルタ・検索つき、各カードから相関図へジャンプ可能） |
 
 ## 大分類の設計
 
@@ -75,7 +78,7 @@
 
 - `kind`: `startup` | `corporation` | `agency` | `government` | `university` | `vc`
 - `sector`（startupのみ）: `launch` | `satellite` | `earth-observation` | `debris` | `exploration` | `manufacturing` | `ground` | `services`
-- `region`: `japan` | `usa` | `africa` | `other`
+- `region`: `japan` | `usa` | `europe` | `china` | `africa` | `other`
 - `type`: `investment` | `partnership` | `customer` | `launch-contract` | `grant` | `spinoff`
 
 ## ローカルでの起動方法
