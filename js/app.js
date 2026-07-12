@@ -477,14 +477,19 @@
 
   // ---------- 検索 ----------
 
+  // スペース・中黒・ハイフン等の有無を無視して比較する
+  function normalizeForSearch(s) {
+    return String(s).toLowerCase().replace(/[\s　・\-–—〈〉（）()]/g, '');
+  }
+
   const searchBox = document.getElementById('search-box');
   searchBox.addEventListener('keydown', (e) => {
     if (e.key !== 'Enter') return;
-    const q = searchBox.value.trim().toLowerCase();
+    const q = normalizeForSearch(searchBox.value.trim());
     if (!q) return;
     const hit = pageData.nodes.find((n) =>
-      n.name.toLowerCase().includes(q) ||
-      (n.nameEn || '').toLowerCase().includes(q));
+      normalizeForSearch(n.name).includes(q) ||
+      normalizeForSearch(n.nameEn || '').includes(q));
     if (hit) {
       selectNode(hit.id);
       centerOnNode(hit.id);

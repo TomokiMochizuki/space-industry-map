@@ -103,15 +103,20 @@
     }[c]));
   }
 
+  // スペース・中黒・ハイフン等の有無を無視して比較する
+  function normalizeForSearch(s) {
+    return String(s).toLowerCase().replace(/[\s　・\-–—〈〉（）()]/g, '');
+  }
+
   function matches(n) {
     if (filterState.region !== 'all' && regionKey(n) !== filterState.region) return false;
     if (filterState.kind !== 'all' && n.kind !== filterState.kind) return false;
     if (filterState.sector !== 'all' &&
         !(n.kind === 'startup' && n.sector === filterState.sector)) return false;
     if (filterState.query) {
-      const q = filterState.query.toLowerCase();
-      const haystack = [n.name, n.nameEn, n.description, n.hq, n.origin]
-        .filter(Boolean).join(' ').toLowerCase();
+      const q = normalizeForSearch(filterState.query);
+      const haystack = normalizeForSearch(
+        [n.name, n.nameEn, n.description, n.hq, n.origin].filter(Boolean).join(' '));
       if (!haystack.includes(q)) return false;
     }
     return true;
