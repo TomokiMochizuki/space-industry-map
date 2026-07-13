@@ -52,7 +52,7 @@ window.FUND_DATA = {
         ] },
         { title: '高頻度打上げに資するロケット製造プロセスの刷新', phase: '第2期', ministry: '経済産業省', budget: '支援総額最大245億円程度（1件あたり上限60億円程度）', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme159/', adoptions: [
           { org: 'スペースワン', nodeId: 'space-one', year: 2025, note: 'ロボティクス技術を活用した固体燃料モータ（カイロス等）の製造プロセス刷新' },
-          { org: 'IHI', nodeId: null, year: 2025, note: '燃焼器一体設計/製造によるロケットエンジン製造プロセスの革新' },
+          { org: 'IHI', nodeId: 'ihi', year: 2025, note: '燃焼器一体設計/製造によるロケットエンジン製造プロセスの革新' },
           { org: 'UACJ', nodeId: null, year: 2025, note: 'ロケット構造体用大型アルミニウム鍛造品の製造プロセス刷新' },
           { org: '東レ・カーボンマジック', nodeId: null, year: 2025, note: '大径円筒成形体・大型3次元形状成形体の自動積層技術' },
           { org: '赤星工業', nodeId: null, year: 2025, note: 'ロケット用推進剤タンクのシリンダ部品製造プロセス開発' },
@@ -142,7 +142,7 @@ window.FUND_DATA = {
           { org: '三菱電機', nodeId: 'mitsubishi-electric', year: 2025, note: '国際競争力のあるフルデジタル通信ペイロードの開発' },
         ] },
         { title: '衛星通信と地上ネットワークの統合運用に向けた周波数共用技術等の開発・実証', phase: '第2期', ministry: '総務省', budget: '支援規模110億円', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme149/', adoptions: [
-          { org: '楽天モバイル', nodeId: null, year: 2026, note: 'ダイナミック周波数共用の開発・実証' },
+          { org: '楽天モバイル', nodeId: 'rakuten-mobile', year: 2026, note: 'ダイナミック周波数共用の開発・実証' },
         ] },
         { title: '次世代地球観測衛星に向けた観測機能高度化技術', phase: '第2期', ministry: '文部科学省', budget: '支援規模100億円程度（A:上限30億円程度／B:上限50億円程度）', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme147/', adoptions: [
           { org: 'Synspective', nodeId: 'synspective', year: 2026, note: 'B) 周波数スキャンSARによる高分解能・広域小型SAR衛星の軌道上実証' },
@@ -156,7 +156,7 @@ window.FUND_DATA = {
         { title: '空間自在利用の実現に向けた技術（デブリ把握・軌道上製造等）', phase: '第2期', ministry: '文部科学省', budget: '支援規模165億円程度', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme121/', adoptions: [
           { org: 'パワーレーザー', nodeId: null, year: 2025, note: '追尾型地上レーザーによるデブリ超解像監視技術および適応型予測制御デブリ除去技術（2課題採択）' },
           { org: 'Star Signal Solutions', nodeId: null, year: 2025, note: '革新的超小型デブリ把握技術とデータ利用実証' },
-          { org: 'IHI', nodeId: null, year: 2025, note: '遠距離から高分解能画像を取得する逆合成開口レーザレーダ（ISAL）技術' },
+          { org: 'IHI', nodeId: 'ihi', year: 2025, note: '遠距離から高分解能画像を取得する逆合成開口レーザレーダ（ISAL）技術' },
           { org: '三菱電機', nodeId: 'mitsubishi-electric', year: 2025, note: '軌道上製造に係る要素技術の開発' },
           { org: '東レ', nodeId: null, year: 2025, note: '宇宙空間向け高機能樹脂材料、軌道上3D積層造形技術の創出' },
         ] },
