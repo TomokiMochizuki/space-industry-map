@@ -126,7 +126,8 @@
     if (filterState.query) {
       const q = normalizeForSearch(filterState.query);
       const haystack = normalizeForSearch(
-        [n.name, n.nameEn, n.description, n.descriptionEn, n.hq, n.origin].filter(Boolean).join(' '));
+        [n.name, n.nameEn, ...(n.aliases || []), n.description, n.descriptionEn, n.hq, n.origin]
+          .filter(Boolean).join(' '));
       if (!haystack.includes(q)) return false;
     }
     return true;

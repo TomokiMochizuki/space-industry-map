@@ -252,6 +252,19 @@ window.FUND_DATA = {
         { title: '月・地球間通信インフラの実現に必要な地球局の開発・実証', phase: '第3期・公募中', ministry: '総務省', budget: '支援総額50億円', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_2/', adoptions: [] },
       ],
     },
+    {
+      name: '分野共通',
+      description: '特定の技術開発テーマに紐づかない横断的な支援。既存採択事業の研究開発環境（試験設備・実証基盤等）を「共通環境整備費」で追加支援するRFP（提案募集）などが含まれる（総支援規模50億円程度）。',
+      themes: [
+        { title: '「共通環境整備費」を活用した研究開発環境の整備（RFPによる追加支援）', phase: '第1期', ministry: '文部科学省', budget: '総支援規模50億円程度（共通環境整備費）', sourceUrl: 'https://fund.jaxa.jp/content/uploads/kekka_rfp.pdf', adoptions: [
+          { org: 'ニコン', nodeId: null, year: 2026, note: '金属3D積層による大型部品の造形プロセス開発の加速（既存テーマ: 宇宙輸送機の軽量・高性能化）' },
+          { org: '東京大学', nodeId: 'university-of-tokyo', year: 2026, note: '低重力環境・共有実証基盤の整備（SX研究開発拠点: 月面開発のための宇宙資源開発拠点、研究代表: 宮本英昭）' },
+          { org: '名古屋大学', nodeId: 'nagoya-university', year: 2026, note: 'デトネーションエンジン・宇宙推進工学革新研究のための共通環境整備（SX研究開発拠点、研究代表: 笠原次郎）' },
+          { org: '京都大学', nodeId: 'kyoto-university', year: 2026, note: '超小型・高出力レーザによる衛星ライダー技術開発の加速のための共通環境整備（研究代表: 野田進）' },
+          { org: '東京大学', nodeId: 'university-of-tokyo', year: 2026, note: '次世代宇宙用太陽電池パネルの信頼性評価基盤（SX研究開発拠点、研究代表: 杉山正和）' },
+        ] },
+      ],
+    },
   ],
   recent: [
     { date: '2025-04', text: '第1期の全22テーマの採択結果公表が完了（52件採択・120機関参画、28都道府県。支援上限額の総計は約2,701億円）。' },
@@ -261,6 +274,7 @@ window.FUND_DATA = {
     { date: '2026-02', text: '基本方針を改定し、第3期（令和7年度補正2,000億円・19テーマ: 総務省310億円・文部科学省950億円・経済産業省740億円）の実施方針・技術開発テーマを決定。基金への措置額は累計8,000億円に。' },
     { date: '2026-04', text: '第3期の公募を順次開始。7月時点で「民間ロケット打上げ実証加速化（STAND）」「衛星応用に向けた光・量子センシング技術」「月・小惑星等の宇宙資源活用」など10テーマが公募中（締切2026年7月〜9月）。' },
     { date: '2026-07', text: '第1期採択のアークエッジ・スペースが月測位（LNSS）実証衛星の製造拠点「新木場ラボ」を新設し、衛星製造フェーズへ移行（初号機は2028〜2029年頃打上げ目標）。' },
+    { date: '2026-07', text: '「共通環境整備費」を活用した研究開発環境整備のRFP（提案募集）による追加支援5件を決定（7月10日公表）。ニコンの金属3D積層プロセスや東大・名大・京大のSX研究開発拠点の試験・実証基盤を増強。' },
   ],
   sources: [
     { title: 'JAXA宇宙戦略基金 公式サイト', url: 'https://fund.jaxa.jp/' },
@@ -280,5 +294,7 @@ window.FUND_DATA = {
     { title: 'Synspective 宇宙戦略基金採択に関する発表', url: 'https://synspective.com/information/2024/spacestrategyfund/' },
     { title: 'Space Compass 宇宙戦略基金採択に関する発表', url: 'https://space-compass.com/news/000089.html' },
     { title: '日本経済新聞「政府の宇宙戦略基金、第3期は19分野に2000億円 実証を加速」', url: 'https://www.nikkei.com/article/DGXZQOSG256940V20C26A2000000/' },
+    { title: 'JAXA宇宙戦略基金 共通環境整備費RFPによる追加支援の決定結果（2026年7月10日）', url: 'https://fund.jaxa.jp/content/uploads/kekka_rfp.pdf' },
+    { title: 'JAXA宇宙戦略基金 共通環境整備費 提案募集（RFP）ページ', url: 'https://fund.jaxa.jp/techlist/rfp/' },
   ],
 };

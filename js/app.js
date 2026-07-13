@@ -513,7 +513,8 @@
     if (!q) return;
     const hit = pageData.nodes.find((n) =>
       normalizeForSearch(n.name).includes(q) ||
-      normalizeForSearch(n.nameEn || '').includes(q));
+      normalizeForSearch(n.nameEn || '').includes(q) ||
+      (n.aliases || []).some((a) => normalizeForSearch(a).includes(q)));
     if (hit) {
       selectNode(hit.id);
       centerOnNode(hit.id);
