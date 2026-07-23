@@ -939,6 +939,28 @@ input:focus-visible,
 
 .fund-sources a:hover { text-decoration: underline; }
 
+/* ---------- ジャンル別まとめページ ---------- */
+
+.genre-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.genre-toc .dir-chip { text-decoration: none; }
+
+.genre-section { scroll-margin-top: 16px; }
+
+.genre-grid { margin-top: 14px; }
+
+.genre-grid .card-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
 /* ---------- モーション設定の尊重 ---------- */
 
 @media (prefers-reduced-motion: reduce) {
