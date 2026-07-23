@@ -16,6 +16,7 @@ window.I18N = (function () {
     ja: {
       'nav.all': '全体', 'nav.jp': '日本', 'nav.us': 'アメリカ', 'nav.eu': 'ヨーロッパ',
       'nav.cn': '中国', 'nav.af': 'アフリカ', 'nav.dir': '企業一覧', 'nav.fund': '宇宙戦略基金',
+      'nav.genres': 'ジャンル別',
       'title.index': '宇宙スタートアップ相関図',
       'sub.index': '宇宙産業エコシステム全体マップ — スタートアップ・大手企業・宇宙機関・大学・投資家のつながり',
       'title.japan': '日本の宇宙開発',
@@ -32,6 +33,8 @@ window.I18N = (function () {
       'sub.companies': '掲載している各組織がどんな事業をしているのかを一覧で紹介',
       'title.fund': '宇宙戦略基金',
       'sub.fund': 'JAXAに造成された総額1兆円規模の基金の現在地 — テーマ・採択企業・直近の動き（2026年7月時点）',
+      'title.genres': 'ジャンル別まとめ',
+      'sub.genres': 'LEO-PNT・SAR衛星・月探査など、注目ジャンルごとの解説と主要プレイヤー',
       'howto.summary': 'この図の見方',
       'howto.body': '丸いノードがスタートアップで、色は<strong>事業分野（大分類）</strong>を表します。■大手企業・★宇宙機関・✚政府・▲大学・◆投資家は形で区別しています。線は組織間の関係（出資・提携・契約など）で、ノードをクリックすると詳細が見られます。',
       'sb.region': '地域', 'sb.sector': '事業分野（大分類）', 'sb.kind': '組織の種類',
@@ -54,6 +57,7 @@ window.I18N = (function () {
     en: {
       'nav.all': 'Overview', 'nav.jp': 'Japan', 'nav.us': 'USA', 'nav.eu': 'Europe',
       'nav.cn': 'China', 'nav.af': 'Africa', 'nav.dir': 'Companies', 'nav.fund': 'Space Strategy Fund',
+      'nav.genres': 'Genres',
       'title.index': 'Space Startup Relationship Map',
       'sub.index': 'A map of the global space industry ecosystem — connections between startups, primes, agencies, universities and investors',
       'title.japan': 'Space Development in Japan',
@@ -70,6 +74,8 @@ window.I18N = (function () {
       'sub.companies': 'What each organization on the map actually does, at a glance',
       'title.fund': "Japan's Space Strategy Fund",
       'sub.fund': 'The current state of the ~¥1 trillion JAXA fund — themes, awardees and recent developments (as of July 2026)',
+      'title.genres': 'Space Industry by Genre',
+      'sub.genres': 'Explainers and key players for LEO-PNT, SAR satellites, lunar exploration and other hot genres',
       'howto.summary': 'How to read this map',
       'howto.body': 'Circle nodes are startups, colored by <strong>business sector</strong>. Major companies (■), space agencies (★), governments (✚), universities (▲) and investors (◆) are distinguished by shape. Lines show relationships (investment, partnerships, contracts). Click a node for details.',
       'sb.region': 'Region', 'sb.sector': 'Business Sector', 'sb.kind': 'Organization Type',
