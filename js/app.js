@@ -48,6 +48,7 @@
   };
 
   const LINK_TYPES = {
+    'acquisition':     { label: '買収・子会社化', labelEn: 'Acquisition & Subsidiary', dash: null, strong: true },
     'investment':      { label: '出資', labelEn: 'Investment', dash: null },
     'partnership':     { label: '提携・共同開発', labelEn: 'Partnership', dash: '6 4' },
     'customer':        { label: '顧客・契約', labelEn: 'Customer & Contracts', dash: '2 3' },
@@ -273,7 +274,8 @@
     .selectAll('line')
     .data(simLinks)
     .join('line')
-    .attr('class', 'link-line')
+    .attr('class', (d) =>
+      (LINK_TYPES[d.type] || {}).strong ? 'link-line link-line--strong' : 'link-line')
     .attr('stroke-dasharray', (d) => (LINK_TYPES[d.type] || {}).dash || null);
 
   const nodeSel = rootGroup.append('g')
@@ -458,10 +460,13 @@
         if (!partner) return '';
         const typeLabel = lbl(LINK_TYPES[l.type] || {}) || l.type;
         const year = l.year ? (EN ? ` (${l.year})` : `（${l.year}年）`) : '';
+        const src = l.sourceUrl
+          ? `<a class="rel-source" href="${escapeHtml(l.sourceUrl)}" target="_blank" rel="noopener noreferrer">${T('d.src')}</a>`
+          : '';
         return `<div class="relation-item" data-node="${partner.id}">` +
           `<div class="rel-partner">${escapeHtml(displayName(partner))}</div>` +
-          `<div class="rel-label">${escapeHtml(l.label || '')}${year}</div>` +
-          `<div class="rel-type">${escapeHtml(typeLabel)}</div></div>`;
+          `<div class="rel-label">${escapeHtml(lbl(l) || '')}${year}</div>` +
+          `<div class="rel-type">${escapeHtml(typeLabel)}${src}</div></div>`;
       })
       .join('');
 
@@ -486,7 +491,8 @@
     detailPanel.hidden = false;
 
     detailContent.querySelectorAll('.relation-item').forEach((el) => {
-      el.addEventListener('click', () => {
+      el.addEventListener('click', (ev) => {
+        if (ev.target.closest('a')) return; // 出典リンクはノード選択を発火させない
         selectNode(el.dataset.node);
         centerOnNode(el.dataset.node);
       });

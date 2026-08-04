@@ -357,6 +357,10 @@ input:focus-visible,
   stroke-width: 1.8px;
 }
 
+/* 買収・子会社化＝資本関係として最も強い結合。実線＋太線で他の線種と区別する */
+.link-line--strong { stroke-width: 2.4px; }
+.link-line--strong.highlighted { stroke-width: 3.2px; }
+
 .node-label {
   font-family: var(--font-body);
   font-size: 10px;
@@ -534,6 +538,15 @@ input:focus-visible,
   color: var(--ink-3);
   margin-top: 3px;
 }
+
+.relation-item .rel-source {
+  margin-left: 8px;
+  color: var(--accent, var(--ink-2));
+  text-decoration: none;
+  border-bottom: 1px dotted currentColor;
+}
+
+.relation-item .rel-source:hover { color: var(--ink); }
 
 /* ---------- フッター ---------- */
 
