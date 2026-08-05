@@ -37,7 +37,7 @@
 
 ### 関係の種類（線種で区別）
 
-出資 ／ 提携・共同開発 ／ 顧客・契約 ／ 打上げ契約 ／ 公的プログラム・助成 ／ スピンオフ・出自
+買収・子会社化（実線・太） ／ 出資 ／ 提携・共同開発 ／ 顧客・契約 ／ 打上げ契約 ／ 公的プログラム・助成 ／ スピンオフ・出自
 
 ## 使い方
 
@@ -70,18 +70,28 @@
 ```js
 // ノード（組織）
 { id: 'example', name: '例社', nameEn: 'Example', kind: 'startup',
-  sector: 'launch', region: 'japan', founded: 2020, hq: '東京都',
-  origin: null, funding: '約10億円', listed: null, description: '…' }
+  sector: 'launch', region: 'japan', founded: 2020,
+  hq: '東京都', hqEn: 'Tokyo, Japan',
+  origin: null, funding: '約10億円', listed: null,
+  description: '…', descriptionEn: '…' }
 
 // リンク（関係）: source / target には node の id を指定
+// labelEn は英語モードの表示、sourceUrl は詳細パネルの「出典 ↗」リンクになる
 { source: 'example', target: 'jaxa', type: 'grant',
-  label: 'J-SPARC共創', year: 2024 }
+  label: 'J-SPARC共創', labelEn: 'J-SPARC co-creation', year: 2024,
+  sourceUrl: 'https://example.com/press-release' }
 ```
 
 - `kind`: `startup` | `corporation` | `agency` | `government` | `university` | `vc`
 - `sector`（startupのみ）: `launch` | `satellite` | `earth-observation` | `debris` | `exploration` | `manufacturing` | `ground` | `services`
 - `region`: `japan` | `usa` | `europe` | `china` | `africa` | `other`
-- `type`: `investment` | `partnership` | `customer` | `launch-contract` | `grant` | `spinoff`
+- `type`: `acquisition`（source=親会社） | `investment` | `partnership` | `customer` | `launch-contract` | `grant` | `spinoff`
+
+編集後は整合性チェックを実行してからコミットしてください:
+
+```sh
+node scripts/validate-data.js   # dangling参照・重複・未知の分類値を検出し、孤立ノード数を表示
+```
 
 ## ローカルでの起動方法
 

@@ -25,6 +25,10 @@
     return EN ? (n.descriptionEn || n.description) : n.description;
   }
 
+  function displayHq(n) {
+    return EN ? (n.hqEn || n.hq) : n.hq;
+  }
+
   // ---------- 大分類の定義 ----------
 
   const SECTORS = {
@@ -48,6 +52,7 @@
   };
 
   const LINK_TYPES = {
+    'acquisition':     { label: '買収・子会社化', labelEn: 'Acquisition & Subsidiary', dash: null, strong: true },
     'investment':      { label: '出資', labelEn: 'Investment', dash: null },
     'partnership':     { label: '提携・共同開発', labelEn: 'Partnership', dash: '6 4' },
     'customer':        { label: '顧客・契約', labelEn: 'Customer & Contracts', dash: '2 3' },
@@ -228,9 +233,31 @@
 
   const rootGroup = svg.append('g');
 
+  // 800ノード規模だと全ラベルの常時表示は重なって読めない。
+  // 引きでは主要ノードだけ、寄るほど周辺ノードの名前が現れるようにする。
+  // 閾値は全体表示時の実倍率（全体図で約0.27、地域ページで0.4〜0.6）に合わせている
+  const LABEL_ZOOM_STEPS = [
+    { scale: 0.45, minDegree: MAJOR_LABEL_DEGREE },
+    { scale: 0.9, minDegree: 2 },
+    { scale: 1.6, minDegree: 1 },
+    { scale: Infinity, minDegree: 0 },
+  ];
+  let labelMinDegree = LABEL_ZOOM_STEPS[0].minDegree;
+
+  function minDegreeForScale(scale) {
+    return LABEL_ZOOM_STEPS.find((s) => scale < s.scale).minDegree;
+  }
+
   const zoom = d3.zoom()
     .scaleExtent([0.2, 5])
-    .on('zoom', (event) => rootGroup.attr('transform', event.transform));
+    .on('zoom', (event) => {
+      rootGroup.attr('transform', event.transform);
+      const next = minDegreeForScale(event.transform.k);
+      if (next !== labelMinDegree) {
+        labelMinDegree = next;
+        updateLabelVisibility();
+      }
+    });
   svg.call(zoom);
 
   // d3.forceLink は source/target をオブジェクト参照へ置換するため複製を渡す
@@ -261,7 +288,12 @@
     return d3.symbol().type(SHAPE_SYMBOLS[shape]).size(r * r * Math.PI)();
   }
 
+  // 800ノード規模では画面上で収束させると十数秒かかるため、描画前にまとめて
+  // 計算しておく。200ティックで alpha は0.01まで下がる（それ以上は見た目が変わらない）
+  const WARMUP_TICKS = 200;
+
   const simulation = d3.forceSimulation(simNodes)
+    .stop()
     .force('link', d3.forceLink(simLinks).id((d) => d.id).distance(90).strength(0.35))
     .force('charge', d3.forceManyBody().strength(-280))
     .force('center', d3.forceCenter(width / 2, height / 2))
@@ -273,7 +305,8 @@
     .selectAll('line')
     .data(simLinks)
     .join('line')
-    .attr('class', 'link-line')
+    .attr('class', (d) =>
+      (LINK_TYPES[d.type] || {}).strong ? 'link-line link-line--strong' : 'link-line')
     .attr('stroke-dasharray', (d) => (LINK_TYPES[d.type] || {}).dash || null);
 
   const nodeSel = rootGroup.append('g')
@@ -299,7 +332,42 @@
     .attr('text-anchor', 'middle')
     .text((d) => displayName(d));
 
-  simulation.on('tick', () => {
+  updateLabelVisibility(); // 初期倍率（等倍）に応じた絞り込みを最初から効かせる
+
+  /**
+   * 表示中のノードの主要部分が画面に収まる倍率・位置へ移動する。
+   * 関係線を持たないノードは斥力で外周へ大きく散るため、全域に合わせると
+   * 中心のつながりが読めないほど縮む。分位点で外れ値を落として範囲を決める。
+   */
+  const FIT_QUANTILE = 0.06; // 上下それぞれ6%を外れ値として無視する
+  const FIT_SCALE_RANGE = [0.5, 2];
+
+  function quantileRange(values) {
+    const sorted = [...values].sort((a, b) => a - b);
+    const lo = sorted[Math.floor(sorted.length * FIT_QUANTILE)];
+    const hi = sorted[Math.ceil(sorted.length * (1 - FIT_QUANTILE)) - 1];
+    return [lo, hi];
+  }
+
+  function fitToBounds(duration = 600) {
+    const visible = simNodes.filter((n) => nodeVisible(n) && Number.isFinite(n.x));
+    if (!visible.length) return;
+
+    const [x0, x1] = quantileRange(visible.map((n) => n.x));
+    const [y0, y1] = quantileRange(visible.map((n) => n.y));
+    const pad = 50;
+    const w = Math.max(1, x1 - x0) + pad * 2;
+    const h = Math.max(1, y1 - y0) + pad * 2;
+
+    const raw = Math.min(width / w, height / h);
+    const k = Math.min(FIT_SCALE_RANGE[1], Math.max(FIT_SCALE_RANGE[0], raw));
+    const t = d3.zoomIdentity
+      .translate(width / 2 - ((x0 + x1) / 2) * k, height / 2 - ((y0 + y1) / 2) * k)
+      .scale(k);
+    svg.transition().duration(duration).call(zoom.transform, t);
+  }
+
+  function renderPositions() {
     linkSel
       .attr('x1', (d) => d.source.x)
       .attr('y1', (d) => d.source.y)
@@ -309,7 +377,14 @@
     labelSel
       .attr('x', (d) => d.x)
       .attr('y', (d) => d.y + nodeRadius(d) + 12);
-  });
+  }
+
+  // 画面上でアニメーションさせず、あらかじめ配置を確定させてから一度で描く
+  for (let i = 0; i < WARMUP_TICKS; i += 1) simulation.tick();
+  renderPositions();
+  fitToBounds(0);
+
+  simulation.on('tick', renderPositions);
 
   function onDragStart(event, d) {
     if (!event.active) simulation.alphaTarget(0.25).restart();
@@ -335,9 +410,15 @@
     return nodeVisible(l.source) && nodeVisible(l.target);
   }
 
+  /** ラベルはフィルタとズーム倍率の両方を満たすものだけ出す */
+  function updateLabelVisibility() {
+    labelSel.attr('display', (d) =>
+      (nodeVisible(d) && (degree.get(d.id) || 0) >= labelMinDegree ? null : 'none'));
+  }
+
   function applyFilters() {
     nodeSel.attr('display', (d) => (nodeVisible(d) ? null : 'none'));
-    labelSel.attr('display', (d) => (nodeVisible(d) ? null : 'none'));
+    updateLabelVisibility();
     linkSel.attr('display', (d) => (linkVisible(d) ? null : 'none'));
   }
 
@@ -380,7 +461,7 @@
     const region = lbl(REGIONS[regionKey(d)] || {}) || '';
     tooltip.innerHTML =
       `<div class="tt-name">${escapeHtml(displayName(d))}</div>` +
-      `<div class="tt-sub">${[sector, region, d.hq].filter(Boolean).map(escapeHtml).join(' / ')}</div>`;
+      `<div class="tt-sub">${[sector, region, displayHq(d)].filter(Boolean).map(escapeHtml).join(' / ')}</div>`;
     tooltip.hidden = false;
     const rect = graphArea.getBoundingClientRect();
     const x = Math.min(event.clientX - rect.left + 14, rect.width - 290);
@@ -440,7 +521,7 @@
 
     const metaRows = [
       [T('d.founded'), n.founded],
-      [T('d.hq'), n.hq],
+      [T('d.hq'), displayHq(n)],
       [T('d.origin'), n.origin],
       [T('d.funding'), n.funding],
       [T('d.listed'), n.listed],
@@ -458,10 +539,13 @@
         if (!partner) return '';
         const typeLabel = lbl(LINK_TYPES[l.type] || {}) || l.type;
         const year = l.year ? (EN ? ` (${l.year})` : `（${l.year}年）`) : '';
+        const src = l.sourceUrl
+          ? `<a class="rel-source" href="${escapeHtml(l.sourceUrl)}" target="_blank" rel="noopener noreferrer">${T('d.src')}</a>`
+          : '';
         return `<div class="relation-item" data-node="${partner.id}">` +
           `<div class="rel-partner">${escapeHtml(displayName(partner))}</div>` +
-          `<div class="rel-label">${escapeHtml(l.label || '')}${year}</div>` +
-          `<div class="rel-type">${escapeHtml(typeLabel)}</div></div>`;
+          `<div class="rel-label">${escapeHtml(lbl(l) || '')}${year}</div>` +
+          `<div class="rel-type">${escapeHtml(typeLabel)}${src}</div></div>`;
       })
       .join('');
 
@@ -486,7 +570,8 @@
     detailPanel.hidden = false;
 
     detailContent.querySelectorAll('.relation-item').forEach((el) => {
-      el.addEventListener('click', () => {
+      el.addEventListener('click', (ev) => {
+        if (ev.target.closest('a')) return; // 出典リンクはノード選択を発火させない
         selectNode(el.dataset.node);
         centerOnNode(el.dataset.node);
       });
@@ -546,9 +631,9 @@
   document.getElementById('reset-view').addEventListener('click', () => {
     deselect();
     searchBox.value = '';
-    svg.transition().duration(400).call(zoom.transform, d3.zoomIdentity);
     document.querySelectorAll('.filter-item input').forEach((el) => { el.checked = true; });
     filterState = createDefaultFilterState();
     applyFilters();
+    fitToBounds(400);
   });
 })();

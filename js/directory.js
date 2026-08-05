@@ -17,6 +17,10 @@
     return EN && def.labelEn ? def.labelEn : def.label;
   }
 
+  function displayHq(n) {
+    return EN ? (n.hqEn || n.hq) : n.hq;
+  }
+
   const SECTORS = {
     'launch':            { label: '打上げ・宇宙輸送', labelEn: 'Launch & Transportation', cssVar: '--sector-launch' },
     'satellite':         { label: '衛星開発・製造', labelEn: 'Satellite Development', cssVar: '--sector-satellite' },
@@ -143,7 +147,7 @@
 
     const facts = [
       n.founded ? (EN ? `Founded ${n.founded}` : `${n.founded}年設立`) : null,
-      n.hq || null,
+      displayHq(n) || null,
       n.funding ? (EN ? `Funding: ${n.funding}` : `調達 ${n.funding}`) : null,
       n.listed ? (EN ? `Listed: ${n.listed}` : `上場: ${n.listed}`) : null,
     ].filter(Boolean).map(escapeHtml).join('　·　');
