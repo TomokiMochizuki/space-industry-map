@@ -25,6 +25,10 @@
     return EN ? (n.descriptionEn || n.description) : n.description;
   }
 
+  function displayHq(n) {
+    return EN ? (n.hqEn || n.hq) : n.hq;
+  }
+
   // ---------- 大分類の定義 ----------
 
   const SECTORS = {
@@ -457,7 +461,7 @@
     const region = lbl(REGIONS[regionKey(d)] || {}) || '';
     tooltip.innerHTML =
       `<div class="tt-name">${escapeHtml(displayName(d))}</div>` +
-      `<div class="tt-sub">${[sector, region, d.hq].filter(Boolean).map(escapeHtml).join(' / ')}</div>`;
+      `<div class="tt-sub">${[sector, region, displayHq(d)].filter(Boolean).map(escapeHtml).join(' / ')}</div>`;
     tooltip.hidden = false;
     const rect = graphArea.getBoundingClientRect();
     const x = Math.min(event.clientX - rect.left + 14, rect.width - 290);
@@ -517,7 +521,7 @@
 
     const metaRows = [
       [T('d.founded'), n.founded],
-      [T('d.hq'), n.hq],
+      [T('d.hq'), displayHq(n)],
       [T('d.origin'), n.origin],
       [T('d.funding'), n.funding],
       [T('d.listed'), n.listed],
