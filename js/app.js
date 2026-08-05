@@ -289,8 +289,8 @@
   }
 
   // 800ノード規模では画面上で収束させると十数秒かかるため、描画前にまとめて
-  // 計算しておく。300ティックで alpha はほぼ0まで下がり、所要は1.5秒程度
-  const WARMUP_TICKS = 300;
+  // 計算しておく。200ティックで alpha は0.01まで下がる（それ以上は見た目が変わらない）
+  const WARMUP_TICKS = 200;
 
   const simulation = d3.forceSimulation(simNodes)
     .stop()
