@@ -229,9 +229,31 @@
 
   const rootGroup = svg.append('g');
 
+  // 800ノード規模だと全ラベルの常時表示は重なって読めない。
+  // 引きでは主要ノードだけ、寄るほど周辺ノードの名前が現れるようにする。
+  // 閾値は全体表示時の実倍率（全体図で約0.27、地域ページで0.4〜0.6）に合わせている
+  const LABEL_ZOOM_STEPS = [
+    { scale: 0.45, minDegree: MAJOR_LABEL_DEGREE },
+    { scale: 0.9, minDegree: 2 },
+    { scale: 1.6, minDegree: 1 },
+    { scale: Infinity, minDegree: 0 },
+  ];
+  let labelMinDegree = LABEL_ZOOM_STEPS[0].minDegree;
+
+  function minDegreeForScale(scale) {
+    return LABEL_ZOOM_STEPS.find((s) => scale < s.scale).minDegree;
+  }
+
   const zoom = d3.zoom()
     .scaleExtent([0.2, 5])
-    .on('zoom', (event) => rootGroup.attr('transform', event.transform));
+    .on('zoom', (event) => {
+      rootGroup.attr('transform', event.transform);
+      const next = minDegreeForScale(event.transform.k);
+      if (next !== labelMinDegree) {
+        labelMinDegree = next;
+        updateLabelVisibility();
+      }
+    });
   svg.call(zoom);
 
   // d3.forceLink は source/target をオブジェクト参照へ置換するため複製を渡す
@@ -262,7 +284,12 @@
     return d3.symbol().type(SHAPE_SYMBOLS[shape]).size(r * r * Math.PI)();
   }
 
+  // 800ノード規模では画面上で収束させると十数秒かかるため、描画前にまとめて
+  // 計算しておく。300ティックで alpha はほぼ0まで下がり、所要は1.5秒程度
+  const WARMUP_TICKS = 300;
+
   const simulation = d3.forceSimulation(simNodes)
+    .stop()
     .force('link', d3.forceLink(simLinks).id((d) => d.id).distance(90).strength(0.35))
     .force('charge', d3.forceManyBody().strength(-280))
     .force('center', d3.forceCenter(width / 2, height / 2))
@@ -301,7 +328,42 @@
     .attr('text-anchor', 'middle')
     .text((d) => displayName(d));
 
-  simulation.on('tick', () => {
+  updateLabelVisibility(); // 初期倍率（等倍）に応じた絞り込みを最初から効かせる
+
+  /**
+   * 表示中のノードの主要部分が画面に収まる倍率・位置へ移動する。
+   * 関係線を持たないノードは斥力で外周へ大きく散るため、全域に合わせると
+   * 中心のつながりが読めないほど縮む。分位点で外れ値を落として範囲を決める。
+   */
+  const FIT_QUANTILE = 0.06; // 上下それぞれ6%を外れ値として無視する
+  const FIT_SCALE_RANGE = [0.5, 2];
+
+  function quantileRange(values) {
+    const sorted = [...values].sort((a, b) => a - b);
+    const lo = sorted[Math.floor(sorted.length * FIT_QUANTILE)];
+    const hi = sorted[Math.ceil(sorted.length * (1 - FIT_QUANTILE)) - 1];
+    return [lo, hi];
+  }
+
+  function fitToBounds(duration = 600) {
+    const visible = simNodes.filter((n) => nodeVisible(n) && Number.isFinite(n.x));
+    if (!visible.length) return;
+
+    const [x0, x1] = quantileRange(visible.map((n) => n.x));
+    const [y0, y1] = quantileRange(visible.map((n) => n.y));
+    const pad = 50;
+    const w = Math.max(1, x1 - x0) + pad * 2;
+    const h = Math.max(1, y1 - y0) + pad * 2;
+
+    const raw = Math.min(width / w, height / h);
+    const k = Math.min(FIT_SCALE_RANGE[1], Math.max(FIT_SCALE_RANGE[0], raw));
+    const t = d3.zoomIdentity
+      .translate(width / 2 - ((x0 + x1) / 2) * k, height / 2 - ((y0 + y1) / 2) * k)
+      .scale(k);
+    svg.transition().duration(duration).call(zoom.transform, t);
+  }
+
+  function renderPositions() {
     linkSel
       .attr('x1', (d) => d.source.x)
       .attr('y1', (d) => d.source.y)
@@ -311,7 +373,14 @@
     labelSel
       .attr('x', (d) => d.x)
       .attr('y', (d) => d.y + nodeRadius(d) + 12);
-  });
+  }
+
+  // 画面上でアニメーションさせず、あらかじめ配置を確定させてから一度で描く
+  for (let i = 0; i < WARMUP_TICKS; i += 1) simulation.tick();
+  renderPositions();
+  fitToBounds(0);
+
+  simulation.on('tick', renderPositions);
 
   function onDragStart(event, d) {
     if (!event.active) simulation.alphaTarget(0.25).restart();
@@ -337,9 +406,15 @@
     return nodeVisible(l.source) && nodeVisible(l.target);
   }
 
+  /** ラベルはフィルタとズーム倍率の両方を満たすものだけ出す */
+  function updateLabelVisibility() {
+    labelSel.attr('display', (d) =>
+      (nodeVisible(d) && (degree.get(d.id) || 0) >= labelMinDegree ? null : 'none'));
+  }
+
   function applyFilters() {
     nodeSel.attr('display', (d) => (nodeVisible(d) ? null : 'none'));
-    labelSel.attr('display', (d) => (nodeVisible(d) ? null : 'none'));
+    updateLabelVisibility();
     linkSel.attr('display', (d) => (linkVisible(d) ? null : 'none'));
   }
 
@@ -552,9 +627,9 @@
   document.getElementById('reset-view').addEventListener('click', () => {
     deselect();
     searchBox.value = '';
-    svg.transition().duration(400).call(zoom.transform, d3.zoomIdentity);
     document.querySelectorAll('.filter-item input').forEach((el) => { el.checked = true; });
     filterState = createDefaultFilterState();
     applyFilters();
+    fitToBounds(400);
   });
 })();
