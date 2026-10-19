@@ -75,6 +75,11 @@ function checkNodes(nodes) {
     if (n.aliases != null && !Array.isArray(n.aliases)) {
       errors.push(`${at}: aliases は配列である必要があります`);
     }
+    if (n.verifiedAt != null) {
+      const parsed = new Date(n.verifiedAt);
+      if (!Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== n.verifiedAt) errors.push(`${at}: verifiedAt が不正`);
+      if (!Array.isArray(n.sourceUrls) || !n.sourceUrls.length || n.sourceUrls.some(url => typeof url !== 'string' || !/^https:\/\//.test(url))) errors.push(`${at}: 確認済みの組織にはHTTPSの出典が必要です`);
+    }
 
     if (!n.description) warnings.push(`${at}: description がありません`);
     if (!n.descriptionEn) warnings.push(`${at}: descriptionEn がありません`);
@@ -125,6 +130,11 @@ function checkLinks(links, nodeIds) {
     if (l.sourceUrl != null && !/^https:\/\//.test(l.sourceUrl)) {
       errors.push(`${at}: sourceUrl は https である必要があります "${l.sourceUrl}"`);
     }
+    for (const field of ['announcedAt', 'verifiedAt']) if (l[field] != null) {
+      const parsed = new Date(l[field]);
+      if (!Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== l[field]) errors.push(`${at}: ${field} が不正`);
+    }
+    if (l.verifiedAt && !l.sourceUrl) errors.push(`${at}: 確認済みの関係には出典が必要です`);
   });
 }
 

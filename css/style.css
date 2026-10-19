@@ -975,6 +975,34 @@ input:focus-visible,
 }
 
 /* ---------- モーション設定の尊重 ---------- */
+.research-tools { max-width: 1440px; margin: 0 auto; }
+.tool-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+.tool-tabs a { text-decoration: none; }
+.tool-form { display: flex; flex-wrap: wrap; gap: 16px; align-items: end; margin: 20px 0; }
+.tool-form > div { flex: 1 1 220px; }
+.tool-form label { display: block; font-size: .85rem; margin-bottom: 8px; }
+.tool-form input, .tool-form select, #dir-freshness { width: 100%; min-height: 42px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 5px; background: var(--bg-panel); color: var(--ink); font: inherit; }
+.tool-form button { min-height: 42px; }
+.tool-note, .detail-verified { font-size: .8rem; color: var(--ink-2); line-height: 1.8; }
+.detail-verified a, .research-tools a, .card-facts a { color: var(--accent); }
+.connection-path, .update-list { list-style: none; padding: 0; margin: 24px 0; }
+.connection-path > li { border-left: 2px solid var(--accent); padding: 0 0 24px 20px; }
+.connection-path h3 { margin: 0 0 12px; }
+.connection-edge { border: 1px solid var(--line); border-radius: 8px; padding: 16px; line-height: 1.8; }
+.comparison-scroll { overflow-x: auto; margin: 24px 0; }
+.comparison-table { width: 100%; min-width: 640px; border-collapse: collapse; line-height: 1.8; }
+.comparison-table caption { text-align: left; padding-bottom: 12px; font-weight: 700; }
+.comparison-table th, .comparison-table td { text-align: left; vertical-align: top; padding: 14px; border: 1px solid var(--line); min-width: 180px; max-width: 360px; overflow-wrap: anywhere; }
+.comparison-table th:first-child { min-width: 120px; }
+.remove-compare { margin-left: 10px; background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 4px; padding: 3px 9px; cursor: pointer; }
+.freshness { display: inline-block; border: 1px solid currentColor; border-radius: 4px; font-size: .75rem; padding: 2px 6px; }
+.freshness.recent { color: var(--accent); }
+.freshness.stale, .freshness.unknown { color: var(--ink-2); }
+.update-list { display: grid; gap: 16px; }
+.update-list h2 { font-size: 1rem; line-height: 1.7; }
+.update-list details { margin: 12px 0; line-height: 1.8; }
+.update-list summary { cursor: pointer; }
+.research-tools :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }

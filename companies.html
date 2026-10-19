@@ -27,6 +27,7 @@
       <a href="companies.html" class="nav-link active" data-i18n="nav.dir">企業一覧</a>
       <a href="fund.html" class="nav-link" data-i18n="nav.fund">宇宙戦略基金</a>
       <a href="genres.html" class="nav-link" data-i18n="nav.genres">ジャンル別</a>
+      <a href="tools.html" class="nav-link" data-i18n="nav.tools">調べる・比較</a>
     </nav>
     <div class="header-controls">
       <input type="search" id="dir-search" data-i18n-ph="search.ph.dir" placeholder="企業名・事業内容で検索…" autocomplete="off" aria-label="企業名・事業内容で検索">
@@ -40,6 +41,8 @@
       <div class="dir-filter-group" id="dir-kind-filters" role="group" aria-label="組織種別フィルタ"></div>
       <div class="dir-filter-group" id="dir-sector-filters" role="group" aria-label="分野フィルタ"></div>
       <div class="dir-count" id="dir-count"></div>
+      <label for="dir-freshness" id="dir-freshness-label">更新確認</label>
+      <select id="dir-freshness"></select>
     </div>
     <div class="dir-grid" id="dir-grid"></div>
     <p class="dir-empty" id="dir-empty" hidden>該当する組織が見つかりませんでした。フィルタや検索語を変えてみてください。</p>
@@ -51,6 +54,7 @@
 
   <script src="js/i18n.js"></script>
   <script src="js/data.js"></script>
+  <script src="js/graph-utils.js"></script>
   <script src="js/directory.js"></script>
 </body>
 </html>

@@ -545,7 +545,8 @@
         return `<div class="relation-item" data-node="${partner.id}">` +
           `<div class="rel-partner">${escapeHtml(displayName(partner))}</div>` +
           `<div class="rel-label">${escapeHtml(lbl(l) || '')}${year}</div>` +
-          `<div class="rel-type">${escapeHtml(typeLabel)}${src}</div></div>`;
+          `<div class="rel-type">${escapeHtml(typeLabel)}${src}</div>` +
+          (l.verifiedAt ? `<div class="rel-type">${EN ? 'Update checked' : '更新確認'}: ${escapeHtml(l.verifiedAt)}</div>` : '') + '</div>';
       })
       .join('');
 
@@ -562,6 +563,9 @@
       (subName ? `<div class="detail-name-en">${escapeHtml(subName)}</div>` : '') +
       siteLink +
       (desc ? `<p class="detail-desc">${escapeHtml(desc)}</p>` : '') +
+      (n.verifiedAt ? `<p class="detail-verified">${EN ? 'Update checked' : '更新確認'}: ${escapeHtml(n.verifiedAt)} ` +
+        (n.sourceUrls || []).map((url, i) => `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${T('d.src')} ${i + 1}</a>`).join(' · ') + '</p>' : `<p class="detail-verified">${EN ? 'Check date not recorded' : '確認日未記録'}</p>`) +
+      `<p><a href="tools.html?view=compare&ids=${encodeURIComponent(n.id)}">${EN ? 'Compare this organization' : 'この組織を比較する'}</a> · <a href="tools.html?view=path&from=${encodeURIComponent(n.id)}">${EN ? 'Find connections' : 'つながりを探す'}</a></p>` +
       meta +
       (relations
         ? `<div class="detail-links"><h4>${T('d.rel')} (${nodeRelations(id).length})</h4>${relations}</div>`

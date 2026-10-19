@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>調べる・比較・更新履歴 | Space Industry Map</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="directory-page">
+  <header class="site-header">
+    <div class="header-title">
+      <div class="eyebrow">SPACE INDUSTRY MAP — RESEARCH TOOLS</div>
+      <h1 id="tools-title">調べる・比較・更新履歴</h1>
+      <p class="subtitle" id="tools-subtitle"></p>
+    </div>
+    <nav class="region-nav" aria-label="ページ">
+      <a href="index.html" class="nav-link" data-i18n="nav.all">全体</a>
+      <a href="companies.html" class="nav-link" data-i18n="nav.dir">企業一覧</a>
+      <a href="fund.html" class="nav-link" data-i18n="nav.fund">宇宙戦略基金</a>
+      <a href="genres.html" class="nav-link" data-i18n="nav.genres">ジャンル別</a>
+      <a href="tools.html" class="nav-link active" data-i18n="nav.tools">調べる・比較</a>
+    </nav>
+    <div class="header-controls"><button id="lang-toggle" type="button" class="lang-btn" aria-label="Language"></button></div>
+  </header>
+  <main class="directory-main research-tools">
+    <nav id="tool-tabs" class="tool-tabs" aria-label="Research tools"></nav>
+    <div id="tool-content"></div>
+    <datalist id="organization-options"></datalist>
+    <noscript>このページの利用にはJavaScriptを有効にしてください。 / Enable JavaScript to use these tools.</noscript>
+  </main>
+  <footer class="site-footer"><p data-i18n="footer.map"></p></footer>
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/update-history.js"></script>
+  <script src="js/graph-utils.js"></script>
+  <script src="js/tools.js"></script>
+</body>
+</html>
