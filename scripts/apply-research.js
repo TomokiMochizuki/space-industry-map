@@ -27,8 +27,8 @@ const LINK_TYPES = ['acquisition', 'investment', 'partnership', 'customer',
   'launch-contract', 'grant', 'spinoff'];
 
 const NODE_FIELDS = ['id', 'name', 'nameEn', 'kind', 'sector', 'region', 'founded', 'hq',
-  'origin', 'funding', 'listed', 'url', 'description', 'descriptionEn'];
-const LINK_FIELDS = ['source', 'target', 'type', 'label', 'labelEn', 'year', 'sourceUrl'];
+  'origin', 'funding', 'listed', 'url', 'description', 'descriptionEn', 'verifiedAt', 'sourceUrls'];
+const LINK_FIELDS = ['source', 'target', 'type', 'label', 'labelEn', 'year', 'sourceUrl', 'announcedAt', 'verifiedAt'];
 
 const rejected = [];
 
@@ -53,10 +53,12 @@ function q(s) {
 function val(v) {
   if (v === null || v === undefined || v === '') return 'null';
   if (typeof v === 'number') return String(v);
+  if (Array.isArray(v)) return JSON.stringify(v);
   return q(v);
 }
 
 function formatNode(n) {
+  n = { ...n, sourceUrls: n.sourceUrls || [n.sourceUrl] };
   const parts = NODE_FIELDS.map((f) => `${f}: ${val(n[f])}`);
   return '    { ' + parts.join(', ') + ' },';
 }

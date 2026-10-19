@@ -123,6 +123,8 @@
   }
 
   function matches(n) {
+    const freshness = document.getElementById('dir-freshness').value;
+    if (freshness !== 'all' && window.GraphQueries.freshness(n.verifiedAt) !== freshness) return false;
     if (filterState.region !== 'all' && regionKey(n) !== filterState.region) return false;
     if (filterState.kind !== 'all' && n.kind !== filterState.kind) return false;
     if (filterState.sector !== 'all' &&
@@ -171,7 +173,8 @@
       ${facts ? `<div class="card-facts">${facts}</div>` : ''}
       ${n.origin ? `<div class="card-origin">${T('d.origin')}: ${escapeHtml(n.origin)}</div>` : ''}
       <p class="card-desc">${escapeHtml(desc || '')}</p>
-      <div class="card-links">${siteLink}${mapLink}</div>
+      ${n.verifiedAt ? `<p class="card-facts">${EN ? 'Update checked' : '更新確認'}: ${escapeHtml(n.verifiedAt)} ` + (n.sourceUrls || []).map((url, i) => `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${T('d.src')} ${i + 1}</a>`).join(' · ') + '</p>' : `<p class="card-facts">${EN ? 'Check date not recorded' : '確認日未記録'}</p>`}
+      <div class="card-links">${siteLink}${mapLink}<a class="dir-map-link" href="tools.html?view=compare&ids=${encodeURIComponent(n.id)}">${EN ? 'Compare' : '比較する'}</a></div>
     </article>`;
   }
 
@@ -190,5 +193,14 @@
     setFilter({ query: e.target.value.trim() });
   });
 
+  const freshnessSelect = document.getElementById('dir-freshness');
+  document.getElementById('dir-freshness-label').textContent = EN ? 'Update verification' : '更新確認';
+  freshnessSelect.innerHTML = [
+    ['all', EN ? 'All verification states' : '確認状況: すべて'],
+    ['recent', EN ? 'Checked within 90 days' : '90日以内に更新確認'],
+    ['stale', EN ? 'Review due (over 90 days)' : '要再確認（90日超）'],
+    ['unknown', EN ? 'Check date not recorded' : '確認日未記録']
+  ].map(([value, label]) => `<option value="${value}">${label}</option>`).join('');
+  freshnessSelect.addEventListener('change', render);
   render();
 })();

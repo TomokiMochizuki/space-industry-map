@@ -1,6 +1,6 @@
 /* ==========================================================================
    宇宙戦略基金 特設ページ — データ
-   2026年7月時点の調査に基づく。JAXA宇宙戦略基金公式サイト（fund.jaxa.jp）の
+   既存調査を2026年10月19日に一部更新。JAXA宇宙戦略基金公式サイト（fund.jaxa.jp）の
    テーマ一覧・採択結果ページ・採択結果PDF、内閣府・各省庁の公表資料で確認済み。
    個別の契約金額はJAXA公式では非公表のため、原則テーマの支援規模（上限）を記載。
    adoptions[].nodeId は相関図（js/data.js）の該当ノードid（なければnull）。
@@ -73,9 +73,9 @@ window.FUND_DATA = {
         { title: 'スマート射場の実現に向けた基盤システム技術', phase: '第2期', ministry: '文部科学省', budget: '支援総額85億円程度', sourceUrl: 'https://fund.jaxa.jp/techlist/theme2_6/', adoptions: [
           { org: '（採択者なし）', nodeId: null, year: 2026, note: '2026年3月公表の審査結果では採択に至らず' },
         ] },
-        { title: '民間ロケット打上げ実証加速化（STAND）', phase: '第3期・公募中', ministry: '経済産業省', budget: '支援総額最大240億円（1件あたり上限120億円・2件程度）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_15/', adoptions: [] },
-        { title: '打上げシステムへの洋上活用技術', phase: '第3期・公募中', ministry: '文部科学省', budget: '支援総額90億円（1件程度）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_6/', adoptions: [] },
-        { title: '宇宙輸送機の大気圏再突入における熱防護技術', phase: '第3期・公募中', ministry: '文部科学省', budget: '支援総額95億円（1件あたり上限35億円・4件程度）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_7/', adoptions: [] },
+        { title: '民間ロケット打上げ実証加速化（STAND）', phase: '第3期', ministry: '経済産業省', budget: '支援総額最大240億円（1件あたり上限120億円・2件程度）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_15/', adoptions: [] },
+        { title: '打上げシステムへの洋上活用技術', phase: '第3期', ministry: '文部科学省', budget: '支援総額90億円（1件程度）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_6/', adoptions: [] },
+        { title: '宇宙輸送機の大気圏再突入における熱防護技術', phase: '第3期', ministry: '文部科学省', budget: '支援総額95億円（1件あたり上限35億円・4件程度）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_7/', adoptions: [] },
       ],
     },
     {
@@ -188,12 +188,12 @@ window.FUND_DATA = {
         { title: '革新的衛星ミッション技術実証支援', phase: '第2期', ministry: '経済産業省', budget: '支援規模120億円（1件あたり上限70億円）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme2_23/', adoptions: [
           { org: 'Sarmony', nodeId: null, year: 2026, note: '低コスト・高分解能・広観測幅を実現する超低高度X帯SAR DiskSat' },
         ] },
-        { title: '衛星通信利活用を拡大するための汎用地上アンテナ及びユースケースの開発・実証', phase: '第3期・公募中', ministry: '総務省', budget: '支援総額70億円', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_1/', adoptions: [] },
-        { title: '次世代衛星通信を実現する革新的衛星搭載アンテナの開発・実証', phase: '第3期・公募中', ministry: '総務省', budget: '支援総額63億円（打上げ・軌道上実証費用を含む）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_5/', adoptions: [] },
-        { title: '衛星応用に向けた光・量子センシング技術', phase: '第3期・公募中', ministry: '文部科学省', budget: '支援総額150億円（打上げ・軌道上実証費用を含む）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_8/', adoptions: [] },
-        { title: '宇宙交通管理を見据えた自律性確保に資する事業化加速', phase: '第3期・公募中', ministry: '経済産業省', budget: '支援総額150億円', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_17/', adoptions: [] },
-        { title: 'デジタル技術を前提とした衛星開発・製造プロセスの刷新及び機能高度化', phase: '第3期・公募中', ministry: '経済産業省', budget: '支援総額230億円（打上げ・軌道上実証費用を含む）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_18/', adoptions: [] },
-        { title: '衛星を活用した軌道上実証の低コスト・高頻度化技術の開発実証', phase: '第3期・公募中', ministry: '経済産業省', budget: '支援総額48億円（打上げ・軌道上実証費用を含む）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_19/', adoptions: [] },
+        { title: '衛星通信利活用を拡大するための汎用地上アンテナ及びユースケースの開発・実証', phase: '第3期', ministry: '総務省', budget: '支援総額70億円', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_1/', adoptions: [] },
+        { title: '次世代衛星通信を実現する革新的衛星搭載アンテナの開発・実証', phase: '第3期', ministry: '総務省', budget: '支援総額63億円（打上げ・軌道上実証費用を含む）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_5/', adoptions: [] },
+        { title: '衛星応用に向けた光・量子センシング技術', phase: '第3期', ministry: '文部科学省', budget: '支援総額150億円（打上げ・軌道上実証費用を含む）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_8/', adoptions: [] },
+        { title: '宇宙交通管理を見据えた自律性確保に資する事業化加速', phase: '第3期', ministry: '経済産業省', budget: '支援総額150億円', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_17/', adoptions: [] },
+        { title: 'デジタル技術を前提とした衛星開発・製造プロセスの刷新及び機能高度化', phase: '第3期', ministry: '経済産業省', budget: '支援総額230億円（打上げ・軌道上実証費用を含む）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_18/', adoptions: [] },
+        { title: '衛星を活用した軌道上実証の低コスト・高頻度化技術の開発実証', phase: '第3期', ministry: '経済産業省', budget: '支援総額48億円（打上げ・軌道上実証費用を含む）', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_19/', adoptions: [] },
       ],
     },
     {
@@ -246,10 +246,10 @@ window.FUND_DATA = {
         { title: '船外利用効率化技術', phase: '第2期', ministry: '文部科学省', budget: '65億円程度', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme106/', adoptions: [
           { org: '日本低軌道社中', nodeId: 'nihon-leo-shachu', year: 2025, note: '標準インタフェースを具備した船外利用プラットフォーム開発と軌道上実証' },
         ] },
-        { title: '月・小惑星等の宇宙資源活用に向けた技術', phase: '第3期・公募中', ministry: '文部科学省', budget: '支援総額95億円程度', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_12/', adoptions: [] },
-        { title: 'LEO利用促進技術', phase: '第3期・公募中', ministry: '文部科学省', budget: '支援総額112億円程度', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_10/', adoptions: [] },
-        { title: 'LEO拠点リブースト技術', phase: '第3期・公募中', ministry: '文部科学省', budget: '支援総額60億円程度', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_11/', adoptions: [] },
-        { title: '月・地球間通信インフラの実現に必要な地球局の開発・実証', phase: '第3期・公募中', ministry: '総務省', budget: '支援総額50億円', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_2/', adoptions: [] },
+        { title: '月・小惑星等の宇宙資源活用に向けた技術', phase: '第3期', ministry: '文部科学省', budget: '支援総額95億円程度', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_12/', adoptions: [] },
+        { title: 'LEO利用促進技術', phase: '第3期', ministry: '文部科学省', budget: '支援総額112億円程度', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_10/', adoptions: [] },
+        {"title":"LEO拠点リブースト技術","phase":"第3期・採択結果公表","ministry":"文部科学省","budget":"支援総額60億円程度（個社への契約額ではない）","sourceUrl":"https://fund.jaxa.jp/content/uploads/kekka3_11.pdf","verifiedAt":"2026-10-19","adoptions":[{"org":"日本低軌道社中","nodeId":"nihon-leo-shachu","year":2026,"note":"2026年10月16日公表。LEO拠点ニーズに基づく協調運用型リブースト技術開発。契約締結・交付決定後に課題概要を公表予定。"}]},
+        { title: '月・地球間通信インフラの実現に必要な地球局の開発・実証', phase: '第3期', ministry: '総務省', budget: '支援総額50億円', sourceUrl: 'https://fund.jaxa.jp/techlist/theme3_2/', adoptions: [] },
       ],
     },
     {
@@ -267,6 +267,8 @@ window.FUND_DATA = {
     },
   ],
   recent: [
+    { date: '2026-10-16', text: '第3期「LEO拠点リブースト技術」の採択結果を公表。代表機関は日本低軌道社中。採択と契約締結・交付決定を区別して記載。' },
+    { date: '2026-09', text: '第2期の追加公募が開始。ロケット部品・コンポーネント等は11月19日正午、衛星データ利用システム実装加速化事業は11月26日正午が締切（2026年10月19日確認）。' },
     { date: '2025-04', text: '第1期の全22テーマの採択結果公表が完了（52件採択・120機関参画、28都道府県。支援上限額の総計は約2,701億円）。' },
     { date: '2025-05', text: '第2期（令和6年度補正3,000億円・24テーマ）の公募を5月16日から順次開始。国際連携の評価、技術流出対策、事業化計画の充実などを公募要領に反映。' },
     { date: '2025-10', text: '第2期の採択結果を順次公表開始。その後、全24テーマについて契約・補助金交付決定が完了し、112実施機関を選定（「スマート射場」テーマは採択者なし）。' },
@@ -277,6 +279,7 @@ window.FUND_DATA = {
     { date: '2026-07', text: '「共通環境整備費」を活用した研究開発環境整備のRFP（提案募集）による追加支援5件を決定（7月10日公表）。ニコンの金属3D積層プロセスや東大・名大・京大のSX研究開発拠点の試験・実証基盤を増強。' },
   ],
   sources: [
+    { title: 'LEO拠点リブースト技術・2026年10月16日採択結果', url: 'https://fund.jaxa.jp/content/uploads/kekka3_11.pdf' },
     { title: 'JAXA宇宙戦略基金 公式サイト', url: 'https://fund.jaxa.jp/' },
     { title: 'JAXA宇宙戦略基金 採択結果・事業一覧', url: 'https://fund.jaxa.jp/jigyou/' },
     { title: 'JAXA宇宙戦略基金 公募関連情報', url: 'https://fund.jaxa.jp/kobo/' },
