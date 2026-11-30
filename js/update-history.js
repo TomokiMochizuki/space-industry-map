@@ -1,6 +1,124 @@
 window.UPDATE_HISTORY = [
   {
     "kind": "node-update",
+    "id": "synspective",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-11-30",
+    "sourceUrls": [
+      "https://www.synspective.com/news/14th_launch/",
+      "https://www.synspective.com/news/rocketlab_20_mla/",
+      "https://www.synspective.com/news/mhi_lsa/"
+    ],
+    "before": {
+      "description": "小型SAR衛星StriXと解析サービスを展開。2026年10月、Rocket Labと2028〜2031年の追加20回の打上げ契約を発表。9月には三菱重工と2027年にH3でStriX 2機を打ち上げる契約を締結した。",
+      "descriptionEn": "Operates StriX SAR satellites and analytics. Announced 20 additional Rocket Lab launches for 2028–2031 in October 2026, following a September agreement with MHI for two StriX satellites on H3 in 2027."
+    },
+    "after": {
+      "description": "小型SAR衛星StriXと解析サービスを展開。2026年10月、Rocket Labと2028〜2031年の追加20回の打上げ契約を発表。9月には三菱重工と2027年にH3でStriX 2機を打ち上げる契約を締結した。11月27日、ElectronがStriX 14機目を目標軌道に投入した。",
+      "descriptionEn": "Operates StriX SAR satellites and analytics. Announced 20 additional Rocket Lab launches for 2028–2031 in October 2026, following a September agreement with MHI for two StriX satellites on H3 in 2027. On November 27, Electron placed the 14th StriX satellite in its target orbit."
+    }
+  },
+  {
+    "kind": "node-update",
+    "id": "clearspace",
+    "fields": [
+      "hq",
+      "hqEn",
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-11-30",
+    "sourceUrls": [
+      "https://clearspace.today/news/clearspace-advances-clearspace-1-towards-flight",
+      "https://www.esa.int/media/clearspace-1-contract-signed-in-bremen"
+    ],
+    "before": {
+      "hq": "スイス・ルナン",
+      "hqEn": "Renens, Switzerland",
+      "description": "スイスのデブリ除去・軌道上サービス企業。ESAの「ClearSpace-1」ミッションの主契約者として、運用終了衛星PROBA-1の捕獲・除去を目指す（打上げは2028年頃に延期）。2026年1月にはESAとともに、ランデブーや寿命延長・デブリ除去技術を実証する先行ミッション「PRELUDE」（2027年打上げ予定）を発表した。GEO衛星の寿命延長サービスも開発中。",
+      "descriptionEn": "ClearSpace is a Swiss in-orbit servicing and debris-removal company, prime contractor for ESA's ClearSpace-1 mission, which will capture and deorbit the defunct PROBA-1 satellite; after a 2024 target change the launch is now expected around 2028. In January 2026 the company and ESA announced PRELUDE, a precursor mission slated for launch in 2027 to validate rendezvous, life-extension and active debris removal technologies. ClearSpace raised a EUR 26.7M Series A in 2023 (led by OTB Ventures and Swisscom Ventures) plus additional venture funding in December 2024, and is also working on GEO life-extension services."
+    },
+    "after": {
+      "hq": "ルクセンブルク",
+      "hqEn": "Luxembourg",
+      "description": "スイスで創業した軌道上サービス企業。ESAのClearSpace-1では、主契約者OHB Systemの下で、運用終了衛星Proba-1への相対航法と捕獲システムを担当する。PRELUDEで軌道上点検技術、Phoenixで静止衛星の寿命延長に取り組む。",
+      "descriptionEn": "Founded in Switzerland, ClearSpace develops in-orbit services. Under prime contractor OHB System, it supplies relative navigation and capture systems for the removal of Proba-1 on ESA’s ClearSpace-1 mission. Its other missions include PRELUDE for in-orbit inspection and Phoenix for life extension in geostationary orbit."
+    }
+  },
+  {
+    "kind": "new-node",
+    "id": "pacific-consultants",
+    "verifiedAt": "2026-11-30",
+    "sourceUrls": [
+      "https://www.pacific.co.jp/company/",
+      "https://www.synspective.com/news/pckk_fda/"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "synspective",
+    "target": "firefly-aerospace",
+    "type": "launch-contract",
+    "label": "2030年までにAlphaで最大10回、StriX最大20機の専用打上げ契約",
+    "labelEn": "Dedicated Alpha launch agreement for up to 10 flights and 20 StriX satellites through 2030",
+    "year": 2026,
+    "announcedAt": "2026-11-10",
+    "verifiedAt": "2026-11-30",
+    "sourceUrl": "https://www.synspective.com/news/firefly_mla/"
+  },
+  {
+    "kind": "new-link",
+    "source": "esa",
+    "target": "ohb",
+    "type": "customer",
+    "label": "子会社OHB SystemがClearSpace-1の製造段階の主契約を締結",
+    "labelEn": "Subsidiary OHB System signed the prime contract for the ClearSpace-1 construction phase",
+    "year": 2026,
+    "announcedAt": "2026-11-17",
+    "verifiedAt": "2026-11-30",
+    "sourceUrl": "https://www.esa.int/media/clearspace-1-contract-signed-in-bremen"
+  },
+  {
+    "kind": "new-link",
+    "source": "ohb",
+    "target": "clearspace",
+    "type": "customer",
+    "label": "OHB SystemとClearSpace-1の相対航法・捕獲システムの供給で合意",
+    "labelEn": "OHB System contracted ClearSpace for relative navigation and capture systems on ClearSpace-1",
+    "year": 2026,
+    "announcedAt": "2026-11-18",
+    "verifiedAt": "2026-11-30",
+    "sourceUrl": "https://clearspace.today/news/clearspace-advances-clearspace-1-towards-flight"
+  },
+  {
+    "kind": "new-link",
+    "source": "synspective",
+    "target": "star-signal-solutions",
+    "type": "partnership",
+    "label": "宇宙状況把握・衝突回避サービスの試用と評価に関する覚書",
+    "labelEn": "Memorandum to trial and evaluate space situational awareness and collision avoidance services",
+    "year": 2026,
+    "announcedAt": "2026-11-19",
+    "verifiedAt": "2026-11-30",
+    "sourceUrl": "https://www.synspective.com/news/starsignalsolutions/"
+  },
+  {
+    "kind": "new-link",
+    "source": "pacific-consultants",
+    "target": "synspective",
+    "type": "customer",
+    "label": "水害対応向けにSAR衛星の浸水域解析データをAPIで受け取る契約",
+    "labelEn": "Agreement to receive SAR-derived flood extent data via API for disaster response",
+    "year": 2026,
+    "announcedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30",
+    "sourceUrl": "https://www.synspective.com/news/pckk_fda/"
+  },
+  {
+    "kind": "node-update",
     "id": "rocket-lab",
     "fields": [
       "description",
