@@ -1,0 +1,197 @@
+{
+  "verifiedAt": "2026-12-15",
+  "coverage": "Targeted review of December 3–14 announcements on commercial launches, orbital AI, lunar habitation, space weather and direct-to-device connectivity.",
+  "evidence": [
+    {
+      "kind": "new-node",
+      "id": "ubotica",
+      "verifiedAt": "2026-12-15",
+      "sourceUrls": [
+        "https://www.ubotica.com/company",
+        "https://spinoff.nasa.gov/node/11550"
+      ]
+    },
+    {
+      "kind": "new-node",
+      "id": "space42",
+      "verifiedAt": "2026-12-15",
+      "sourceUrls": [
+        "https://space42.ai/en/press-release/2024/space42-debuts-on-abu-dhabi-securities-exchange-following-merger-of-bayanat-and-yahsat/",
+        "https://space42.ai/en/press-release/2026/space42-and-viasat-incorporate-equatys/"
+      ]
+    },
+    {
+      "kind": "new-node",
+      "id": "equatys",
+      "verifiedAt": "2026-12-15",
+      "sourceUrls": [
+        "https://space42.ai/en/press-release/2026/space42-and-viasat-incorporate-equatys/",
+        "https://www.viasat.com/news/latest-news/corporate/2026/space42-and-viasat-incorporate-equatys/",
+        "https://equatys.com/en/media/2026/space42-and-viasat-incorporate-equatys/"
+      ]
+    },
+    {
+      "kind": "node-update",
+      "id": "amazon-kuiper",
+      "fields": [
+        "name",
+        "nameEn",
+        "url",
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2026-12-15",
+      "sourceUrls": [
+        "https://www.aboutamazon.com/news/amazon-leo/project-kuiper-becomes-amazon-leo",
+        "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+        "https://www.relativityspace.com/press-release/amazon-leo"
+      ],
+      "before": {
+        "name": "Amazon（Project Kuiper）",
+        "nameEn": "Amazon (Project Kuiper)",
+        "url": "https://www.aboutamazon.com/what-we-do/devices-services/project-kuiper",
+        "description": "Amazonの衛星ブロードバンド網（計画3,200機超）。ULA・Arianespace・Blue Origin・SpaceXにまたがる史上最大級の打上げ調達で展開を進める。",
+        "descriptionEn": "Amazon's satellite broadband megaconstellation of over 3,200 planned satellites, deploying via one of the largest launch procurements in history across ULA, Arianespace, Blue Origin, and SpaceX."
+      },
+      "after": {
+        "name": "Amazon（Amazon Leo）",
+        "nameEn": "Amazon (Amazon Leo)",
+        "url": "https://www.aboutamazon.com/news/amazon-leo/project-kuiper-becomes-amazon-leo",
+        "description": "Amazonの低軌道衛星ブロードバンド網。旧称Project Kuiper。2026年12月、次世代衛星向けにBlue OriginのNew Glennを120回追加発注し、Relativity SpaceのTerran Rも28回発注した。",
+        "descriptionEn": "Amazon's low Earth orbit broadband network, formerly Project Kuiper. In December 2026 it ordered 120 additional Blue Origin New Glenn launches for its next generation and booked 28 Relativity Space Terran R launches."
+      }
+    },
+    {
+      "kind": "new-link",
+      "source": "synspective",
+      "target": "ubotica",
+      "type": "partnership",
+      "label": "米国子会社がUbotica・Phantom SpaceとSARデータの軌道上AI解析実証に向け基本合意",
+      "labelEn": "U.S. subsidiary signed a three-party MoU for in-orbit AI analysis of SAR data",
+      "year": 2026,
+      "announcedAt": "2026-12-03",
+      "verifiedAt": "2026-12-15",
+      "sourceUrl": "https://www.synspective.com/jp/news/ubotica_phantomspace/"
+    },
+    {
+      "kind": "new-link",
+      "source": "synspective",
+      "target": "phantom-space",
+      "type": "partnership",
+      "label": "米国子会社がUbotica・Phantom SpaceとSARデータの軌道上AI解析実証に向け基本合意",
+      "labelEn": "U.S. subsidiary signed a three-party MoU to demonstrate in-orbit SAR analysis using Phantom Cloud",
+      "year": 2026,
+      "announcedAt": "2026-12-03",
+      "verifiedAt": "2026-12-15",
+      "sourceUrl": "https://www.synspective.com/jp/news/ubotica_phantomspace/"
+    },
+    {
+      "kind": "new-link",
+      "source": "amazon-kuiper",
+      "target": "blue-origin",
+      "type": "launch-contract",
+      "label": "次世代Amazon Leo衛星向けにNew Glennを120回追加発注（2029年以降）",
+      "labelEn": "Ordered 120 additional New Glenn launches from 2029 for next-generation Amazon Leo satellites",
+      "year": 2026,
+      "announcedAt": "2026-12-03",
+      "verifiedAt": "2026-12-15",
+      "sourceUrl": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal"
+    },
+    {
+      "kind": "new-link",
+      "source": "amazon-kuiper",
+      "target": "relativity-space",
+      "type": "launch-contract",
+      "label": "Terran Rの打上げ枠70回超のうち28回を発注（2028年から打上げ予定）",
+      "labelEn": "Ordered 28 of 70-plus available Terran R launches, with launches planned from 2028",
+      "year": 2026,
+      "announcedAt": "2026-12-10",
+      "verifiedAt": "2026-12-15",
+      "sourceUrl": "https://www.relativityspace.com/press-release/amazon-leo"
+    },
+    {
+      "kind": "new-link",
+      "source": "nasa",
+      "target": "asi",
+      "type": "partnership",
+      "label": "月面居住モジュールの協定。ASIが設計・開発、NASAが打上げ・月面輸送を担当",
+      "labelEn": "Lunar habitat agreement: ASI designs and develops the module, NASA launches and delivers it to the Moon",
+      "year": 2026,
+      "announcedAt": "2026-12-08",
+      "verifiedAt": "2026-12-15",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
+    },
+    {
+      "kind": "new-link",
+      "source": "nasa",
+      "target": "impulse-space",
+      "type": "customer",
+      "label": "宇宙天気観測計画GDCでMiraを用いた衛星の納入・運用を約1,400万ドルで発注",
+      "labelEn": "Awarded about US$14 million to deliver and operate a Mira-based spacecraft for GDC space-weather science",
+      "year": 2026,
+      "announcedAt": "2026-12-08",
+      "verifiedAt": "2026-12-15",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
+    },
+    {
+      "kind": "new-link",
+      "source": "nasa",
+      "target": "rocket-lab",
+      "type": "customer",
+      "label": "宇宙天気観測計画GDC向けのPhoton衛星・Electron打上げ・運用を発注",
+      "labelEn": "Awarded a Photon spacecraft mission, Electron launch, and operations for GDC space-weather science",
+      "year": 2026,
+      "announcedAt": "2026-12-08",
+      "verifiedAt": "2026-12-15",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
+    },
+    {
+      "kind": "new-link",
+      "source": "space42",
+      "target": "equatys",
+      "type": "investment",
+      "label": "Viasatとの衛星通信インフラ合弁会社を設立し初回出資を実施",
+      "labelEn": "Co-founded the satellite communications infrastructure venture with Viasat and made its initial contribution",
+      "year": 2026,
+      "announcedAt": "2026-12-09",
+      "verifiedAt": "2026-12-15",
+      "sourceUrl": "https://space42.ai/en/press-release/2026/space42-and-viasat-incorporate-equatys/"
+    },
+    {
+      "kind": "new-link",
+      "source": "viasat",
+      "target": "equatys",
+      "type": "investment",
+      "label": "Space42との衛星通信インフラ合弁会社を設立し初回出資を実施",
+      "labelEn": "Co-founded the satellite communications infrastructure venture with Space42 and made its initial contribution",
+      "year": 2026,
+      "announcedAt": "2026-12-09",
+      "verifiedAt": "2026-12-15",
+      "sourceUrl": "https://space42.ai/en/press-release/2026/space42-and-viasat-incorporate-equatys/"
+    },
+    {
+      "kind": "new-link",
+      "source": "equatys",
+      "target": "viasat",
+      "type": "customer",
+      "label": "初期衛星160機と地上設備の設計・構築・納入で最大26億ドルの主契約",
+      "labelEn": "Up to US$2.6 billion prime contract to design, build, and deliver 160 initial satellites and ground infrastructure",
+      "year": 2026,
+      "announcedAt": "2026-12-09",
+      "verifiedAt": "2026-12-15",
+      "sourceUrl": "https://space42.ai/en/press-release/2026/space42-and-viasat-incorporate-equatys/"
+    },
+    {
+      "kind": "new-link",
+      "source": "viasat",
+      "target": "rocket-lab",
+      "type": "customer",
+      "label": "Equatys向け衛星バス160基の設計・製造を5億9,100万ドルで発注",
+      "labelEn": "US$591 million contract to design and build 160 satellite buses for Equatys",
+      "year": 2026,
+      "announcedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
+      "sourceUrl": "https://rocketlabcorp.com/updates/new-blog-post-50/"
+    }
+  ]
+}

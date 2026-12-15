@@ -36,8 +36,8 @@ window.GENRE_DATA = {
       id: 'satcom',
       name: '衛星通信・ダイレクト通信',
       nameEn: 'Satellite Communications & Direct-to-Device',
-      description: 'SpaceXのStarlinkが衛星9,800機超・契約者1,000万人超と市場を席巻し、AmazonのProject Kuiper、欧州のEutelsat OneWeb、中国の千帆（Spacesail）などメガコンステレーション競争が激化している。普通のスマートフォンと衛星を直接つなぐDirect-to-Cell（AST SpaceMobile・Lynk Global・Starlink）は携帯キャリアとの提携が相次ぐ注目分野。ほかにも静止軌道向け小型衛星のAstranis、IoT特化のKepler CommunicationsやFleet Spaceなど、多様なニッチ市場が生まれている。',
-      descriptionEn: 'SpaceX\'s Starlink dominates the market with over 9,800 satellites and 10 million subscribers, while Amazon\'s Project Kuiper, Europe\'s Eutelsat OneWeb and China\'s Qianfan (Spacesail) intensify the megaconstellation race. Direct-to-cell services that connect ordinary smartphones to satellites (AST SpaceMobile, Lynk Global, Starlink) are drawing a wave of carrier partnerships. Diverse niches are also emerging, from Astranis\' small GEO satellites to IoT-focused constellations by Kepler Communications and Fleet Space.',
+      description: 'SpaceXのStarlinkが衛星9,800機超・契約者1,000万人超と市場を席巻し、Amazon Leo、欧州のEutelsat OneWeb、中国の千帆（Spacesail）などメガコンステレーション競争が激化している。普通のスマートフォンと衛星を直接つなぐDirect-to-Cell（AST SpaceMobile・Lynk Global・Starlink）は携帯キャリアとの提携が相次ぐ注目分野。ほかにも静止軌道向け小型衛星のAstranis、IoT特化のKepler CommunicationsやFleet Spaceなど、多様なニッチ市場が生まれている。',
+      descriptionEn: 'SpaceX\'s Starlink dominates the market with over 9,800 satellites and 10 million subscribers, while Amazon Leo, Europe\'s Eutelsat OneWeb and China\'s Qianfan (Spacesail) intensify the megaconstellation race. Direct-to-cell services that connect ordinary smartphones to satellites (AST SpaceMobile, Lynk Global, Starlink) are drawing a wave of carrier partnerships. Diverse niches are also emerging, from Astranis\' small GEO satellites to IoT-focused constellations by Kepler Communications and Fleet Space.',
       nodeIds: ['spacex', 'amazon-kuiper', 'eutelsat-oneweb', 'ses', 'viasat', 'telesat', 'iridium', 'spacesail', 'galaxyspace', 'geespace', 'astranis', 'ast-spacemobile', 'lynk-global', 'rakuten-mobile', 'sky-perfect-jsat', 'kepler-communications', 'fleet-space', 'plan-s', 'fossa-systems', 'swissto12'],
     },
     {
