@@ -1,6 +1,266 @@
 window.UPDATE_HISTORY = [
   {
     "kind": "new-node",
+    "id": "coatue",
+    "verifiedAt": "2026-12-16",
+    "sourceUrls": [
+      "https://www.coatue.com/blog/perspective/our-partnership-with-blue-origin",
+      "https://www.coatue.com/ctek/documents/Coatue_-_CTEK_Prospectus.pdf",
+      "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "european-space-imaging",
+    "verifiedAt": "2026-12-16",
+    "sourceUrls": [
+      "https://www.euspaceimaging.com/blog/2017/11/13/european-space-imaging-celebrates-15-years-of-success/",
+      "https://www.euspaceimaging.com/blog/2026/12/14/eusi-and-airbus-awarded-e28-million-contract-to-deliver-rapid-satellite-intelligence-to-emsa/"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "emsa",
+    "verifiedAt": "2026-12-16",
+    "sourceUrls": [
+      "https://www.emsa.europa.eu/about/",
+      "https://emsa.europa.eu/newsroom/latest-news/item/3184-publication-of-a-vacancy-for-the-executive-director-of-the-european-maritime-safety-agency-emsa.html",
+      "https://space-solutions.airbus.com/resources/news/earth-observation/airbus-and-eusi-contract/"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "rascom",
+    "verifiedAt": "2026-12-16",
+    "sourceUrls": [
+      "https://rascom.org/about-us/",
+      "https://rascom.org/intersputnik-and-rascom-agree-on-a-strategic-partnership-in-satellite-communications/",
+      "https://africanspaceagency.org/media/press-release/6b1ab6b2ce4be2c73afa71b1"
+    ]
+  },
+  {
+    "kind": "node-update",
+    "id": "blue-origin",
+    "fields": [
+      "funding",
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-16",
+    "sourceUrls": [
+      "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a",
+      "https://www.coatue.com/blog/perspective/our-partnership-with-blue-origin"
+    ],
+    "before": {
+      "funding": "ベゾス氏が年間十数億ドル規模を私財投入",
+      "description": "ジェフ・ベゾスが設立・出資する宇宙企業で、サブオービタル機「ニューシェパード」と大型ロケット「ニューグレン」を運用。ニューグレンは2025年1月に初の軌道到達、同11月の2号機でブースター着陸とNASA火星ミッションESCAPADEの打上げに成功した。2026年5月に地上燃焼試験中の爆発事故で機体を喪失したが、年内の飛行再開を表明しており、NASAアルテミス計画向け月着陸船「ブルームーン」も開発中。",
+      "descriptionEn": "Blue Origin, founded and funded by Jeff Bezos, operates the New Shepard suborbital vehicle and the heavy-lift New Glenn rocket, which reached orbit in January 2025 and landed its booster on its second flight in November 2025 while launching NASA's ESCAPADE Mars mission. A New Glenn vehicle was destroyed in a pad explosion during a hotfire test in May 2026, but the company says it will return to flight by the end of 2026. It is also developing the Blue Moon lunar lander for NASA's Artemis program."
+    },
+    "after": {
+      "funding": "2026年12月に初の外部資金調達となるシリーズAで100億ドル超を調達。Coatueとジェフ・ベゾスが共同主導し、評価額は1,400億ドル超。",
+      "description": "ジェフ・ベゾスが設立・出資する宇宙企業で、サブオービタル機「ニューシェパード」と大型ロケット「ニューグレン」を運用。ニューグレンは2025年1月に初の軌道到達、同11月の2号機でブースター着陸とNASA火星ミッションESCAPADEの打上げに成功した。2026年5月に地上燃焼試験中の爆発事故で機体を喪失したが、年内の飛行再開を表明しており、NASAアルテミス計画向け月着陸船「ブルームーン」も開発中。2026年12月、Coatueとジェフ・ベゾスが共同主導した初の外部資金調達で100億ドル超を調達した。",
+      "descriptionEn": "Blue Origin, founded and funded by Jeff Bezos, operates the New Shepard suborbital vehicle and the heavy-lift New Glenn rocket, which reached orbit in January 2025 and landed its booster on its second flight in November 2025 while launching NASA's ESCAPADE Mars mission. A New Glenn vehicle was destroyed in a pad explosion during a hotfire test in May 2026, but the company says it will return to flight by the end of 2026. It is also developing the Blue Moon lunar lander for NASA's Artemis program. In December 2026, it announced more than US$10 billion in its first external financing, co-led by Coatue and Jeff Bezos, at a valuation above US$140 billion."
+    }
+  },
+  {
+    "kind": "node-update",
+    "id": "maiaspace",
+    "fields": [
+      "funding",
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-16",
+    "sourceUrls": [
+      "https://www.esa.int/articles/about-us/directorates/space-transportation/first-contracts-kick-off-european-launcher-challenge",
+      "https://www.maia-space.com/news/332/"
+    ],
+    "before": {
+      "funding": "アリアングループの子会社。親会社からの出資に加え、ESA欧州ランチャーチャレンジでフランス政府から1億7,900万ユーロの割当を受けた（2025年11月のESA閣僚級理事会で決定）。",
+      "description": "アリアングループ傘下でフランス・ヴェルノンに拠点を置く企業。部分再使用型の2段式小型ロケット「Maia」を開発しており、ESA欧州ランチャーチャレンジ選定5社の一つとしてフランスから1億7,900万ユーロの割当を受けた。2026年1月にはEutelsatとOneWeb衛星の複数回打上げ契約を締結。2026年後半にサブオービタル実証飛行を行い、初の軌道打上げは2027年に延期、ブースターの初回収は2028年頃を目指している。",
+      "descriptionEn": "ArianeGroup subsidiary based in Vernon, France, developing Maia, a partially reusable two-stage rocket for small satellites. It is one of ESA's five preselected European Launcher Challenge companies, with France allocating EUR 179M to it, and in January 2026 it signed a multi-launch contract with Eutelsat for OneWeb constellation satellites. As of mid-2026 it plans a suborbital 'minimum viable product' demonstration flight in late 2026, with the first orbital launch slipping to 2027 from the Guiana Space Centre and first booster recovery targeted around 2028."
+    },
+    "after": {
+      "funding": "ArianeGroup子会社。ESA欧州ランチャーチャレンジで1億7,300万ユーロの契約を締結（主にフランスが拠出し、スイス・ドイツも参加）。",
+      "description": "アリアングループ傘下でフランス・ヴェルノンに拠点を置く企業。部分再使用型の2段式小型ロケット「Maia」を開発しており、2026年12月にESA欧州ランチャーチャレンジで1億7,300万ユーロの契約を締結した。2026年1月にはEutelsatとOneWeb衛星の複数回打上げ契約を締結。2026年後半にサブオービタル実証飛行を行い、初の軌道打上げは2027年に延期、ブースターの初回収は2028年頃を目指している。",
+      "descriptionEn": "ArianeGroup subsidiary based in Vernon, France, developing Maia, a partially reusable two-stage rocket for small satellites. It signed a €173 million European Launcher Challenge contract with ESA in December 2026. In January 2026 it signed a multi-launch contract with Eutelsat for OneWeb constellation satellites. As of mid-2026 it plans a suborbital 'minimum viable product' demonstration flight in late 2026, with the first orbital launch slipping to 2027 from the Guiana Space Centre and first booster recovery targeted around 2028."
+    }
+  },
+  {
+    "kind": "node-update",
+    "id": "astroscale",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-16",
+    "sourceUrls": [
+      "https://www.astroscale.com/en/news/astroscales-adras-j-reenters-earths-atmosphere-completing-historic-debris-inspection-mission"
+    ],
+    "before": {
+      "description": "スペースデブリ除去をはじめ、衛星寿命延長・故障機点検など軌道上サービスを提供する世界的リーダー。ADRAS-Jミッションでデブリへの接近・近傍運用を実証した。",
+      "descriptionEn": "A global leader in on-orbit servicing, including space debris removal, satellite life extension, and inspection of defunct spacecraft. Its ADRAS-J mission demonstrated rendezvous and proximity operations with a piece of debris."
+    },
+    "after": {
+      "description": "スペースデブリ除去をはじめ、衛星寿命延長・故障機点検など軌道上サービスを提供する世界的リーダー。ADRAS-Jミッションでデブリへの接近・近傍運用を実証した。ADRAS-Jは2026年12月8日に大気圏へ再突入し、点検実証ミッションを完了した。",
+      "descriptionEn": "A global leader in on-orbit servicing, including space debris removal, satellite life extension, and inspection of defunct spacecraft. Its ADRAS-J mission demonstrated rendezvous and proximity operations with a piece of debris. ADRAS-J reentered Earth’s atmosphere on December 8, 2026, completing the debris inspection demonstration."
+    }
+  },
+  {
+    "kind": "node-update",
+    "id": "rakuten-mobile",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-16",
+    "sourceUrls": [
+      "https://global.rakuten.com/corp/news/press/2026/1109_01.html",
+      "https://www.ciaj.or.jp/topics2026/13017.html"
+    ],
+    "before": {
+      "description": "携帯キャリア。AST SpaceMobileへの戦略出資者として衛星とスマホの直接通信サービスを国内展開予定で、宇宙戦略基金の周波数共用テーマにも採択された。",
+      "descriptionEn": "A Japanese mobile carrier and early strategic investor in AST SpaceMobile, planning satellite direct-to-smartphone service in Japan, and awarded a Space Strategy Fund theme on dynamic spectrum sharing."
+    },
+    "after": {
+      "description": "携帯キャリア。AST SpaceMobileへの戦略出資者として衛星とスマホの直接通信サービスを国内展開予定で、宇宙戦略基金の周波数共用テーマにも採択された。2026年11月、親会社の楽天グループとAST SpaceMobile側は、国内のスマートフォン直接通信網を構築する合弁会社Rakuten ASTの設立に合意した。準備会社と楽天モバイルのJ-LEO提案が採択され、合弁事業への支援は約3年間で最大1,480億円の見込み。",
+      "descriptionEn": "A Japanese mobile carrier and early strategic investor in AST SpaceMobile, planning satellite direct-to-smartphone service in Japan, and awarded a Space Strategy Fund theme on dynamic spectrum sharing. In November 2026, parent Rakuten Group and an AST SpaceMobile affiliate agreed to establish Rakuten AST for a direct-to-device network in Japan. The joint J-LEO proposal from Rakuten Mobile and Rakuten’s preparatory company was selected, with up to ¥148 billion in support expected for the venture over roughly three years."
+    }
+  },
+  {
+    "kind": "new-link",
+    "source": "emsa",
+    "target": "european-space-imaging",
+    "type": "customer",
+    "label": "海上監視向け超高解像度光学衛星画像・関連サービスの枠組み契約（共同受注額2,800万ユーロ、EUSIが主契約者）",
+    "labelEn": "€28 million consortium framework award for very-high-resolution optical imagery and services for maritime surveillance, with EUSI as prime",
+    "year": 2026,
+    "announcedAt": "2026-12-14",
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.euspaceimaging.com/blog/2026/12/14/eusi-and-airbus-awarded-e28-million-contract-to-deliver-rapid-satellite-intelligence-to-emsa/"
+  },
+  {
+    "kind": "new-link",
+    "source": "emsa",
+    "target": "airbus-defence-and-space",
+    "type": "customer",
+    "label": "EUSI主導の海上監視向け光学衛星画像の枠組み契約に参画し、衛星・地上設備の能力を提供",
+    "labelEn": "Consortium partner providing satellite capacity and ground infrastructure under the EUSI-led maritime optical imagery framework award",
+    "year": 2026,
+    "announcedAt": "2026-12-14",
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://space-solutions.airbus.com/resources/news/earth-observation/airbus-and-eusi-contract/"
+  },
+  {
+    "kind": "new-link",
+    "source": "esa",
+    "target": "maiaspace",
+    "type": "customer",
+    "label": "欧州ランチャーチャレンジで1億7,300万ユーロの契約を締結",
+    "labelEn": "Signed a €173 million European Launcher Challenge contract",
+    "year": 2026,
+    "announcedAt": "2026-12-10",
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.esa.int/articles/about-us/directorates/space-transportation/first-contracts-kick-off-european-launcher-challenge"
+  },
+  {
+    "kind": "new-link",
+    "source": "afsa",
+    "target": "rascom",
+    "type": "partnership",
+    "label": "アフリカ連合加盟国の衛星通信能力強化に向けた協力覚書を締結",
+    "labelEn": "Signed an MoU to coordinate support for satellite communications capabilities in African Union member states",
+    "year": 2026,
+    "announcedAt": "2026-12-10",
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://africanspaceagency.org/media/press-release/6b1ab6b2ce4be2c73afa71b1"
+  },
+  {
+    "kind": "new-link",
+    "source": "hanwha-aerospace",
+    "target": "ksat",
+    "type": "partnership",
+    "label": "打上げ機向け地上局支援の協力可能性を検討する意向書を締結",
+    "labelEn": "Signed a letter of intent to explore ground station support for launch vehicles",
+    "year": 2026,
+    "announcedAt": "2026-12-09",
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.ksat.no/news/news-archive/2026/hanwha-aerospace-and-ksat-sign-loi/"
+  },
+  {
+    "kind": "new-link",
+    "source": "csa",
+    "target": "mda-space",
+    "type": "customer",
+    "label": "既存のCanadarm3契約を月面用ロボットアームの段階的納入・運用に振替（約10億カナダドルを維持）",
+    "labelEn": "Amended the existing Canadarm3 contract for phased delivery and operation of lunar surface robotic arms, retaining its C$1 billion value",
+    "year": 2026,
+    "announcedAt": "2026-12-08",
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://mda.space/article/mda-space-and-canadian-space-agency-repurpose-canadarm3-technologies-to-deliver-robotics-to-the-moon"
+  },
+  {
+    "kind": "new-link",
+    "source": "coatue",
+    "target": "blue-origin",
+    "type": "investment",
+    "label": "Blue Origin初の外部資金調達となる100億ドル超のシリーズAをジェフ・ベゾスと共同主導",
+    "labelEn": "Co-led Blue Origin’s first external financing, a Series A exceeding US$10 billion, with Jeff Bezos",
+    "year": 2026,
+    "announcedAt": "2026-12-07",
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a"
+  },
+  {
+    "kind": "new-link",
+    "source": "space42",
+    "target": "amazon-kuiper",
+    "type": "partnership",
+    "label": "UAE向け低軌道衛星ブロードバンド提供で合意。規制要件を満たした上で2027年第4四半期に開始予定",
+    "labelEn": "Agreed to provide LEO broadband in the UAE, with service expected in Q4 2027 subject to regulatory prerequisites",
+    "year": 2026,
+    "announcedAt": "2026-12-07",
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://space42.ai/en/press-release/2026/space42-and-amazon-leo-establish-low-earth-orbit-broadband-services/"
+  },
+  {
+    "kind": "new-link",
+    "source": "minospace",
+    "target": "cas-space",
+    "type": "launch-contract",
+    "label": "MinoSpace共同開発の天罡01組衛星3機を力箭1号初の海上打上げで軌道投入（12月1日）",
+    "labelEn": "CAS Space orbited three Tiangang Group 01 satellites co-developed by MinoSpace on the first sea launch of Kinetica-1 on December 1",
+    "year": 2026,
+    "announcedAt": "2026-12-01",
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://imech.cas.cn/casls/news/qydt/202612/t20261204_8320198.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "jaxa",
+    "target": "synspective",
+    "type": "grant",
+    "label": "宇宙戦略基金第2期の小型SAR衛星軌道上実証に補助金交付を決定（交付決定額12億9,939万7,000円、支援上限37億6,831万8,000円）",
+    "labelEn": "Space Strategy Fund Phase 2 grant decision for a small SAR satellite demonstration: ¥1,299,397,000 awarded, with a ¥3,768,318,000 overall support ceiling",
+    "year": 2026,
+    "announcedAt": "2026-12-02",
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www2.jpx.co.jp/disc/290A0/140120261202590793.pdf"
+  },
+  {
+    "kind": "new-link",
+    "source": "ntt",
+    "target": "ssc-sweden",
+    "type": "partnership",
+    "label": "光地上局の国際連携・活用に向け、中長期の協力可能性を検討する覚書を締結",
+    "labelEn": "Signed an MoU to explore medium- to long-term cooperation on linking and using optical ground stations worldwide",
+    "year": 2026,
+    "announcedAt": "2026-11-20",
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://group.ntt/en/newsrelease/2026/11/20/261120a.html"
+  },
+  {
+    "kind": "new-node",
     "id": "ubotica",
     "verifiedAt": "2026-12-15",
     "sourceUrls": [

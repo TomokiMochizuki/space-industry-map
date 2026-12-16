@@ -145,7 +145,7 @@ window.FUND_DATA = {
           { org: '楽天モバイル', nodeId: 'rakuten-mobile', year: 2026, note: 'ダイナミック周波数共用の開発・実証' },
         ] },
         { title: '次世代地球観測衛星に向けた観測機能高度化技術', phase: '第2期', ministry: '文部科学省', budget: '支援規模100億円程度（A:上限30億円程度／B:上限50億円程度）', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme147/', adoptions: [
-          { org: 'Synspective', nodeId: 'synspective', year: 2026, note: 'B) 周波数スキャンSARによる高分解能・広域小型SAR衛星の軌道上実証' },
+          { org: 'Synspective', nodeId: 'synspective', year: 2026, note: 'B) 周波数スキャンSARによる高分解能・広域小型SAR衛星の軌道上実証。2026年12月2日公表の交付決定額は12億9,939万7,000円（支援上限37億6,831万8,000円）' },
           { org: 'アクセルスペース', nodeId: 'axelspace', year: 2026, note: 'A) 衛星編隊・旅客機観測によるCO2発生源別排出量・吸収モニタ' },
         ] },
         { title: '地球環境衛星データ利用の加速に向けた先端技術', phase: '第2期', ministry: '文部科学省', budget: '支援規模40億円程度（1件あたり上限20億円程度・3件）', sourceUrl: 'https://fund.jaxa.jp/selectedcompany/theme114/', adoptions: [
@@ -267,6 +267,7 @@ window.FUND_DATA = {
     },
   ],
   recent: [
+    { date: '2026-12-02', text: '第2期の小型SAR衛星の軌道上実証について、SynspectiveがJAXAから補助金交付決定通知書を受領。交付決定額は12億9,939万7,000円（2029年3月末までの補助事業期間、間接経費含む）。' },
     { date: '2026-10-16', text: '第3期「LEO拠点リブースト技術」の採択結果を公表。代表機関は日本低軌道社中。採択と契約締結・交付決定を区別して記載。' },
     { date: '2026-09', text: '第2期の追加公募が開始。ロケット部品・コンポーネント等は11月19日正午、衛星データ利用システム実装加速化事業は11月26日正午が締切（2026年10月19日確認）。' },
     { date: '2025-04', text: '第1期の全22テーマの採択結果公表が完了（52件採択・120機関参画、28都道府県。支援上限額の総計は約2,701億円）。' },
@@ -279,6 +280,7 @@ window.FUND_DATA = {
     { date: '2026-07', text: '「共通環境整備費」を活用した研究開発環境整備のRFP（提案募集）による追加支援5件を決定（7月10日公表）。ニコンの金属3D積層プロセスや東大・名大・京大のSX研究開発拠点の試験・実証基盤を増強。' },
   ],
   sources: [
+    { title: 'Synspective 宇宙戦略基金第2期の補助金交付決定（2026年12月2日適時開示）', url: 'https://www2.jpx.co.jp/disc/290A0/140120261202590793.pdf' },
     { title: 'LEO拠点リブースト技術・2026年10月16日採択結果', url: 'https://fund.jaxa.jp/content/uploads/kekka3_11.pdf' },
     { title: 'JAXA宇宙戦略基金 公式サイト', url: 'https://fund.jaxa.jp/' },
     { title: 'JAXA宇宙戦略基金 採択結果・事業一覧', url: 'https://fund.jaxa.jp/jigyou/' },
