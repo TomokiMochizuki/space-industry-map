@@ -1069,5 +1069,590 @@ window.UPDATE_HISTORY = [
     "announcedAt": "2026-09-17",
     "verifiedAt": "2026-10-19",
     "sourceUrl": "https://ispace-us.com/2026/09/17/argo-space-and-ispace-u-s-head-to-the-moon-with-finalized-contract-for-lunar-satellite-delivery-mission-2-5/"
+  },
+  {
+    "kind": "new-node",
+    "id": "azspace",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.ncsti.gov.cn/kjdt/xwjj/202612/t20261203_267322.html",
+      "https://hdb.bjhdnet.cn/hdb/attachement/202504/24/752cf8d7-2b18-4622-b920-3d19d3462afa.pdf#page=1"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "yunyao-aerospace",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.tjyyspace.com/home",
+      "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "geovis-insighter",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.geovis.com.cn/about",
+      "https://www.bse.cn/disclosure/2026/2026-11-09/e0733b1759c648faa11c2dfff00e0a39.pdf"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "gesi-aerospace",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.gzw.sh.gov.cn/shgzw_zxzx_gqdt/20241018/61d8d32cc5cf444a990ce6f7a36076e2.html",
+      "https://static.cninfo.com.cn/finalpage/2023-08-24/1217615099.PDF#page=2",
+      "https://www.shanghai.gov.cn/nw15343/20261204/1f5e7caec3d946c7a3adbe25bfb9947a.html"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "shanghai-hanxun",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-02/a07ea50e-026d-4278-83d2-5f6a4e966175.PDF#page=21"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "guodian-gaoke",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.miit.gov.cn/jgsj/xgj/gzdt/art/2026/art_f055954cf902490dbad129005479334a.html",
+      "https://galactic-energy.cn/index.php/En/Show/cid/11/aid/271"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "hainan-commercial-launch",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.most.gov.cn/dfkj/hain/zxdt/202308/t20230803_187367.html",
+      "https://www.news.cn/20260929/1f7f02cb7d1d438eb8c34c2e19ec04a5/c.html",
+      "https://www.cnsa.gov.cn/n6758823/n6758838/c10636340/content.html"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "cgwic",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://en.cgwic.com/About/index.html",
+      "https://en.cgwic.com/News/2026/20260704.html",
+      "https://en.cgwic.com/News/2026/20261208.html"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "rcsc-kazakhstan",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.gov.kz/org/kazcosmos/activities/802?lang=en&parentId=5",
+      "https://en.cgwic.com/News/2026/20261208.html"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "huantian-smart",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://sc.news.cn/20260722/a5d3e60a5457438882d0901d94099b3c/c.html"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "emposat",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.emposat.com/about/history",
+      "https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202508/t20250815_216250.html",
+      "https://zyk.bjhd.gov.cn/jbdt/auto4512_51818/auto4512_54872/auto4512/auto4512/202607/t20260708_4821281.shtml"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "sanyuan-aerospace",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.taicang.gov.cn/taicang/qzdt/202603/f87a81de4c8243eb9a254d36ffd9e9cd.shtml",
+      "https://zyk.bjhd.gov.cn/jbdt/auto4512_51818/auto4512_54872/auto4512/auto4512/202607/t20260708_4821281.shtml"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "china-mobile",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://wap.sasac.gov.cn/n2588025/n2588124/c35808802/content.html",
+      "https://www.cas-space.com/article/641.html"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "airsat",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.airsat.com.cn/ywly",
+      "https://aircas.cas.cn/dtxw/kydt/202608/t20260826_8265636.html"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "gistda",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.gistda.or.th/news/from-the-ideas-of-thai-youth-to-a-real-world-space-learning-platform/",
+      "https://www.yinhehangtian.cn/en/news/210"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "qianxun-si",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://en.qxwz.com/about",
+      "https://www.bjdch.gov.cn/ywdt/xdcb/202606/P020260612388289391590.pdf#page=2"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "alibaba-group",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://en.qxwz.com/about",
+      "https://www.bjdch.gov.cn/ywdt/xdcb/202606/P020260612388289391590.pdf#page=2"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "xiguang-aerospace",
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.xixianxinqu.gov.cn/xwzx/xcdt/2080192471419088897.html"
+    ]
+  },
+  {
+    "kind": "node-update",
+    "id": "galactic-energy",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://equipment.galactic-energy.cn/index.php/Show/cid/11/aid/275",
+      "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278"
+    ],
+    "before": {
+      "description": "星河動力（Galactic Energy）は小型固体ロケット「穀神星1号（Ceres-1）」で2020年以来約20回の打上げを高い成功率で実施してきた中国民間の主力企業。大型化した穀神星2号は2026年1月17日の初飛行で失敗した。再使用型ケロシンロケット「智神星1号（Pallas-1）」は地上燃焼試験を終え、2026年中の初打上げ・回収試験を目指す。",
+      "descriptionEn": "Galactic Energy is one of China's most prolific commercial launch firms, with its small solid-fuel Ceres-1 having flown around 20 missions (land and sea) with a high success rate since 2020. The larger solid Ceres-2 failed on its debut on January 17, 2026, while the reusable kerolox Pallas-1 completed static fires and reached the pad at Jiuquan by mid-2026 ahead of its first launch-and-recovery attempt. The company secured about $336 million in 2025 and is moving toward a STAR Market IPO."
+    },
+    "after": {
+      "description": "星河動力は小型固体ロケット「谷神星1号（Ceres-1）」を陸上・海上で運用。2026年9月1日に液体ロケット「智神星1号（Pallas-1）」が初飛行で入軌し、11月7日には固体の「谷神星2号」遥3が気象衛星など4機を軌道投入した。",
+      "descriptionEn": "Galactic Energy operates the small solid Ceres-1 from land and sea. Its liquid Pallas-1 reached orbit on its maiden flight on September 1, 2026, and Ceres-2 Y3 orbited four satellites, including a weather satellite, on November 7."
+    }
+  },
+  {
+    "kind": "node-update",
+    "id": "orienspace",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://sc.news.cn/20260722/a5d3e60a5457438882d0901d94099b3c/c.html",
+      "https://www.sh.msa.gov.cn/mtbd/107883.jhtml",
+      "https://www.shanghai.gov.cn/nw4411/20261108/31dac235c272447f9f2cb7ad8d964198.html"
+    ],
+    "before": {
+      "description": "山東省煙台市を拠点とする東方空間（Orienspace）は、2024年1月に当時世界最大の固体燃料ロケット「引力1号（Gravity-1）」の黄海での海上打上げに成功し、2025年10月に2号機を打ち上げた。部分再使用型の大型ロケット「引力2号」（LEO約25.6トン）は2026年中のデビューを目指しており、2026年7月時点で引力1号の3回目の商業打上げも準備中。",
+      "descriptionEn": "Orienspace, based in Yantai, Shandong, debuted its Gravity-1 in January 2024 — then the world's most powerful operational solid rocket — with a sea launch from the Yellow Sea, and flew it a second time in October 2025. Its much larger, partially reusable Gravity-2 (about 25.6 t to LEO, kerolox core with solid boosters) has slipped and is now targeted for 2026, with a third Gravity-1 commercial launch in preparation as of July 2026. The company raised an $83.5 million Series B in early 2024 and an additional round in August 2025."
+    },
+    "after": {
+      "description": "東方空間は海上打上げ対応の固体ロケット「引力1号（Gravity-1）」を運用。2026年7月に東坡シリーズなど9機を打ち上げ、9月には東シナ海から千帆の組網衛星8機と技術試験衛星1機を軌道投入した。引力2号も開発中。",
+      "descriptionEn": "Orienspace operates the sea-launched solid Gravity-1. It orbited nine satellites including the Dongpo series in July 2026, then launched eight Qianfan network satellites and one technology demonstrator from the East China Sea in September. It is developing Gravity-2."
+    }
+  },
+  {
+    "kind": "node-update",
+    "id": "geespace",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://wap.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_0ecb2a5a2b4e47aea9efb3d6bbeb0934.html",
+      "https://www.qingdao.gov.cn/ywdt/zwyw/202609/t20260906_10723076.shtml",
+      "https://www.geespace.com/en/about-en/"
+    ],
+    "before": {
+      "description": "時空道宇（Geespace）は2018年設立の吉利（Geely）ホールディングス傘下の衛星企業で、2022〜2025年の6回の打上げでGEESATCOMコンステレーション第1期64機の展開を完了し、南北緯60度圏内でIoT・車両向け通信を提供している（計画は240機）。2025年に浙江省政府系を中心に20億元を調達して本社を台州から杭州に移転し、2026年のMWC上海では同コンステレーションを基盤とするオープンソース接続エコシステムを発表した。",
+      "descriptionEn": "Geespace, founded in 2018 as Geely Holding's satellite arm, completed Phase I of its GEESATCOM LEO constellation with 64 satellites in orbit after six launches from 2022 to 2025, providing IoT and vehicle connectivity within 60 degrees north-south latitude; the constellation is planned to grow to 240 satellites. In 2025 it raised 2 billion yuan largely from Zhejiang provincial government sources and relocated its global headquarters from Taizhou to Hangzhou, and at MWC Shanghai 2026 it announced an open-source connectivity ecosystem built on the constellation."
+    },
+    "after": {
+      "description": "吉利系の衛星企業で、低軌道衛星網GEESATCOMを運用する。工業情報化部は2026年8月、同衛星網を使ったIoT接続サービスの2年間の商用試験を承認。青島の全額出資子会社が衛星の追跡・管制・運用を担う。",
+      "descriptionEn": "Geely-affiliated operator of the GEESATCOM low Earth orbit constellation. In August 2026, China’s industry ministry approved a two-year commercial satellite IoT trial using the network. Its wholly owned Qingdao subsidiary manages spacecraft tracking and operations."
+    }
+  },
+  {
+    "kind": "node-update",
+    "id": "spacesail",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.shanghai.gov.cn/nw15343/20261204/1f5e7caec3d946c7a3adbe25bfb9947a.html",
+      "https://www.gzw.sh.gov.cn/shgzw_zxzx_gqdt/20241018/61d8d32cc5cf444a990ce6f7a36076e2.html",
+      "https://jp.news.cn/20260915/a984f4aba28d40f9adddf24106986d0d/c.html",
+      "https://www.shanghai.gov.cn/nw4411/20261108/31dac235c272447f9f2cb7ad8d964198.html"
+    ],
+    "before": {
+      "description": "上海市政府系が主導する衛星通信コンステレーション「千帆（G60）」の運用会社。計画総数1.5万機超で、民間ロケット各社への最大級の発注元。",
+      "descriptionEn": "The operator of the Qianfan (Thousand Sails, G60) satellite communications constellation, led by Shanghai municipal government interests. With more than 15,000 satellites planned, it is one of the largest sources of orders for China's commercial rocket companies."
+    },
+    "after": {
+      "description": "上海市政府系の衛星ブロードバンド網「千帆（G60）」の運用会社。格思航天が量産を担い、CASC系に加え藍箭航天と東方空間も2026年9月に組網衛星を打ち上げた。同年、未改造の5Gスマートフォンを使った衛星音声・映像通話を試験した。",
+      "descriptionEn": "Operator of Shanghai-backed Qianfan (G60) satellite broadband. Gesi manufactures satellites at scale, and private providers LandSpace and Orienspace joined CASC-backed operators in deploying network satellites in September 2026. Spacesail also tested satellite voice and video with unmodified 5G phones in 2026."
+    }
+  },
+  {
+    "kind": "node-update",
+    "id": "china-satnet",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.cnsa.gov.cn/n6758823/n6758838/c10827680/content.html"
+    ],
+    "before": {
+      "description": "国家主導の衛星インターネット「国網（Guowang）」（約1.3万機計画）を統括する中央国有企業。民間ロケットにも打上げを発注し始めた。",
+      "descriptionEn": "The central state-owned enterprise overseeing Guowang, the state-led satellite internet constellation of roughly 13,000 planned satellites. It has begun placing launch orders with commercial rocket companies."
+    },
+    "after": {
+      "description": "国家主導の衛星インターネット「国網（Guowang）」（約1.3万機計画）を統括する中央国有企業。2026年12月14日に海南商業宇宙発射場の長征12号が低軌道第31陣を軌道投入した。",
+      "descriptionEn": "Central state-owned operator of Guowang, a national satellite internet project with roughly 13,000 satellites planned. A Long March 12 launched the 31st low-orbit batch from the Hainan commercial launch site on December 14, 2026."
+    }
+  },
+  {
+    "kind": "node-update",
+    "id": "minospace",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://minospace.cn/",
+      "https://www.cas-space.com/article/641.html"
+    ],
+    "before": {
+      "description": "微納星空（MinoSpace）は2017年設立の北京の衛星メーカーで、2025年5月までに中国初のサブメートル級商業X帯・Ku帯SAR衛星を含む27機を打ち上げた。2026年5月に科創板IPO申請（調達目標約7.4億ドル）が受理され、国家発展改革委員会承認の112機リモートセンシング・コンステレーション「泰景」第1期の構築を目指す。2025年の売上高は約3.85億元。",
+      "descriptionEn": "MinoSpace (Beijing Minospace Technology), founded in 2017, is a Beijing-based satellite manufacturer that had launched 27 satellites by May 2025, including China's first sub-meter commercial X-band and Ku-band SAR satellites. Its STAR Market IPO application, seeking about US$736 million, was accepted in May 2026 to fund phase one of the NDRC-approved 112-satellite Taijing remote-sensing constellation. Its 2025 revenue was 385 million yuan."
+    },
+    "after": {
+      "description": "北京の衛星メーカーで、通信、光学・SAR観測、航法補強、科学実験用の衛星を開発。2026年10月末時点で累計45機を打ち上げたと公表し、12月16日には新型SAR衛星「泰景6号」が力箭1号で入軌した。",
+      "descriptionEn": "Beijing satellite manufacturer covering communications, optical and SAR Earth observation, navigation augmentation, and scientific experiments. It reported 45 spacecraft launched by the end of October 2026. Its new Taijing-6 SAR satellite reached orbit aboard Kinetica-1 on December 16."
+    }
+  },
+  {
+    "kind": "node-update",
+    "id": "cas-space",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://www.cas-space.com/list/16.html",
+      "https://www.cas-space.com/article/641.html"
+    ],
+    "before": {
+      "description": "中科宇航（CAS Space）は中国科学院系の商業打上げ企業（本社・広州）で、固体ロケット「力箭1号（Kinetica-1）」により2022年以来100機超の衛星を軌道投入。中国初の共通コアブースター構成の液体ロケット「力箭2号（Kinetica-2）」は2026年3月30日に初飛行に成功し、貨物船プロトタイプ「軽舟」を軌道投入した。2026年後半に回収試験、2028年頃の再使用化を計画する。",
+      "descriptionEn": "CAS Space, a Guangzhou-headquartered spinoff of the Chinese Academy of Sciences, has launched over 100 satellites with its solid-fuel Kinetica-1 since 2022. Its liquid-fueled Kinetica-2, China's first common-booster-core rocket, debuted successfully on March 30, 2026, carrying the Qingzhou prototype cargo spacecraft, with recovery tests planned for later in 2026 and booster reuse targeted around 2028. It has filed for a STAR Market IPO seeking about 4.18 billion yuan (~$600 million)."
+    },
+    "after": {
+      "description": "中国科学院力学研究所発の商業打上げ企業。液体ロケット「力箭2号（Kinetica-2）」は2026年3月の初飛行で貨物船「軽舟」の試作機を軌道投入。固体の力箭1号は12月に海上から2回打ち上げられ、16日の便は中国移動03星と泰景6号を軌道に投入した。",
+      "descriptionEn": "Commercial launch provider spun out of the Chinese Academy of Sciences’ Institute of Mechanics. Its liquid Kinetica-2 debuted in March 2026 with the Qingzhou cargo prototype. The solid Kinetica-1 flew twice from sea in December, orbiting China Mobile 03 and Taijing-6 on December 16."
+    }
+  },
+  {
+    "kind": "node-update",
+    "id": "galaxyspace",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-17",
+    "sourceUrls": [
+      "https://aircas.cas.cn/dtxw/kydt/202608/t20260826_8265636.html",
+      "https://www.yinhehangtian.cn/en/news/210"
+    ],
+    "before": {
+      "description": "銀河航天（GalaxySpace）は2016年に北京で設立された低コスト量産型ブロードバンドLEO通信衛星メーカーで、中国初のLEOブロードバンド試験コンステレーション（2022年完成）や柔軟太陽翼付きスタッカブル平板衛星「霊犀03」（2023年）を打ち上げ、2025年4月にも新世代試験衛星2機を軌道投入した。評価額は約20億ドルで、2026年3月にA株上場に向けた上場指導を届け出た。",
+      "descriptionEn": "GalaxySpace (Yinhe Hangtian), founded in Beijing in 2016, develops low-cost mass-produced broadband LEO communication satellites; it launched China's first LEO broadband test constellation (completed 2022), the stackable flat-panel Lingxi-03 satellite with flexible solar array (2023), and two new-generation test satellites in April 2025. Valued around US$2 billion, it completed a Series C round in February 2026 and filed for A-share IPO tutoring with the CSRC in March 2026."
+    },
+    "after": {
+      "description": "北京の商業衛星メーカー。低軌道通信衛星に加え、地球観測衛星も開発。2026年8月25日、同社がバスを製造したAIRSAT-14・15と、機体を開発したタイのGISTDA CubeSat-1が長征6号丙で入軌した。",
+      "descriptionEn": "Beijing satellite manufacturer building communications and Earth observation spacecraft. On August 25, 2026, Long March 6C orbited AIRSAT-14 and AIRSAT-15, for which GalaxySpace supplied the platforms, and Thailand’s GISTDA CubeSat-1, which it built."
+    }
+  },
+  {
+    "kind": "new-link",
+    "source": "azspace",
+    "target": "expace",
+    "type": "launch-contract",
+    "label": "快舟11号で商業宇宙実験機「海淀1号」を軌道投入",
+    "labelEn": "Kuaizhou-11 launched the Haidian-1 commercial orbital experiment complex",
+    "year": 2026,
+    "announcedAt": "2026-12-03",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.ncsti.gov.cn/kjdt/xwjj/202612/t20261203_267322.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "yunyao-aerospace",
+    "target": "galactic-energy",
+    "type": "launch-contract",
+    "label": "谷神星2号で初の自社開発気象衛星「雲遥1号28星」を打上げ",
+    "labelEn": "Ceres-2 launched Yunyao’s first in-house weather satellite, Yunyao-1 28",
+    "year": 2026,
+    "announcedAt": "2026-11-07",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278"
+  },
+  {
+    "kind": "new-link",
+    "source": "geovis-insighter",
+    "target": "galactic-energy",
+    "type": "launch-contract",
+    "label": "谷神星2号で「星眼」初号衛星を軌道投入",
+    "labelEn": "Ceres-2 launched the first Xingyan satellite",
+    "year": 2026,
+    "announcedAt": "2026-11-07",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/278"
+  },
+  {
+    "kind": "new-link",
+    "source": "spacesail",
+    "target": "gesi-aerospace",
+    "type": "customer",
+    "label": "格思航天が千帆第2陣の衛星18機を製造・供給",
+    "labelEn": "Gesi manufactured and supplied the 18 satellites in Qianfan’s second batch",
+    "year": 2024,
+    "announcedAt": "2024-10-18",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.gzw.sh.gov.cn/shgzw_zxzx_gqdt/20241018/61d8d32cc5cf444a990ce6f7a36076e2.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "gesi-aerospace",
+    "target": "shanghai-hanxun",
+    "type": "customer",
+    "label": "千帆衛星の組立て向けに上海瀚訊の通信ペイロードを調達",
+    "labelEn": "Procures Hanxun communications payloads for Qianfan satellite integration",
+    "year": 2026,
+    "announcedAt": "2026-03-02",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-02/a07ea50e-026d-4278-83d2-5f6a4e966175.PDF#page=21"
+  },
+  {
+    "kind": "new-link",
+    "source": "spacesail",
+    "target": "shanghai-hanxun",
+    "type": "customer",
+    "label": "上海瀚訊が千帆の地上通信設備を担当",
+    "labelEn": "Hanxun is responsible for Qianfan communications ground equipment",
+    "year": 2026,
+    "announcedAt": "2026-05-26",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202605/RAS_202605_261755C0CDF6AD4A474FB486A9F8DB322ACBEE.pdf#page=66"
+  },
+  {
+    "kind": "new-link",
+    "source": "guodian-gaoke",
+    "target": "galactic-energy",
+    "type": "launch-contract",
+    "label": "谷神星1号の海上打上げで天啓衛星37〜40号を軌道投入",
+    "labelEn": "A sea-launched Ceres-1 orbited Tianqi satellites 37–40",
+    "year": 2026,
+    "announcedAt": "2026-01-16",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://galactic-energy.cn/index.php/En/Show/cid/11/aid/271"
+  },
+  {
+    "kind": "new-link",
+    "source": "casc",
+    "target": "hainan-commercial-launch",
+    "type": "partnership",
+    "label": "海南商業宇宙発射場の初打上げにCASCの長征12号を使用",
+    "labelEn": "CASC’s Long March 12 flew the Hainan commercial launch site’s inaugural mission",
+    "year": 2024,
+    "announcedAt": "2024-11-30",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.cnsa.gov.cn/n6758823/n6758838/c10636340/content.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "spacesail",
+    "target": "cgwic",
+    "type": "launch-contract",
+    "label": "長征6Aによる千帆第13陣の打上げを担当",
+    "labelEn": "Provided Long March 6A launch services for Qianfan’s 13th batch",
+    "year": 2026,
+    "announcedAt": "2026-07-04",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://en.cgwic.com/News/2026/20260704.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "rcsc-kazakhstan",
+    "target": "cgwic",
+    "type": "customer",
+    "label": "KazSat-3R通信衛星システムの納入契約を締結",
+    "labelEn": "Signed a contract for delivery of the KazSat-3R communications satellite system",
+    "year": 2026,
+    "announcedAt": "2026-12-08",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://en.cgwic.com/News/2026/20261208.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "huantian-smart",
+    "target": "orienspace",
+    "type": "launch-contract",
+    "label": "引力1号の海上打上げで光学・SAR衛星「東坡」6機を軌道投入",
+    "labelEn": "A sea-launched Gravity-1 orbited six optical and SAR Dongpo satellites",
+    "year": 2026,
+    "announcedAt": "2026-07-22",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://sc.news.cn/20260722/a5d3e60a5457438882d0901d94099b3c/c.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "spacesail",
+    "target": "orienspace",
+    "type": "launch-contract",
+    "label": "引力1号が東シナ海から千帆の組網衛星8機を打上げ",
+    "labelEn": "Gravity-1 launched eight Qianfan network satellites from the East China Sea",
+    "year": 2026,
+    "announcedAt": "2026-09-16",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.shanghai.gov.cn/nw4411/20261108/31dac235c272447f9f2cb7ad8d964198.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "spacesail",
+    "target": "landspace",
+    "type": "launch-contract",
+    "label": "朱雀2号改良型が千帆の極軌道第19陣10機を打上げ",
+    "labelEn": "Zhuque-2E launched ten satellites in Qianfan’s 19th polar-orbit batch",
+    "year": 2026,
+    "announcedAt": "2026-09-15",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://jp.news.cn/20260915/a984f4aba28d40f9adddf24106986d0d/c.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "emposat",
+    "target": "sanyuan-aerospace",
+    "type": "investment",
+    "label": "傘下の三垣航天が「西垣0号」で軌道上作業を実証",
+    "labelEn": "Subsidiary Sanyuan demonstrated in-orbit operations aboard Xiyuan-0",
+    "year": 2026,
+    "announcedAt": "2026-07-08",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://zyk.bjhd.gov.cn/jbdt/auto4512_51818/auto4512_54872/auto4512/auto4512/202607/t20260708_4821281.shtml"
+  },
+  {
+    "kind": "new-link",
+    "source": "sanyuan-aerospace",
+    "target": "expace",
+    "type": "launch-contract",
+    "label": "快舟11号が軌道上作業試験衛星「西垣0号」を打上げ",
+    "labelEn": "Kuaizhou-11 launched the Xiyuan-0 in-orbit servicing demonstrator",
+    "year": 2026,
+    "announcedAt": "2026-03-30",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.taicang.gov.cn/taicang/qzdt/202603/f87a81de4c8243eb9a254d36ffd9e9cd.shtml"
+  },
+  {
+    "kind": "new-link",
+    "source": "china-mobile",
+    "target": "cas-space",
+    "type": "launch-contract",
+    "label": "力箭1号の海上打上げで中国移動03星を軌道投入",
+    "labelEn": "A sea-launched Kinetica-1 orbited China Mobile 03",
+    "year": 2026,
+    "announcedAt": "2026-12-16",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.cas-space.com/article/641.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "minospace",
+    "target": "cas-space",
+    "type": "launch-contract",
+    "label": "力箭1号の海上打上げでMinoSpace開発のSAR衛星「泰景6号」を軌道投入",
+    "labelEn": "A sea-launched Kinetica-1 orbited Taijing-6, a SAR satellite built by MinoSpace",
+    "year": 2026,
+    "announcedAt": "2026-12-16",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.cas-space.com/article/641.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "airsat",
+    "target": "galaxyspace",
+    "type": "customer",
+    "label": "GalaxySpaceがAIRSAT-14・15の衛星バスを製造",
+    "labelEn": "GalaxySpace built the satellite platforms for AIRSAT-14 and AIRSAT-15",
+    "year": 2026,
+    "announcedAt": "2026-08-26",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://aircas.cas.cn/dtxw/kydt/202608/t20260826_8265636.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "gistda",
+    "target": "galaxyspace",
+    "type": "partnership",
+    "label": "タイの教育・地球観測衛星GISTDA CubeSat-1を共同で実現。GalaxySpaceが機体を開発",
+    "labelEn": "Collaborated on Thailand’s educational Earth observation mission GISTDA CubeSat-1, with GalaxySpace building the spacecraft",
+    "year": 2026,
+    "announcedAt": "2026-08-25",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.yinhehangtian.cn/en/news/210"
+  },
+  {
+    "kind": "new-link",
+    "source": "alibaba-group",
+    "target": "qianxun-si",
+    "type": "investment",
+    "label": "北斗などの民間利用促進を目的に千尋位置を共同設立",
+    "labelEn": "Co-founded Qianxun SI to advance civilian and commercial use of satellite navigation",
+    "year": 2015,
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.bjdch.gov.cn/ywdt/xdcb/202606/P020260612388289391590.pdf#page=2"
+  },
+  {
+    "kind": "new-link",
+    "source": "xiguang-aerospace",
+    "target": "orienspace",
+    "type": "launch-contract",
+    "label": "引力1号でハイパースペクトル衛星「西光2号01星」を軌道投入",
+    "labelEn": "Gravity-1 launched the Xiguang-2 01 hyperspectral satellite",
+    "year": 2026,
+    "announcedAt": "2026-07-22",
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.xixianxinqu.gov.cn/xwzx/xcdt/2080192471419088897.html"
   }
 ];
