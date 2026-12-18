@@ -1,0 +1,981 @@
+{
+  "verifiedAt": "2026-12-18",
+  "scope": "Follow-up to PR #15 for previously uncited relationships on main. Company announcements, agency statements, regulatory records and published programme documents were checked for the specific counterpart, action and time. The remaining count includes records requiring further research and records without a source that confirms the current wording.",
+  "stats": {
+    "totalLinks": 905,
+    "missingBefore": 207,
+    "sourcesAdded": 66,
+    "missingAfter": 141,
+    "recordsCorrected": 34
+  },
+  "evidence": [
+    {
+      "kind": "link-source",
+      "source": "sparx-space-fund",
+      "target": "gitai",
+      "type": "investment",
+      "labelEn": "Series B investment",
+      "year": 2021,
+      "sourceUrl": "https://gitai.tech/2021/03/01/series-b-funding/",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "beyond-next-ventures",
+      "target": "elevationspace",
+      "type": "investment",
+      "labelEn": "Led the Series A round, which raised over ¥1.4B",
+      "year": 2024,
+      "sourceUrl": "https://beyondnextventures.com/insight/invested-in-elevationspace",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "プレシリーズBリード出資（11億円）",
+        "labelEn": "Led Pre-Series B round (¥1.1B)",
+        "year": 2025
+      },
+      "after": {
+        "label": "シリーズAのリード投資家として参加（ラウンド全体で14億円超）",
+        "labelEn": "Led the Series A round, which raised over ¥1.4B",
+        "year": 2024
+      }
+    },
+    {
+      "kind": "link-correction",
+      "source": "cao-space-policy",
+      "target": "jaxa",
+      "type": "grant",
+      "labelEn": "The government established the Space Strategy Fund at JAXA, targeting approximately ¥1 trillion in total",
+      "year": 2024,
+      "sourceUrl": "https://fund.jaxa.jp/about/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "宇宙基本計画に基づき総額1兆円規模の宇宙戦略基金を造成",
+        "labelEn": "Established ¥1T Space Strategy Fund under the Basic Space Plan"
+      },
+      "after": {
+        "label": "政府が総額1兆円規模を目指す宇宙戦略基金をJAXAに設置",
+        "labelEn": "The government established the Space Strategy Fund at JAXA, targeting approximately ¥1 trillion in total"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "jaxa",
+      "target": "ale",
+      "type": "grant",
+      "labelEn": "Launched ALE-1 on Epsilon under Innovative Satellite Technology Demonstration",
+      "year": 2019,
+      "sourceUrl": "https://www.jaxa.jp/press/2019/01/20190118_epsilon4_j.html",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "jaxa",
+      "target": "interstellar-technologies",
+      "type": "partnership",
+      "labelEn": "Signed framework agreement for launch transport service procurement",
+      "year": 2024,
+      "sourceUrl": "https://www.istellartech.com/news/releases/8724",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "year": 2026,
+        "announcedAt": null
+      },
+      "after": {
+        "year": 2024,
+        "announcedAt": "2024-03-26"
+      }
+    },
+    {
+      "kind": "link-correction",
+      "source": "jaxa",
+      "target": "qps-institute",
+      "type": "customer",
+      "labelEn": "Epsilon-6 failed on the flight carrying QPS-SAR 3 and 4",
+      "year": 2022,
+      "sourceUrl": "https://www.jaxa.jp/hq-disclosure/epsilon-6/files/Epsilon-6_report_01.pdf",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "イプシロン6号機でQPS-SAR2機打上げ（失敗）",
+        "labelEn": "Launched 2 QPS-SAR satellites on Epsilon-6 (failed)"
+      },
+      "after": {
+        "label": "QPS-SAR 3・4号機を搭載したイプシロン6号機は打上げ失敗",
+        "labelEn": "Epsilon-6 failed on the flight carrying QPS-SAR 3 and 4"
+      }
+    },
+    {
+      "kind": "link-correction",
+      "source": "tenchijin",
+      "target": "jaxa",
+      "type": "spinoff",
+      "labelEn": "Recognized as a JAXA space venture",
+      "year": null,
+      "sourceUrl": "https://tenchijin.co.jp/ja/pressrelease/1259/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "JAXA職員発・JAXAベンチャー認定",
+        "labelEn": "Founded by a JAXA employee, certified as a JAXA venture",
+        "year": 2019
+      },
+      "after": {
+        "label": "JAXA認定宇宙ベンチャー",
+        "labelEn": "Recognized as a JAXA space venture",
+        "year": null
+      }
+    },
+    {
+      "kind": "link-correction",
+      "source": "arkedge-space",
+      "target": "utokyo-issl",
+      "type": "partnership",
+      "labelEn": "Selected jointly with the Nakasuka–Funase Lab for Taiwan’s 6U Fast Validation CubeSat project",
+      "year": 2020,
+      "sourceUrl": "https://arkedgespace.com/news/2020-12-28_6u_fast_validation_cubesat",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "ISSL（旧中須賀・船瀬研）の超小型衛星技術を活用",
+        "labelEn": "Leverages cubesat technology from ISSL (formerly Nakasuka/Funase Lab)",
+        "type": "spinoff",
+        "year": 2018,
+        "announcedAt": null
+      },
+      "after": {
+        "label": "台湾の6U超小型衛星短期実証事業で中須賀・船瀬研究室と共同採択",
+        "labelEn": "Selected jointly with the Nakasuka–Funase Lab for Taiwan’s 6U Fast Validation CubeSat project",
+        "type": "partnership",
+        "year": 2020,
+        "announcedAt": "2020-12-28"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "pale-blue",
+      "target": "utokyo-koizumi-lab",
+      "type": "spinoff",
+      "labelEn": "Spun out of the Koizumi Lab; water propulsion thrusters",
+      "year": 2020,
+      "sourceUrl": "https://pale-blue.co.jp/wp-content/uploads/2020/07/PR_PaleBlue_200729_final.pdf",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-source",
+      "source": "hokudai-nagata-lab",
+      "target": "hokkaido-university",
+      "type": "partnership",
+      "labelEn": "Laboratory in the Faculty of Engineering, Hokkaido University",
+      "year": null,
+      "sourceUrl": "https://researchers.general.hokudai.ac.jp/search/detail.html?lang=ja&systemId=6e133ad562e517d2520e17560c007669",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "warpspace",
+      "target": "tsukuba-university",
+      "type": "spinoff",
+      "labelEn": "Recognized as a University of Tsukuba spin-off",
+      "year": 2016,
+      "sourceUrl": "https://www.sanrenhonbu.tsukuba.ac.jp/2016_warpspace/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "筑波大発・衛星間光通信",
+        "labelEn": "Spun out of University of Tsukuba; inter-satellite optical communication"
+      },
+      "after": {
+        "label": "筑波大学発ベンチャーに認定",
+        "labelEn": "Recognized as a University of Tsukuba spin-off"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "letara",
+      "target": "hokudai-nagata-lab",
+      "type": "spinoff",
+      "labelEn": "Spun out of the Nagata Lab (CAMUI hybrid rocket)",
+      "year": 2020,
+      "sourceUrl": "https://www.hokudai.ac.jp/news/pdf/211213_pr2.pdf#page=2",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-source",
+      "source": "ispace",
+      "target": "suzuki",
+      "type": "partnership",
+      "labelEn": "HAKUTO-R partner (lander structural analysis support)",
+      "year": 2019,
+      "sourceUrl": "https://www.suzuki.co.jp/release/d/2019/0822/",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "ispace",
+      "target": "takasago-thermal",
+      "type": "partnership",
+      "labelEn": "Launched Takasago Thermal Engineering’s lunar water electrolyzer aboard HAKUTO-R Mission 2",
+      "year": 2025,
+      "sourceUrl": "https://www.ispace-inc.com/2025/01/15/ispace-completes-success-3-of-mission-2-milestones/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "月面用水電解装置をHAKUTO-Rミッション2で月へ輸送",
+        "labelEn": "Transported lunar water electrolysis system to the Moon on HAKUTO-R Mission 2"
+      },
+      "after": {
+        "label": "HAKUTO-Rミッション2に高砂熱学工業の月面用水電解装置を搭載して打ち上げ",
+        "labelEn": "Launched Takasago Thermal Engineering’s lunar water electrolyzer aboard HAKUTO-R Mission 2"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "jaxa",
+      "target": "amanogi",
+      "type": "partnership",
+      "labelEn": "Selected as demonstration theme for Innovative Satellite Technology Demonstration-2; on-orbit demonstration",
+      "year": 2021,
+      "sourceUrl": "https://www.ard.jaxa.jp/kakushin/interview/02/interview02_05.html",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "terra-space",
+      "target": "space-one",
+      "type": "launch-contract",
+      "labelEn": "KAIROS Flight 2 failed to orbit the TATARA-1 microsatellite",
+      "year": 2024,
+      "sourceUrl": "https://terraspace.jp/news/2024-11-12/",
+      "verifiedAt": "2026-12-18",
+      "additionalSources": [
+        "https://www.space-one.co.jp/news/news_20241218_02.html"
+      ],
+      "before": {
+        "label": "衛星「TATARA-1」をカイロスロケット2号機で打上げ",
+        "labelEn": "Launched \"TATARA-1\" satellite on KAIROS Flight 2"
+      },
+      "after": {
+        "label": "超小型衛星「TATARA-1」を搭載したカイロス2号機は打上げに失敗",
+        "labelEn": "KAIROS Flight 2 failed to orbit the TATARA-1 microsatellite"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "towing",
+      "target": "nagoya-university",
+      "type": "spinoff",
+      "labelEn": "Founded as a Nagoya University spinoff",
+      "year": 2020,
+      "sourceUrl": "https://towing.co.jp/en",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "kawasaki-heavy",
+      "target": "jaxa",
+      "type": "partnership",
+      "labelEn": "Developed and manufactured payload fairings for the H3 launch vehicle",
+      "year": null,
+      "sourceUrl": "https://www.khi.co.jp/mobility/aero/space/h_3.html",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "H3フェアリング・射点設備・補給機「こうのとり」等の開発",
+        "labelEn": "Developed H3 fairings, launch pad facilities, and HTV Kounotori"
+      },
+      "after": {
+        "label": "JAXAのH3ロケット用衛星フェアリングを開発・製造",
+        "labelEn": "Developed and manufactured payload fairings for the H3 launch vehicle"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "kick-space-technologies",
+      "target": "kyutech",
+      "type": "spinoff",
+      "labelEn": "Startup spun out of Kyushu Institute of Technology (inheriting track record of 29 nano-satellites)",
+      "year": 2025,
+      "sourceUrl": "https://www.kyutech.ac.jp/archives/025/202510/press251014.pdf",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-source",
+      "source": "fusic",
+      "target": "kick-space-technologies",
+      "type": "partnership",
+      "labelEn": "Strategic partnership on space business development (AI/cloud x nano-satellites)",
+      "year": 2025,
+      "sourceUrl": "https://fusic.co.jp/news/1013",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-source",
+      "source": "minebeamitsumi",
+      "target": "mitsubishi-heavy",
+      "type": "customer",
+      "labelEn": "Developed and supplied pressure sensors for H-IIA rocket (approx. 60 units per launch)",
+      "year": 1996,
+      "sourceUrl": "https://www.minebeamitsumi.com/strengths/column/prssensor/",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "ispace",
+      "target": "spacex",
+      "type": "launch-contract",
+      "labelEn": "Falcon 9 launched the RESILIENCE lunar lander on HAKUTO-R Mission 2",
+      "year": 2025,
+      "sourceUrl": "https://www.ispace-inc.com/2025/01/15/ispace-completes-success-3-of-mission-2-milestones/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "HAKUTO-Rミッション1・2の月着陸船をFalcon 9で打上げ",
+        "labelEn": "Launched HAKUTO-R Mission 1 and 2 lunar landers on Falcon 9",
+        "year": 2022,
+        "announcedAt": null
+      },
+      "after": {
+        "label": "HAKUTO-Rミッション2の月着陸船「RESILIENCE」をFalcon 9で打上げ",
+        "labelEn": "Falcon 9 launched the RESILIENCE lunar lander on HAKUTO-R Mission 2",
+        "year": 2025,
+        "announcedAt": "2025-01-15"
+      }
+    },
+    {
+      "kind": "link-correction",
+      "source": "ispace",
+      "target": "draper",
+      "type": "partnership",
+      "labelEn": "Draper announced that ispace-U.S. would provide the lander for its NASA lunar delivery team",
+      "year": 2022,
+      "sourceUrl": "https://www.draper.com/media-center/news-releases/detail/23493/nasa-awards-draper-73-million-to-deliver-suite-of-payloads-to-the-moon-in-2025",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "Team Draperの一員としてNASA月輸送ミッションの着陸船を開発",
+        "labelEn": "Developing lander for NASA lunar transport mission as part of Team Draper"
+      },
+      "after": {
+        "label": "NASAの月面輸送でispaceの米国法人がDraperチームに着陸船を提供する計画を発表",
+        "labelEn": "Draper announced that ispace-U.S. would provide the lander for its NASA lunar delivery team"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "nasa",
+      "target": "draper",
+      "type": "grant",
+      "labelEn": "Awarded CLPS task order CP-12 (science payload delivery to lunar far side); mutually terminated July 2026",
+      "year": 2022,
+      "sourceUrl": "https://www.ispace-inc.com/2026/07/15/ispace-u-s-update-on-contract-with-draper/",
+      "verifiedAt": "2026-12-18",
+      "additionalSources": [
+        "https://www.nasa.gov/news-release/nasa-selects-draper-to-fly-research-to-far-side-of-moon/"
+      ]
+    },
+    {
+      "kind": "link-correction",
+      "source": "nasa",
+      "target": "intuitive-machines",
+      "type": "customer",
+      "labelEn": "Awarded Intuitive Machines lunar payload deliveries under CLPS",
+      "year": 2019,
+      "sourceUrl": "https://www.nasa.gov/missions/artemis/clps/intuitive-machines/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "CLPS月面輸送契約（IM-1〜IM-3）・近宇宙通信契約",
+        "labelEn": "CLPS lunar delivery contract (IM-1 to IM-3) and near-space communications contract"
+      },
+      "after": {
+        "label": "CLPSでIntuitive Machinesに月面へのペイロード輸送を発注",
+        "labelEn": "Awarded Intuitive Machines lunar payload deliveries under CLPS"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "nasa",
+      "target": "astrobotic",
+      "type": "customer",
+      "labelEn": "CLPS Griffin lunar south pole delivery contract (~$200M)",
+      "year": 2020,
+      "sourceUrl": "https://ntrs.nasa.gov/api/citations/20205003536/downloads/007-Astrobotic_STTR_D5_SuccessStory_V9.pdf#page=2",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "nasa",
+      "target": "axiom-space",
+      "type": "customer",
+      "labelEn": "Selected to develop a commercial module to attach to the ISS",
+      "year": 2020,
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-selects-first-commercial-destination-module-for-international-space-station/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "ISS商業モジュール開発契約・民間宇宙飛行士ミッション",
+        "labelEn": "ISS commercial module development contract and private astronaut missions"
+      },
+      "after": {
+        "label": "ISSに接続する商業モジュールの開発事業者に選定",
+        "labelEn": "Selected to develop a commercial module to attach to the ISS"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "founders-fund",
+      "target": "impulse-space",
+      "type": "investment",
+      "labelEn": "Led Series B round ($150M)",
+      "year": 2024,
+      "sourceUrl": "https://www.impulsespace.com/updates/impulse-space-secures-dollar150m-in-series-b-funding-to-support-ongoing-company-momentum",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "ae-industrial",
+      "target": "firefly-aerospace",
+      "type": "investment",
+      "labelEn": "Led a US$75 million Series B growth equity round",
+      "year": 2022,
+      "sourceUrl": "https://investors.fireflyspace.com/news-releases/news-release-details/ae-industrial-partners-leads-75-million-series-b-growth-equity",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "過半数株式取得・経営再建",
+        "labelEn": "Acquired majority stake and led turnaround"
+      },
+      "after": {
+        "label": "7,500万ドルのシリーズB成長資金調達を主導",
+        "labelEn": "Led a US$75 million Series B growth equity round"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "blue-origin",
+      "target": "sierra-space",
+      "type": "partnership",
+      "labelEn": "Co-developing commercial space station Orbital Reef",
+      "year": 2021,
+      "sourceUrl": "https://www.blueorigin.com/es-MX/news/orbital-reef-commercial-space-station",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "axiom-space",
+      "target": "spacex",
+      "type": "launch-contract",
+      "labelEn": "Launched private astronaut mission Ax-4 aboard Falcon 9 and Crew Dragon",
+      "year": 2025,
+      "sourceUrl": "https://www.spacex.com/launches/ax4",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "Ax-1〜Ax-4民間飛行士ミッションのクルードラゴン打上げ",
+        "labelEn": "Crew Dragon launches for Ax-1 to Ax-4 private astronaut missions",
+        "year": 2021
+      },
+      "after": {
+        "label": "Falcon 9とCrew Dragonで民間宇宙飛行士ミッションAx-4を打ち上げ",
+        "labelEn": "Launched private astronaut mission Ax-4 aboard Falcon 9 and Crew Dragon",
+        "year": 2025
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "astranis",
+      "target": "spacex",
+      "type": "launch-contract",
+      "labelEn": "MicroGEO satellite launch contract on Falcon 9",
+      "year": 2025,
+      "sourceUrl": "https://www.astranis.com/blog/astranis-secures-another-falcon-9-launch-set-to-launch-more-geo-satellites-than-rest-of-industry-combined",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "intuitive-machines",
+      "target": "spacex",
+      "type": "launch-contract",
+      "labelEn": "Launched Athena for lunar mission IM-2 aboard Falcon 9",
+      "year": 2025,
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2025/02/np-2025-02-005-jsc-clps-intuitive-machines-press-kit-508-2-25-25.pdf",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "IM月着陸ミッションのFalcon 9打上げ",
+        "labelEn": "Falcon 9 launch for IM lunar landing missions",
+        "year": 2024
+      },
+      "after": {
+        "label": "月面ミッションIM-2の着陸船「Athena」をFalcon 9で打ち上げ",
+        "labelEn": "Launched Athena for lunar mission IM-2 aboard Falcon 9",
+        "year": 2025
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "eos-data-analytics",
+      "target": "dragonfly-aerospace",
+      "type": "customer",
+      "labelEn": "Ordered construction of agricultural observation satellite EOS SAT-1",
+      "year": 2023,
+      "sourceUrl": "https://eos.com/blog/eos-agrisat-first-satellite-provided-by-dragonfly-aerospace/",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-source",
+      "source": "dragonfly-aerospace",
+      "target": "spacex",
+      "type": "launch-contract",
+      "labelEn": "Launched EOS SAT-1 via Falcon 9 rideshare",
+      "year": 2023,
+      "sourceUrl": "https://dragonflyaerospace.com/worlds-first-agri-focused-satellite-launched-from-cape-canaveral/",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "sayari-labs",
+      "target": "spacex",
+      "type": "launch-contract",
+      "labelEn": "Taifa-1 launched on SpaceX’s Transporter-7 mission",
+      "year": 2023,
+      "sourceUrl": "https://www.endurosat.com/news/taifa-1-and-groundbreaker-launched/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "Taifa-1をFalcon 9ライドシェアで打上げ",
+        "labelEn": "Launched Taifa-1 via Falcon 9 rideshare"
+      },
+      "after": {
+        "label": "Taifa-1をSpaceXのTransporter-7で打ち上げ",
+        "labelEn": "Taifa-1 launched on SpaceX’s Transporter-7 mission"
+      }
+    },
+    {
+      "kind": "link-correction",
+      "source": "kenya-space-agency",
+      "target": "sayari-labs",
+      "type": "partnership",
+      "labelEn": "The Kenya Space Agency and SayariLabs participated in the Taifa-1 program",
+      "year": 2023,
+      "sourceUrl": "https://www.endurosat.com/news/taifa-1-and-groundbreaker-launched/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "Taifa-1計画を主導しスタートアップを支援",
+        "labelEn": "Led Taifa-1 program and supported the startup"
+      },
+      "after": {
+        "label": "ケニア宇宙庁とSayariLabsがTaifa-1の開発・打上げに参加",
+        "labelEn": "The Kenya Space Agency and SayariLabs participated in the Taifa-1 program"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "hypernova-space",
+      "target": "endurosat",
+      "type": "partnership",
+      "labelEn": "Equipped 6U shared satellite with electric propulsion thruster",
+      "year": 2022,
+      "sourceUrl": "https://www.endurosat.com/news/small-satellite-propulsion-flying-on-shared-sat-service/",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "afsa",
+      "target": "esa",
+      "type": "partnership",
+      "labelEn": "Signed an MoU supporting the EU–Africa Space Partnership Programme",
+      "year": 2025,
+      "sourceUrl": "https://www.esa.int/About_Us/Corporate_news/ESA_welcomes_inauguration_of_the_African_Space_Agency",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "地球観測・気候監視協力のMoU締結",
+        "labelEn": "Signed MoU on Earth observation and climate monitoring cooperation"
+      },
+      "after": {
+        "label": "EU・アフリカ宇宙パートナーシップを支える覚書を締結",
+        "labelEn": "Signed an MoU supporting the EU–Africa Space Partnership Programme"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "cnsa",
+      "target": "egsa",
+      "type": "grant",
+      "labelEn": "Co-developed Earth observation satellite MisrSat-2 through grant aid",
+      "year": 2023,
+      "sourceUrl": "https://www.cnsa.gov.cn/n6758823/n6758838/c10426340/content.html",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "esa",
+      "target": "orbex",
+      "type": "grant",
+      "labelEn": "Shortlisted for ESA’s European Launcher Challenge in 2025",
+      "year": 2025,
+      "sourceUrl": "https://www.esa.int/articles/about-us/directorates/space-transportation/european-launcher-challenge-preselected-challengers-unveiled",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "欧州ランチャーチャレンジ選定（2026年の経営破綻で撤退）",
+        "labelEn": "Selected for European Launcher Challenge (withdrew after 2026 insolvency)"
+      },
+      "after": {
+        "label": "ESAの欧州ランチャーチャレンジで事前選定（2025年発表）",
+        "labelEn": "Shortlisted for ESA’s European Launcher Challenge in 2025"
+      }
+    },
+    {
+      "kind": "link-correction",
+      "source": "cnes",
+      "target": "latitude",
+      "type": "grant",
+      "labelEn": "Selected under France 2030 to demonstrate a microlaunch service",
+      "year": 2024,
+      "sourceUrl": "https://cnes.fr/communiques/annonce-4-laureats-de-lappel-doffres-demonstration-dun-service-de-micromini-lancement",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "France 2030による小型ロケット開発支援",
+        "labelEn": "France 2030 funding for small launcher development"
+      },
+      "after": {
+        "label": "France 2030の小型打上げサービス実証事業に選定",
+        "labelEn": "Selected under France 2030 to demonstrate a microlaunch service"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "uk-space-agency",
+      "target": "orbex",
+      "type": "investment",
+      "labelEn": "UK government invested £20M",
+      "year": 2025,
+      "sourceUrl": "https://www.gov.uk/government/news/scottish-rocket-launch-boost-to-get-britain-back-into-space-race",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "esa",
+      "target": "thales-alenia-space",
+      "type": "customer",
+      "labelEn": "Thales Alenia Space France leads one of the two contracts for the Celeste LEO-PNT demonstration",
+      "year": 2024,
+      "sourceUrl": "https://www.esa.int/Applications/Satellite_navigation/ESA_kicks_off_two_new_navigation_missions",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "LEO-PNT実証「Celeste」主契約（€7,840万・衛星5機）",
+        "labelEn": "Prime contract for LEO-PNT demo Celeste (€78.4M, 5 satellites)"
+      },
+      "after": {
+        "label": "低軌道測位実証CelesteでThales Alenia Space Franceが2件の契約のうち1件を主導",
+        "labelEn": "Thales Alenia Space France leads one of the two contracts for the Celeste LEO-PNT demonstration"
+      }
+    },
+    {
+      "kind": "link-correction",
+      "source": "esa",
+      "target": "gmv",
+      "type": "customer",
+      "labelEn": "GMV is the overall system prime for one of the two Celeste LEO-PNT contracts",
+      "year": 2024,
+      "sourceUrl": "https://www.esa.int/Applications/Satellite_navigation/ESA_kicks_off_two_new_navigation_missions",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "LEO-PNT実証「Celeste」システム主契約（€7,840万）",
+        "labelEn": "System prime contract for LEO-PNT demo Celeste (€78.4M)"
+      },
+      "after": {
+        "label": "低軌道測位実証Celesteの契約の一つでGMVがシステム主契約者に",
+        "labelEn": "GMV is the overall system prime for one of the two Celeste LEO-PNT contracts"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "gmv",
+      "target": "ohb",
+      "type": "partnership",
+      "labelEn": "Responsible for satellite segment of Celeste LEO-PNT demo",
+      "year": 2024,
+      "sourceUrl": "https://www.esa.int/Applications/Satellite_navigation/ESA_kicks_off_two_new_navigation_missions",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "eu",
+      "target": "d-orbit",
+      "type": "investment",
+      "labelEn": "European Innovation Council (EIC) Fund portfolio company",
+      "year": null,
+      "sourceUrl": "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/d-orbit_en",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "EICファンドがシリーズCに出資",
+        "labelEn": "EIC Fund invested in Series C",
+        "year": 2024
+      },
+      "after": {
+        "label": "欧州イノベーション会議（EIC）ファンドの投資先",
+        "labelEn": "European Innovation Council (EIC) Fund portfolio company",
+        "year": null
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "balderton-capital",
+      "target": "the-exploration-company",
+      "type": "investment",
+      "labelEn": "Co-led Series B ($160M)",
+      "year": 2024,
+      "sourceUrl": "https://www.balderton.com/news/the-exploration-company-raises-160-million-to-build-the-first-european-space-capsule/",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "asi",
+      "target": "argotec",
+      "type": "customer",
+      "labelEn": "Argotec built ASI’s LICIACube spacecraft, carried by NASA’s DART mission",
+      "year": 2021,
+      "sourceUrl": "https://www.asi.it/en/2021/11/liciacube-flies-with-dart-towards-the-asteroid-an-italian-special-envoy-to-the-deep-space/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "LICIACube（NASA DART随伴）等の深宇宙小型衛星を開発",
+        "labelEn": "Developed deep-space smallsats including LICIACube (NASA DART companion)"
+      },
+      "after": {
+        "label": "ASIの小型探査機LICIACubeをArgotecが製造し、NASAのDARTに搭載",
+        "labelEn": "Argotec built ASI’s LICIACube spacecraft, carried by NASA’s DART mission"
+      }
+    },
+    {
+      "kind": "link-correction",
+      "source": "esa",
+      "target": "open-cosmos",
+      "type": "grant",
+      "labelEn": "ESA’s InCubed programme co-funded Open Cosmos’s MANTIS Earth observation demonstrator",
+      "year": null,
+      "sourceUrl": "https://incubed.esa.int/portfolio/mantis/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "ESA向け小型衛星実証ミッションを受託",
+        "labelEn": "Contracted for ESA smallsat demonstration mission",
+        "type": "customer"
+      },
+      "after": {
+        "label": "ESAのInCubedがOpen Cosmosの地球観測実証衛星MANTISを共同支援",
+        "labelEn": "ESA’s InCubed programme co-funded Open Cosmos’s MANTIS Earth observation demonstrator",
+        "type": "grant"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "chang-guang-satellite",
+      "target": "expace",
+      "type": "customer",
+      "labelEn": "Launched Jilin-1 satellites via Kuaizhou-1A",
+      "year": 2019,
+      "sourceUrl": "https://www.cnsa.gov.cn/n6758823/n6758838/c6808074/content.html",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-source",
+      "source": "oriental-spaceport",
+      "target": "galactic-energy",
+      "type": "partnership",
+      "labelEn": "Used as sea-launch site for Ceres-1S",
+      "year": 2023,
+      "sourceUrl": "https://www.galactic-energy.cn/index.php/Show/cid/11/aid/209",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "capella-space",
+      "target": "rocket-lab",
+      "type": "launch-contract",
+      "labelEn": "Launched a Capella Space SAR satellite on Electron’s We Will Never Desert You mission",
+      "year": 2023,
+      "sourceUrl": "https://rocketlabcorp.com/missions/launches/we-will-never-desert-you/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "ElectronでSAR衛星を複数回打上げ",
+        "labelEn": "Launched SAR satellites multiple times on Electron"
+      },
+      "after": {
+        "label": "Capella SpaceのSAR衛星をElectronで打ち上げ（We Will Never Desert You）",
+        "labelEn": "Launched a Capella Space SAR satellite on Electron’s We Will Never Desert You mission"
+      }
+    },
+    {
+      "kind": "link-correction",
+      "source": "blacksky",
+      "target": "rocket-lab",
+      "type": "launch-contract",
+      "labelEn": "Announced an Electron launch window for BlackSky’s second Gen-3 satellite",
+      "year": 2025,
+      "sourceUrl": "https://blacksky.com/press-releases/blacksky-and-rocket-lab-establish-launch-window-for-second-gen-3-satellite/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "Gen-3衛星の複数機打上げ契約",
+        "labelEn": "Multi-satellite launch contract for Gen-3 satellites",
+        "year": 2023
+      },
+      "after": {
+        "label": "BlackSkyの第2号Gen-3衛星をElectronで打ち上げる予定を発表",
+        "labelEn": "Announced an Electron launch window for BlackSky’s second Gen-3 satellite",
+        "year": 2025
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "nasa",
+      "target": "redwire",
+      "type": "customer",
+      "labelEn": "Supplied in-space 3D printers and research hardware for ISS",
+      "year": null,
+      "sourceUrl": "https://ir.redwirespace.com/sec-filings/annual-reports/content/0001819810-24-000036/0001819810-24-000036.pdf#page=20",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-source",
+      "source": "momentus",
+      "target": "spacex",
+      "type": "launch-contract",
+      "labelEn": "Launched OTV Vigoride via Transporter",
+      "year": 2022,
+      "sourceUrl": "https://investors.momentus.space/static-files/acef0c8a-3e86-400a-9003-2a689fd980b8#page=60",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-source",
+      "source": "interlune",
+      "target": "blue-origin",
+      "type": "spinoff",
+      "labelEn": "Founders include former Blue Origin president",
+      "year": 2020,
+      "sourceUrl": "https://www.interlune.space/press-release/space-resources-startup-interlune-raises-18-million-in-seed-capital",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "airbus-defence-and-space",
+      "target": "cesiumastro",
+      "type": "investment",
+      "labelEn": "Airbus Ventures and Forever Ventures co-led the Series B",
+      "year": 2022,
+      "sourceUrl": "https://www.cesiumastro.com/press-release/cesiumastro-secures-60-million-in-oversubscribed-series-b-funding",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "Airbus VenturesがシリーズBを主導",
+        "labelEn": "Airbus Ventures led Series B round"
+      },
+      "after": {
+        "label": "Airbus VenturesがForever VenturesとともにシリーズBを共同主導",
+        "labelEn": "Airbus Ventures and Forever Ventures co-led the Series B"
+      }
+    },
+    {
+      "kind": "link-correction",
+      "source": "nasa",
+      "target": "boeing",
+      "type": "customer",
+      "labelEn": "Awarded a Commercial Crew contract for Starliner transport to the ISS",
+      "year": 2014,
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-chooses-american-companies-to-transport-u-s-astronauts-to-international-space-station/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "商業乗員輸送（CCP）スターライナー契約・SLSコアステージ製造",
+        "labelEn": "Commercial Crew Program (CCP) Starliner contract and SLS core stage production"
+      },
+      "after": {
+        "label": "商業有人輸送計画でStarlinerによるISSへの輸送契約を受注",
+        "labelEn": "Awarded a Commercial Crew contract for Starliner transport to the ISS"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "lynk-global",
+      "target": "spacex",
+      "type": "launch-contract",
+      "labelEn": "Launched satellites via rideshare",
+      "year": 2022,
+      "sourceUrl": "https://lynk.world/news/lynk-announces-successful-deployment-of-worlds-first-commercial-ready-cell-tower-in-space/",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-source",
+      "source": "rivada",
+      "target": "terran-orbital",
+      "type": "customer",
+      "labelEn": "Ordered 300 Outernet satellites (~$2.4B)",
+      "year": 2023,
+      "sourceUrl": "https://terranorbital.com/terran-orbital-receives-milestone-payment-for-300-spacecraft-2-4-billion-contract-with-rivada-space-networks/",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-source",
+      "source": "stratolaunch",
+      "target": "virgin-orbit",
+      "type": "investment",
+      "labelEn": "Acquired bankruptcy-estate 747 carrier aircraft (Cosmic Girl)",
+      "year": 2023,
+      "sourceUrl": "https://www.stratolaunch.com/news/stratolaunch-expands-fleet-with-virgin-orbits-modified-boeing-747-2/",
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "kind": "link-correction",
+      "source": "mitsubishi-corp",
+      "target": "voyager-technologies",
+      "type": "partnership",
+      "labelEn": "Joined the Starlab commercial space station joint venture as a strategic partner and equity owner",
+      "year": 2024,
+      "sourceUrl": "https://starlab-space.com/press-releases/corporation-joins-starlab-space-as-strategic-partner-equity-owner-in-joint-venture/",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "商業宇宙ステーション「Starlab」JVに参画",
+        "labelEn": "Joined the Starlab commercial space station JV",
+        "year": 2023
+      },
+      "after": {
+        "label": "商業宇宙ステーションStarlabの合弁事業に戦略パートナー・株主として参画",
+        "labelEn": "Joined the Starlab commercial space station joint venture as a strategic partner and equity owner",
+        "year": 2024
+      }
+    },
+    {
+      "kind": "link-correction",
+      "source": "polish-mod",
+      "target": "iceye",
+      "type": "customer",
+      "labelEn": "Signed a procurement contract for three SAR satellites, with options including three more satellites",
+      "year": 2025,
+      "sourceUrl": "https://www.iceye.com/newsroom/press-releases/iceye-to-provide-sar-satellites-for-the-armed-forces-of-poland",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "SAR偵察衛星3機とデータ利用の調達契約",
+        "labelEn": "Procurement contract for 3 SAR reconnaissance satellites and data use",
+        "year": 2024,
+        "announcedAt": null
+      },
+      "after": {
+        "label": "SAR衛星3機の調達契約を締結（追加3機などのオプション付き）",
+        "labelEn": "Signed a procurement contract for three SAR satellites, with options including three more satellites",
+        "year": 2025,
+        "announcedAt": "2025-05-14"
+      }
+    },
+    {
+      "kind": "link-correction",
+      "source": "aalto-haps",
+      "target": "airbus-defence-and-space",
+      "type": "spinoff",
+      "labelEn": "AALTO operates Airbus’s Zephyr high-altitude platform business",
+      "year": 2022,
+      "sourceUrl": "https://www.airbus.com/en/newsroom/press-releases/2024-06-ntt-docomo-and-space-compass-partners-with-airbus-on-haps",
+      "verifiedAt": "2026-12-18",
+      "before": {
+        "label": "エアバスのHAPS事業（Zephyr）を担う子会社",
+        "labelEn": "Subsidiary running Airbus's HAPS business (Zephyr)"
+      },
+      "after": {
+        "label": "Airbusの成層圏通信事業「Zephyr」をAALTOが展開",
+        "labelEn": "AALTO operates Airbus’s Zephyr high-altitude platform business"
+      }
+    },
+    {
+      "kind": "link-source",
+      "source": "synspective",
+      "target": "ksat",
+      "type": "partnership",
+      "labelEn": "Expanded strategic partnership to grow SAR constellation and strengthen ground station and data delivery",
+      "year": 2026,
+      "sourceUrl": "https://www.synspective.com/jp/news/ksat_partnership/",
+      "verifiedAt": "2026-12-18"
+    }
+  ]
+}
