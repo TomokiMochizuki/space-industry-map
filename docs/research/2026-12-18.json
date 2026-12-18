@@ -1,0 +1,483 @@
+{
+  "verifiedAt": "2026-12-18",
+  "coverage": "Searched December 12–18 JST and December 11 boundary reports, with targeted backfill after the November 30 and December 15–17 research entries and a July launch correction surfaced by India’s December 17 year-end review. Reviewed Japan, China, South Korea, India, North America, Latin America, Europe, Africa and the Middle East. Compared with the checkout and the supplied empty open PR list.",
+  "notes": [
+    "Use the closing releases and filings for Iridium, CLS and NOVI. Preserve the conditional status of the NOVI earnout and the optional capabilities for the second Axiom Station cargo mission.",
+    "ICEYE’s proposed Avio tender offer is described on the Avio node while the offer remains in regulatory review. JAL Group’s basic agreement is a partnership.",
+    "The December 17 MDA CHORUS award has an undisclosed customer in India. The signed agreement is documented on the MDA Space node without a buyer link. The separate December 4 launch and ICEYE supply relationship are sourced to MDA Space.",
+    "Arianespace and CNES launch material reviewed for VA272 announced the schedule. No completion entry was added on that basis. The ESA resolution reallocates program funds for preparatory work.",
+    "The Viasat–Rocket Lab award for 160 buses, the CAS Space–MinoSpace December 16 launch and the African Space Agency–RASCOM MoU are already in the checkout."
+  ],
+  "evidence": [
+    {
+      "kind": "new-node",
+      "id": "one-stop-systems",
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://onestopsystems.com/pages/faq",
+        "https://onestopsystems.com/blogs/press-releases/one-stop-systems-acquires-novi-space-expanding-its-leadership-in-mission-critical-edge-computing-into-space"
+      ]
+    },
+    {
+      "kind": "new-node",
+      "id": "korea-aerospace-industries",
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.koreaaero.com/EN/data_file/2023_KAI_Sustainability_Report_r1.pdf#page=5",
+        "https://www.newswire.co.kr/newsRead.php?no=1049292"
+      ]
+    },
+    {
+      "kind": "new-node",
+      "id": "meissa",
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.meissa.ai/en/about",
+        "https://www.newswire.co.kr/newsRead.php?no=1049292"
+      ]
+    },
+    {
+      "kind": "node-update",
+      "id": "rocket-lab",
+      "fields": [
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space",
+        "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm"
+      ],
+      "before": {
+        "description": "Electron・HASTEによる打上げと衛星・部品製造を展開。2026年10月14日、Neutronの初飛行予定を2027年へ変更した。Synspectiveとは追加20回のElectron専用打上げ契約を締結。",
+        "descriptionEn": "Provides Electron/HASTE launches and space systems. On October 14, 2026, moved Neutron's expected debut to 2027. Signed 20 additional dedicated Electron launches with Synspective."
+      },
+      "after": {
+        "description": "Electron・HASTEによる打上げと衛星・部品製造を展開。2026年10月14日、Neutronの初飛行予定を2027年へ変更した。Synspectiveとは追加20回のElectron専用打上げ契約を締結。 2026年12月17日（米国時間）にIridiumの買収を完了し、低軌道衛星通信網の運用を事業に加えた。",
+        "descriptionEn": "Provides Electron/HASTE launches and space systems. On October 14, 2026, moved Neutron's expected debut to 2027. Signed 20 additional dedicated Electron launches with Synspective. On December 17, 2026 (U.S. time), it closed the Iridium acquisition, adding operation of a low Earth orbit satellite communications network."
+      }
+    },
+    {
+      "kind": "node-update",
+      "id": "iridium",
+      "fields": [
+        "listed",
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space",
+        "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm"
+      ],
+      "before": {
+        "listed": "NASDAQ",
+        "description": "66機の低軌道コンステレーション「Iridium NEXT」で全球の音声・データ通信を提供する衛星通信オペレーター。全機をSpaceXのFalcon 9で打ち上げた。",
+        "descriptionEn": "Operator of the 66-satellite Iridium NEXT LEO constellation providing global voice and data connectivity, launched entirely on SpaceX Falcon 9 rockets."
+      },
+      "after": {
+        "listed": null,
+        "description": "66機の低軌道コンステレーション「Iridium NEXT」で全球の音声・データ通信を提供する衛星通信オペレーター。全機をSpaceXのFalcon 9で打ち上げた。 2026年12月17日（米国時間）にRocket Lab傘下に入り、NASDAQでの株式取引停止と上場廃止を申請した。",
+        "descriptionEn": "Operator of the 66-satellite Iridium NEXT LEO constellation providing global voice and data connectivity, launched entirely on SpaceX Falcon 9 rockets. Rocket Lab acquired Iridium on December 17, 2026 (U.S. time), and Iridium requested suspension of its Nasdaq trading and delisting."
+      }
+    },
+    {
+      "kind": "node-update",
+      "id": "mda-space",
+      "fields": [
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://mda-en.investorroom.com/2026-12-15-MDA-Space-completes-acquisition-of-Collecte-Localisation-Satellites-CLS",
+        "https://mda.space/article/mda-space-successfully-launches-satellites-for-mda-chorus-constellation",
+        "https://mda.space/article/mda-space-secures-international-multi-year-contract-for-mda-chorus-data"
+      ],
+      "before": {
+        "description": "カナダ最大の宇宙企業。宇宙ロボティクス「Canadarm」シリーズ、レーダー地球観測、通信衛星製造を手がける。",
+        "descriptionEn": "Canada's largest space company. It builds the Canadarm series of space robotic systems, radar Earth observation satellites, and communications satellites."
+      },
+      "after": {
+        "description": "カナダ最大の宇宙企業。宇宙ロボティクス「Canadarm」シリーズ、レーダー地球観測、通信衛星製造を手がける。 2026年12月にCLSの約70%の取得を完了。MDA CHORUSの衛星2機を打ち上げて軌道上での初期運用を開始し、社名非公表のインドの顧客と複数年のSARデータ供給契約を締結した。",
+        "descriptionEn": "Canada's largest space company. It builds the Canadarm series of space robotic systems, radar Earth observation satellites, and communications satellites. In December 2026 it completed the acquisition of approximately 70% of CLS, launched two MDA CHORUS satellites and began commissioning, and signed a multi-year SAR data supply contract with an undisclosed customer in India."
+      }
+    },
+    {
+      "kind": "node-update",
+      "id": "cls",
+      "fields": [
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://mda-en.investorroom.com/2026-12-15-MDA-Space-completes-acquisition-of-Collecte-Localisation-Satellites-CLS",
+        "https://www.cls.fr/en/about-us/history/"
+      ],
+      "before": {
+        "description": "CNESが1986年に設立したフランスの衛星データ解析・衛星IoT企業。約150カ国・1.4万顧客に漁業管理、海洋監視、環境モニタリングのサービスを提供する。2025年売上は約€2.23億。",
+        "descriptionEn": "French satellite data analytics and satellite-IoT company created by CNES in 1986. It serves about 14,000 customers in 150 countries in fisheries management, maritime surveillance and environmental monitoring, with 2025 revenue of roughly EUR223 million."
+      },
+      "after": {
+        "description": "CNESが1986年に設立したフランスの衛星データ解析・衛星IoT企業。約150カ国・1.4万顧客に漁業管理、海洋監視、環境モニタリングのサービスを提供する。2025年売上は約€2.23億。 2026年12月15日にMDA Spaceが株式の約70%の取得を完了。創設母体のCNESは約30%を引き続き保有する。",
+        "descriptionEn": "French satellite data analytics and satellite-IoT company created by CNES in 1986. It serves about 14,000 customers in 150 countries in fisheries management, maritime surveillance and environmental monitoring, with 2025 revenue of roughly EUR223 million. MDA Space completed its acquisition of approximately 70% of CLS on December 15, 2026. Its founder, CNES, retains approximately 30%."
+      }
+    },
+    {
+      "kind": "node-update",
+      "id": "gravitics",
+      "fields": [
+        "funding",
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://axiomspace.com/release/gravitics-and-axiom-space-announce-cargo-services-agreement",
+        "https://www.sec.gov/Archives/edgar/data/720762/000149315226054743/forms-4a.htm",
+        "https://www.sec.gov/Archives/edgar/data/720762/000149315226045812/ex10-14.htm"
+      ],
+      "before": {
+        "funding": "2026年2月に私募で1,320万ドルを調達。シード2,000万ドル(2022年)、Axiom Space契約1.25億ドル、SpaceWERX STRATFI最大6,000万ドル",
+        "description": "直径7.6m・最大容積400m³（ISS与圧部の約半分に相当）の大型モジュール「StarMax」を主力とする宇宙ステーションモジュール企業。Axiom Spaceから1.25億ドルのモジュール契約を受注し、即応型宇宙機を軌道上に事前配置する「Orbital Carrier」でSpaceWERXのSTRATFI（最大6,000万ドル）に選定、2026年4月には追加資金増額を得た。2022年のシード2,000万ドルに続き、2026年2月に私募で1,320万ドルを調達。",
+        "descriptionEn": "Gravitics builds large space station modules and orbital platforms, led by its StarMax module (7.6 m diameter, up to 400 m³ — about half the ISS's pressurized volume in a single module). It holds a $125M contract from Axiom Space for a station module and a SpaceWERX STRATFI worth up to $60M to demonstrate its Orbital Carrier, a platform pre-positioning maneuverable spacecraft for rapid response, which received a further funding increase in April 2026. It raised a $20M seed in 2022 and a $13.2M private placement in February 2026."
+      },
+      "after": {
+        "funding": "2026年2月に私募で1,320万ドルを調達。シード2,000万ドル(2022年)、SpaceWERX STRATFI最大6,000万ドル",
+        "description": "直径7.6m・最大容積400m³（ISS与圧部の約半分に相当）の大型モジュール「StarMax」を主力とする宇宙ステーションモジュール企業。Axiom Spaceとの旧1.25億ドル契約は、2026年10月1日発効の2.7億ドルの貨物統合・輸送サービス契約に置き換わった。即応型宇宙機を軌道上に事前配置する「Orbital Carrier」でSpaceWERXのSTRATFI（最大6,000万ドル）に選定、2026年4月には追加資金増額を得た。2022年のシード2,000万ドルに続き、2026年2月に私募で1,320万ドルを調達。",
+        "descriptionEn": "Gravitics builds large space station modules and orbital platforms, led by its StarMax module (7.6 m diameter, up to 400 m³ — about half the ISS's pressurized volume in a single module). A $270M cargo integration and delivery services contract, effective October 1, 2026, replaced its prior $125M Axiom Space contract. It also holds a SpaceWERX STRATFI worth up to $60M to demonstrate its Orbital Carrier, a platform pre-positioning maneuverable spacecraft for rapid response, which received a further funding increase in April 2026. It raised a $20M seed in 2022 and a $13.2M private placement in February 2026."
+      }
+    },
+    {
+      "kind": "node-update",
+      "id": "novi-space",
+      "fields": [
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://onestopsystems.com/blogs/press-releases/one-stop-systems-acquires-novi-space-expanding-its-leadership-in-mission-critical-edge-computing-into-space",
+        "https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/oss-20261214.htm"
+      ],
+      "before": {
+        "description": "軌道上でデータを解析するAIエッジコンピューティング搭載の小型衛星・ペイロードを開発するスタートアップ。",
+        "descriptionEn": "Startup building small satellites and payloads with onboard AI edge computing that analyzes data directly in orbit."
+      },
+      "after": {
+        "description": "軌道上でデータを解析するAIエッジコンピューティング搭載の小型衛星・ペイロードを開発するスタートアップ。 2026年12月14日にOne Stop Systemsの完全子会社となった。",
+        "descriptionEn": "Startup building small satellites and payloads with onboard AI edge computing that analyzes data directly in orbit. It became a wholly owned subsidiary of One Stop Systems on December 14, 2026."
+      }
+    },
+    {
+      "kind": "node-update",
+      "id": "avio",
+      "fields": [
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.iceye.com/iceye-announces-an-all-cash-public-tender-offer-in-respect-of-all-ordinary-shares-of-avio-to-create-a-european-sovereign-space-and-defense-champion",
+        "https://www.iceye.com/hubfs/Comunicato%20stampa%20relativo%20al%20deposito%20del%20Documento%20di%20Offerta%20presso%20CONSOB%20%2807.12.2026%29%20%5BITA%5D.pdf#page=1"
+      ],
+      "before": {
+        "description": "イタリアの推進・打上げ機大手で、小型ロケットVegaシリーズの主契約企業。2025年以降はVegaの商業打上げサービスを自社で展開する。",
+        "descriptionEn": "An Italian propulsion and launch vehicle company and the prime contractor for the Vega small launcher series. From 2025 it markets Vega commercial launch services on its own."
+      },
+      "after": {
+        "description": "イタリアの推進・打上げ機大手で、小型ロケットVegaシリーズの主契約企業。2025年以降はVegaの商業打上げサービスを自社で展開する。 ICEYE傘下のIris 2がAvio全普通株を対象とする公開買付けの書類を提出。2026年12月16日、イタリアの証券規制当局CONSOBは追加情報の取得に向け、承認審査期間の進行を最長15日間停止した。買付けは審査段階。",
+        "descriptionEn": "An Italian propulsion and launch vehicle company and the prime contractor for the Vega small launcher series. From 2025 it markets Vega commercial launch services on its own. ICEYE subsidiary Iris 2 filed documents for a proposed public tender offer for all Avio ordinary shares. On December 16, 2026, Italy’s securities regulator CONSOB paused the approval review period for up to 15 days to obtain additional information. The offer remains under review."
+      }
+    },
+    {
+      "kind": "node-update",
+      "id": "iceye",
+      "fields": [
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.iceye.com/hubfs/Inauguration%20Portugal%20AIT%20Facilities%20%20Press%20Release%20_%20December%202026.pdf#page=1"
+      ],
+      "before": {
+        "description": "SAR衛星・データと主権型観測システムを提供。2026年9月にESAのEOGS構想検討を主導、10月にはNokiaと政府向けLEO衛星通信の共同開発を発表（初号衛星は2028年予定）。Arianespaceとは打上げ検討のMoUを締結した。",
+        "descriptionEn": "Provides SAR satellites, data and sovereign observation systems. Leads an ESA EOGS architecture study selected in September 2026. With Nokia, announced sovereign LEO communications development in October, targeting first satellites in 2028; signed a launch-exploration MoU with Arianespace."
+      },
+      "after": {
+        "description": "SAR衛星・データと主権型観測システムを提供。2026年9月にESAのEOGS構想検討を主導、10月にはNokiaと政府向けLEO衛星通信の共同開発を発表（初号衛星は2028年予定）。Arianespaceとは打上げ検討のMoUを締結した。 2026年12月11日にポルトガルのアルヴェルカで、Gen5を含むレーダー衛星の組立・統合・試験施設を開設した。",
+        "descriptionEn": "Provides SAR satellites, data and sovereign observation systems. Leads an ESA EOGS architecture study selected in September 2026. With Nokia, announced sovereign LEO communications development in October, targeting first satellites in 2028; signed a launch-exploration MoU with Arianespace. On December 11, 2026, it opened a facility in Alverca, Portugal, for assembly, integration and testing of radar satellites including Gen5."
+      }
+    },
+    {
+      "kind": "node-update",
+      "id": "skyroot-aerospace",
+      "fields": [
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350944&lang=1&reg=3",
+        "https://www.skyroot.in/about-skyroot"
+      ],
+      "before": {
+        "description": "スカイルート・エアロスペースはハイデラバード拠点のロケット開発スタートアップで、2022年11月にインド民間企業初の宇宙到達（サブオービタル機Vikram-S）を達成した。2026年5月にGICやSherpalo Ventures主導で6,000万ドルを調達し、評価額約11億ドルでインド初の宇宙テック・ユニコーンとなった。軌道投入ロケット「Vikram-1」（LEOに最大350kg）の初打ち上げ（Aagamanミッション）を2026年7〜8月に予定しており、2027年には後継機Vikram-2の投入も計画している。",
+        "descriptionEn": "Skyroot Aerospace is a Hyderabad-based launch vehicle startup that became the first Indian private company to reach space with its Vikram-S suborbital rocket in November 2022. In May 2026 it raised $60 million co-led by GIC and Sherpalo Ventures at a ~$1.1 billion valuation, becoming India's first space-tech unicorn. Its orbital rocket Vikram-1 (up to 350 kg to LEO) is at Sriharikota for its maiden orbital launch, with the 'Aagaman' mission window set for July-August 2026 and the larger Vikram-2 planned for around 2027."
+      },
+      "after": {
+        "description": "スカイルート・エアロスペースはハイデラバード拠点のロケット開発スタートアップで、2022年11月にインド民間企業初の宇宙到達（サブオービタル機Vikram-S）を達成した。2026年5月にGICやSherpalo Ventures主導で6,000万ドルを調達し、評価額約11億ドルでインド初の宇宙テック・ユニコーンとなった。2026年7月18日に初飛行のVikram-1でSCOPEとGrahaaを低軌道に投入し、インド国内からの民間初の軌道打上げを達成した。後継機Vikram-2も計画している。",
+        "descriptionEn": "Skyroot Aerospace is a Hyderabad-based launch vehicle startup that became the first Indian private company to reach space with its Vikram-S suborbital rocket in November 2022. In May 2026 it raised $60 million co-led by GIC and Sherpalo Ventures at a ~$1.1 billion valuation, becoming India's first space-tech unicorn. On July 18, 2026, Vikram-1 placed SCOPE and Grahaa into low Earth orbit on its maiden flight, the first private orbital launch from Indian soil. Skyroot also plans the larger Vikram-2."
+      }
+    },
+    {
+      "kind": "node-update",
+      "id": "innospace",
+      "fields": [
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.innospc.com/shop_contents/myboard_read.htm?idx=1029694&myboard_code=sub04_02&myboard_idx=64079",
+        "https://www.fab.mil.br/noticias/espaco/26854/2026/12/campanha-de-testes-do-foguete-sul-coreano-sebit-e-concluida-em-alcantara-com-resultados-positivos/",
+        "https://www.innospc.com/myboard/sub04_02/1012135"
+      ],
+      "before": {
+        "description": "イノスペースは世宗市に本社を置く韓国のハイブリッドロケット企業で、2023年3月にブラジル・アルカンタラ宇宙センターから試験機HANBIT-TLVの打ち上げに成功し、2024年7月にKOSDAQに上場した。2025年12月22日に実施した小型ロケット「HANBIT-Nano」（SSOに約90kg）の初軌道打ち上げは、1段燃焼室のガス漏れにより失敗。原因調査を完了し、自社試験衛星InnoSat-0を搭載した2回目の打ち上げを2026年第3四半期に予定している。",
+        "descriptionEn": "INNOSPACE is a South Korean hybrid-rocket launch company headquartered in Sejong, which flew the HANBIT-TLV suborbital test vehicle from Brazil's Alcantara Space Center in March 2023 and listed on KOSDAQ in July 2024. Its first orbital launch of the HANBIT-Nano rocket (about 90 kg to SSO) from Alcantara on December 22, 2025 failed shortly after liftoff due to a first-stage combustion chamber gas leak. Following the completed investigation, a second HANBIT-Nano launch carrying its in-house InnoSat-0 test satellite is planned for Q3 2026."
+      },
+      "after": {
+        "description": "イノスペースは世宗市に本社を置く韓国のハイブリッドロケット企業で、2023年3月にブラジル・アルカンタラ宇宙センターから試験機HANBIT-TLVの打ち上げに成功し、2024年7月にKOSDAQに上場した。2025年12月22日に実施した小型ロケット「HANBIT-Nano」（SSOに約90kg）の初軌道打ち上げは、1段燃焼室のガス漏れにより失敗。同社はHANBIT-Nanoの飛行再開を2027年上半期の目標としている。別機種の準軌道ロケットSEBITは2026年11月29日（ブラジル時間）にアルカンタラでの再試験飛行に成功し、12月4日に試験キャンペーンを終了した。",
+        "descriptionEn": "INNOSPACE is a South Korean hybrid-rocket launch company headquartered in Sejong, which flew the HANBIT-TLV suborbital test vehicle from Brazil's Alcantara Space Center in March 2023 and listed on KOSDAQ in July 2024. Its first orbital launch of the HANBIT-Nano rocket (about 90 kg to SSO) from Alcantara on December 22, 2025 failed shortly after liftoff due to a first-stage combustion chamber gas leak. The company targets the first half of 2027 for HANBIT-Nano’s return to flight. Its separate SEBIT suborbital vehicle completed a successful follow-up test flight at Alcântara on November 29, 2026 (Brazil time), and that test campaign ended on December 4."
+      }
+    },
+    {
+      "kind": "node-update",
+      "id": "esa",
+      "fields": [
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration"
+      ],
+      "before": {
+        "description": "欧州の宇宙機関。ELSA-M実証や月探査ローバー契約などで日本系企業の欧州拠点を支援し、アフリカ宇宙庁とも協力する。",
+        "descriptionEn": "Europe's space agency. It supports the European operations of Japanese-affiliated companies through programs such as the ELSA-M debris removal demonstration and lunar rover contracts, and also cooperates with the African Space Agency."
+      },
+      "after": {
+        "description": "欧州の宇宙機関。ELSA-M実証や月探査ローバー契約などで日本系企業の欧州拠点を支援し、アフリカ宇宙庁とも協力する。 2026年12月15日、加盟国は欧州独自の有人輸送や月・火星探査の準備に向け、既存の探査計画内で2億6,000万ユーロの再配分を決めた。",
+        "descriptionEn": "Europe's space agency. It supports the European operations of Japanese-affiliated companies through programs such as the ELSA-M debris removal demonstration and lunar rover contracts, and also cooperates with the African Space Agency. On December 15, 2026, member states agreed to reallocate €260 million within the existing exploration program to prepare for independent European crew transport and lunar and Mars exploration."
+      }
+    },
+    {
+      "kind": "new-link",
+      "source": "one-stop-systems",
+      "target": "novi-space",
+      "type": "acquisition",
+      "label": "NOVI Spaceの全株式取得を約3,200万ドルで完了。条件付き追加対価は最大1,800万ドル",
+      "labelEn": "Completed acquisition of 100% of NOVI Space for about US$32 million, plus up to US$18 million in contingent earnouts",
+      "year": 2026,
+      "announcedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/oss-20261214.htm"
+    },
+    {
+      "kind": "new-link",
+      "source": "mda-space",
+      "target": "spacex",
+      "type": "launch-contract",
+      "label": "Falcon 9でMDA CHORUSのSAR衛星2機を打上げ",
+      "labelEn": "Falcon 9 launched two SAR satellites for MDA CHORUS",
+      "year": 2026,
+      "announcedAt": "2026-12-04",
+      "verifiedAt": "2026-12-18",
+      "sourceUrl": "https://mda.space/article/mda-space-successfully-launches-satellites-for-mda-chorus-constellation"
+    },
+    {
+      "kind": "new-link",
+      "source": "mda-space",
+      "target": "iceye",
+      "type": "customer",
+      "label": "ICEYEがMDA CHORUS用XバンドSAR衛星を供給し、2026年12月に打上げ",
+      "labelEn": "ICEYE supplied the X-band SAR satellite for MDA CHORUS that launched in December 2026",
+      "year": 2026,
+      "announcedAt": "2026-12-04",
+      "verifiedAt": "2026-12-18",
+      "sourceUrl": "https://mda.space/article/mda-space-successfully-launches-satellites-for-mda-chorus-constellation"
+    },
+    {
+      "kind": "new-link",
+      "source": "jal",
+      "target": "elevationspace",
+      "type": "partnership",
+      "label": "JALグループ3社とElevationSpaceが低軌道からの物資回収などで協業する基本合意書を締結",
+      "labelEn": "Japan Airlines and two JAL Group companies signed a basic agreement with ElevationSpace on low Earth orbit transport, including cargo return",
+      "year": 2026,
+      "announcedAt": "2026-12-01",
+      "verifiedAt": "2026-12-18",
+      "sourceUrl": "https://press.jal.co.jp/ja/release/202612/009831.html"
+    },
+    {
+      "kind": "new-link",
+      "source": "kick-space-technologies",
+      "target": "kyutech",
+      "type": "partnership",
+      "label": "2026年9月からVERTECS衛星の軌道上運用に参加し、観測データ用クラウドストレージを提供",
+      "labelEn": "Joined VERTECS in-orbit operations in September 2026 and provides cloud storage for satellite data",
+      "year": 2026,
+      "announcedAt": "2026-12-11",
+      "verifiedAt": "2026-12-18",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000009.000170697.html"
+    },
+    {
+      "kind": "new-link",
+      "source": "korea-aerospace-industries",
+      "target": "meissa",
+      "type": "customer",
+      "label": "衛星の運用・管制と観測画像の前処理を担う地上ソフトウェアの開発契約",
+      "labelEn": "Contracted development of ground software for satellite operations and control and image preprocessing",
+      "year": 2026,
+      "announcedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
+      "sourceUrl": "https://www.newswire.co.kr/newsRead.php?no=1049292"
+    },
+    {
+      "kind": "new-link",
+      "source": "korea-aerospace-industries",
+      "target": "meissa",
+      "type": "investment",
+      "label": "Meissaに出資",
+      "labelEn": "Invested in Meissa",
+      "year": 2021,
+      "verifiedAt": "2026-12-18",
+      "sourceUrl": "https://www.meissa.ai/en/about"
+    }
+  ],
+  "relationshipUpdates": [
+    {
+      "source": "rocket-lab",
+      "target": "iridium",
+      "type": "acquisition",
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space",
+        "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm"
+      ],
+      "before": {
+        "source": "rocket-lab",
+        "target": "iridium",
+        "type": "acquisition",
+        "label": "Iridiumを企業価値約80億ドルで買収すると発表（2026年6月）",
+        "labelEn": "Rocket Lab to acquire Iridium at ~$8.0B enterprise value",
+        "year": 2026,
+        "sourceUrl": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-acquire-iridium-historic-deal-creating-fully"
+      },
+      "after": {
+        "source": "rocket-lab",
+        "target": "iridium",
+        "type": "acquisition",
+        "label": "Iridiumの買収を完了（2026年12月17日、米国時間）",
+        "labelEn": "Completed the acquisition of Iridium on December 17, 2026 (U.S. time)",
+        "year": 2026,
+        "announcedAt": "2026-12-17",
+        "verifiedAt": "2026-12-18",
+        "sourceUrl": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space"
+      }
+    },
+    {
+      "source": "mda-space",
+      "target": "cls",
+      "type": "acquisition",
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://mda-en.investorroom.com/2026-12-15-MDA-Space-completes-acquisition-of-Collecte-Localisation-Satellites-CLS",
+        "https://www.cls.fr/en/about-us/history/"
+      ],
+      "before": {
+        "source": "mda-space",
+        "target": "cls",
+        "type": "acquisition",
+        "label": "CLS株式70%を€5.67億で取得する確定オファー（2026年7月）",
+        "labelEn": "Firm offer to acquire 70% of CLS for EUR567M (July 2026)",
+        "year": 2026,
+        "sourceUrl": "https://www.globenewswire.com/news-release/2026/07/08/3324457/0/en/MDA-Space-Enters-into-Firm-Offer-to-Acquire-Collecte-Localisation-Satellites-CLS-a-Global-Leader-in-AI-Driven-Earth-Observation-Data-Analytics.html"
+      },
+      "after": {
+        "source": "mda-space",
+        "target": "cls",
+        "type": "acquisition",
+        "label": "CLS株式の約70%の取得を完了（2026年12月15日）",
+        "labelEn": "Completed acquisition of an approximately 70% stake in CLS on December 15, 2026",
+        "year": 2026,
+        "announcedAt": "2026-12-15",
+        "verifiedAt": "2026-12-18",
+        "sourceUrl": "https://mda-en.investorroom.com/2026-12-15-MDA-Space-completes-acquisition-of-Collecte-Localisation-Satellites-CLS"
+      }
+    },
+    {
+      "source": "cnes",
+      "target": "cls",
+      "type": "investment",
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://mda-en.investorroom.com/2026-12-15-MDA-Space-completes-acquisition-of-Collecte-Localisation-Satellites-CLS",
+        "https://www.cls.fr/en/about-us/history/"
+      ],
+      "before": {
+        "source": "cnes",
+        "target": "cls",
+        "type": "investment",
+        "label": "CLSの設立母体。MDA買収後も30%を保有継続",
+        "labelEn": "Founder of CLS; retains a 30% stake after the MDA deal",
+        "year": 2026,
+        "sourceUrl": "https://www.cls.fr/en/strategic-transaction-mda-space-firm-offer-majority-acquisition-cls/"
+      },
+      "after": {
+        "source": "cnes",
+        "target": "cls",
+        "type": "investment",
+        "label": "創設母体のCNESはMDA Spaceの買収完了後も株式の約30%を保有",
+        "labelEn": "CLS founder CNES retained an approximately 30% stake after MDA Space closed the acquisition",
+        "year": 2026,
+        "announcedAt": "2026-12-15",
+        "verifiedAt": "2026-12-18",
+        "sourceUrl": "https://mda-en.investorroom.com/2026-12-15-MDA-Space-completes-acquisition-of-Collecte-Localisation-Satellites-CLS"
+      }
+    },
+    {
+      "source": "gravitics",
+      "target": "axiom-space",
+      "type": "customer",
+      "verifiedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://axiomspace.com/release/gravitics-and-axiom-space-announce-cargo-services-agreement",
+        "https://www.sec.gov/Archives/edgar/data/720762/000149315226054743/forms-4a.htm",
+        "https://www.sec.gov/Archives/edgar/data/720762/000149315226045812/ex10-14.htm"
+      ],
+      "before": {
+        "source": "gravitics",
+        "target": "axiom-space",
+        "type": "customer",
+        "label": "宇宙ステーション用モジュール供給契約（1.25億ドル）",
+        "labelEn": "Space station module supply contract ($125M)",
+        "year": 2024
+      },
+      "after": {
+        "source": "gravitics",
+        "target": "axiom-space",
+        "type": "customer",
+        "label": "旧契約を置き換える2.7億ドルのAxiom Station貨物統合・輸送サービス契約。第2ミッションの追加機能はオプション",
+        "labelEn": "US$270 million Axiom Station cargo integration and delivery services contract replacing the prior agreement. Additional capabilities for the second mission are optional",
+        "year": 2026,
+        "announcedAt": "2026-12-15",
+        "verifiedAt": "2026-12-18",
+        "sourceUrl": "https://axiomspace.com/release/gravitics-and-axiom-space-announce-cargo-services-agreement"
+      }
+    }
+  ]
+}
