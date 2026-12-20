@@ -1,5 +1,253 @@
 window.UPDATE_HISTORY = [
   {
+    "kind": "node-update",
+    "id": "pale-blue",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-20",
+    "sourceUrls": [
+      "https://pale-blue.co.jp/jpn_news/1536/",
+      "https://pale-blue.co.jp/news/1539/"
+    ],
+    "before": {
+      "description": "水を推進剤とする小型衛星用エンジン（水スラスター）を開発・製造し、軌道上での作動実証に成功。国内外の衛星事業者へ供給を拡大している。",
+      "descriptionEn": "Develops and manufactures water-propellant thrusters for small satellites and has successfully demonstrated them in orbit. It is expanding supply to satellite operators in Japan and abroad."
+    },
+    "after": {
+      "description": "水を推進剤とする小型衛星用エンジン（水スラスター）を開発・製造し、軌道上での作動実証に成功。国内外の衛星事業者へ供給を拡大している。アクセルスペースとのホールスラスタ軌道上実証サービス契約は2026年12月18日に合意解約した。",
+      "descriptionEn": "Develops and manufactures water-propellant thrusters for small satellites and has successfully demonstrated them in orbit. It is expanding supply to satellite operators in Japan and abroad. The Hall thruster in-orbit demonstration services contract with Axelspace was terminated by mutual agreement on December 18, 2026."
+    }
+  },
+  {
+    "kind": "new-node",
+    "id": "ntt-docomo",
+    "verifiedAt": "2026-12-20",
+    "sourceUrls": [
+      "https://www.docomo.ne.jp/english/corporate/about/outline/index.html",
+      "https://www.docomo.ne.jp/english/corporate/ir/binary/pdf/library/presentation/261104/presentation_fy2026_2q_e.pdf#page=25",
+      "https://www.istellartech.com/news/releases/11551"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "interstellar-technologies",
+    "target": "ntt-docomo",
+    "type": "partnership",
+    "label": "衛星とスマートフォンの直接通信について、共同研究開発と軌道上実証を検討する基本合意書を12月16日に締結",
+    "labelEn": "Signed an MoU on December 16 to explore joint R&D and in-orbit demonstrations of direct satellite-to-smartphone connectivity",
+    "year": 2026,
+    "announcedAt": "2026-12-17",
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.istellartech.com/news/releases/11551"
+  },
+  {
+    "kind": "new-node",
+    "id": "bridgestone",
+    "verifiedAt": "2026-12-20",
+    "sourceUrls": [
+      "https://www.bridgestone.com/corporate/profile/",
+      "https://www.ispace-inc.com/2026/12/15/ispace-and-bridgestone-begin-ground-testing-of-mission-3-rover-equipped-with-lunar-rover-tires-targeting-a-2028-moon-landing/"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "ispace",
+    "target": "bridgestone",
+    "type": "partnership",
+    "label": "ミッション3の月面ローバー向けタイヤの性能評価に関する覚書を締結し、地上走行試験を開始。採用は2027年に判断予定",
+    "labelEn": "Signed an MoU to evaluate lunar rover tires for Mission 3 and began ground driving tests. An adoption decision is planned for 2027",
+    "year": 2026,
+    "announcedAt": "2026-12-15",
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.ispace-inc.com/2026/12/15/ispace-and-bridgestone-begin-ground-testing-of-mission-3-rover-equipped-with-lunar-rover-tires-targeting-a-2028-moon-landing/"
+  },
+  {
+    "kind": "new-link",
+    "source": "esa",
+    "target": "viasat",
+    "type": "partnership",
+    "label": "低軌道から端末に直接つなぐ衛星通信技術の開発・実証に向け、ELEOSYS官民パートナーシップ契約を締結",
+    "labelEn": "Signed the ELEOSYS public-private partnership contract to develop and demonstrate direct-to-device satellite connectivity technologies in low Earth orbit",
+    "year": 2026,
+    "announcedAt": "2026-12-15",
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.esa.int/articles/esa-and-viasat-accelerate-direct-to-device-connectivity-for-europe"
+  },
+  {
+    "kind": "new-node",
+    "id": "sccon-geospatial",
+    "verifiedAt": "2026-12-20",
+    "sourceUrls": [
+      "https://sccon.com.br/contactus",
+      "https://markets.ptc.ft.markitdigital.com/data/announce/detail?dockey=600-202612140925BIZWIRE_USPRX____20261214_BW132452-1"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "sccon-geospatial",
+    "target": "planet-labs",
+    "type": "customer",
+    "label": "ブラジル連邦警察のBrasil MAIS向けに高頻度・高解像度の衛星画像を提供する複数年契約を更新",
+    "labelEn": "Renewed a multi-year contract to provide high-cadence, high-resolution satellite imagery for the Brazilian Federal Police’s Brasil MAIS program",
+    "year": 2026,
+    "announcedAt": "2026-12-14",
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://markets.ptc.ft.markitdigital.com/data/announce/detail?dockey=600-202612140925BIZWIRE_USPRX____20261214_BW132452-1"
+  },
+  {
+    "kind": "node-update",
+    "id": "planet-labs",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-20",
+    "sourceUrls": [
+      "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+      "https://markets.ptc.ft.markitdigital.com/data/announce/detail?dockey=600-202612170903BIZWIRE_USPRX____20261217_BW766335-1"
+    ],
+    "before": {
+      "description": "世界最大の地球観測衛星コンステレーションを運用する上場企業（NYSE: PL）。2025年度末に調整後EBITDAとフリーキャッシュフローの両面で黒字化を達成したニュースペース初の企業で、2026会計年度売上高は3億770万ドル（前年比26%増）、受注残は約9億ドル。高解像度衛星「ペリカン」は2026年半ば時点で9機が軌道上にあり、解像度30cmの第2世代機を2026年後半から投入予定（最終的に32機体制）。",
+      "descriptionEn": "Planet Labs (NYSE: PL) operates the world's largest Earth-observation constellation and became the first NewSpace company to turn profitable on both an annual adjusted-EBITDA and free-cash-flow basis in late 2025, with FY2026 revenue of $307.7M (up 26%) and a backlog around $900M driven by defense contracts. Nine of its AI-enabled high-resolution Pelican satellites are in orbit as of mid-2026, with 30cm-resolution second-generation Pelicans launching later in 2026 toward a planned 32-satellite constellation."
+    },
+    "after": {
+      "description": "世界最大の地球観測衛星コンステレーションを運用する上場企業（NYSE: PL）。2025年度末に調整後EBITDAとフリーキャッシュフローの両面で黒字化を達成したニュースペース初の企業で、2026会計年度売上高は3億770万ドル（前年比26%増）、受注残は約9億ドル。高解像度衛星「ペリカン」は2026年半ば時点で9機が軌道上にあり、解像度30cmの第2世代機を2026年後半から投入予定（最終的に32機体制）。2026年11月、欧州の防衛・情報分野の非公表顧客との衛星容量・データ・解析契約を4.5億ユーロ規模で拡大し、12月に公表した。12月には米子会社Planet Labs Federalが米海軍の外洋衛星データ契約を主契約者として受注した。",
+      "descriptionEn": "Planet Labs (NYSE: PL) operates the world's largest Earth-observation constellation and became the first NewSpace company to turn profitable on both an annual adjusted-EBITDA and free-cash-flow basis in late 2025, with FY2026 revenue of $307.7M (up 26%) and a backlog around $900M driven by defense contracts. Nine of its AI-enabled high-resolution Pelican satellites are in orbit as of mid-2026, with 30cm-resolution second-generation Pelicans launching later in 2026 toward a planned 32-satellite constellation. In November 2026, Planet signed a €450 million expansion for dedicated satellite capacity, data and analytics with an undisclosed European defense and intelligence customer and disclosed the amount in December. In December it also announced that its U.S. subsidiary Planet Labs Federal won a U.S. Navy open-ocean satellite data contract as prime."
+    }
+  },
+  {
+    "kind": "new-link",
+    "source": "planet-labs",
+    "target": "exolaunch",
+    "type": "launch-contract",
+    "label": "Pelicanなどの打上げに関する複数回契約を締結。初回は2027年後半に種子島からH3で打上げ予定",
+    "labelEn": "Signed a multi-launch agreement for spacecraft including Pelican satellites, with the first launch targeted for late 2027 on H3 from Tanegashima",
+    "year": 2026,
+    "announcedAt": "2026-12-02",
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://exolaunch.com/news_162.html"
+  },
+  {
+    "kind": "node-update",
+    "id": "eqt",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-20",
+    "sourceUrls": [
+      "https://exolaunch.com/news_161"
+    ],
+    "before": {
+      "description": "スウェーデンの大手プライベートエクイティ／VC。2026年6月、ドイツのExolaunch買収で初めて宇宙セクターに本格参入した。EUのScaleup Europe Fundの運用も担う。",
+      "descriptionEn": "Major Swedish private equity and venture firm. In June 2026 it made its first space-sector investment by agreeing to acquire Germany's Exolaunch. It also manages the EU's Scaleup Europe Fund."
+    },
+    "after": {
+      "description": "スウェーデンの大手プライベートエクイティ運用会社。傘下ファンドEQT Xは2026年6月に発表したドイツのExolaunchの買収を10月7日に完了した。EUのScaleup Europe Fundの運用も担う。",
+      "descriptionEn": "Major Swedish private equity firm. Its EQT X fund closed the acquisition of Germany’s Exolaunch on October 7, 2026, following the June announcement. EQT also manages the EU’s Scaleup Europe Fund."
+    }
+  },
+  {
+    "kind": "node-update",
+    "id": "aerospacelab",
+    "fields": [
+      "name",
+      "nameEn",
+      "aliases",
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-20",
+    "sourceUrls": [
+      "https://eu-space.europa.eu/news/europes-largest-satellite-factory-production-iris2-satellites-now-open?prefLang=hr"
+    ],
+    "before": {
+      "name": "Aerospacelab",
+      "nameEn": "Aerospacelab",
+      "aliases": null,
+      "description": "衛星プラットフォームの量産と地理空間インテリジェンスを手掛けるベルギーの宇宙スタートアップ。",
+      "descriptionEn": "Belgian space startup mass-producing satellite platforms and providing geospatial intelligence services."
+    },
+    "after": {
+      "name": "ECTRO（旧Aerospacelab）",
+      "nameEn": "ECTRO (formerly Aerospacelab)",
+      "aliases": [
+        "Aerospacelab",
+        "ECTRO"
+      ],
+      "description": "旧Aerospacelab。衛星プラットフォームの量産と地理空間インテリジェンスを手がけるベルギー企業。2026年9月にEutelsatとIRIS²向け低軌道衛星プラットフォーム264基の設計・製造・納入契約（24億ユーロ）を締結し、11月24日にシャルルロワの量産工場を開所した。",
+      "descriptionEn": "Formerly Aerospacelab, this Belgian company mass-produces satellite platforms and provides geospatial intelligence services. It signed a €2.4 billion contract with Eutelsat in September 2026 to design, manufacture and deliver 264 LEO satellite platforms for IRIS², and inaugurated its Charleroi factory on November 24."
+    }
+  },
+  {
+    "kind": "new-link",
+    "source": "momentus",
+    "target": "seops",
+    "type": "launch-contract",
+    "label": "Vigoride-10の打上げ枠をSEOPSのWaymaker-1で確保。Falcon 9による打上げは2028年予定",
+    "labelEn": "Booked launch capacity for Vigoride-10 on SEOPS’s Waymaker-1 rideshare, scheduled to fly on Falcon 9 in 2028",
+    "year": 2026,
+    "announcedAt": "2026-12-01",
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://momentus.gcs-web.com/node/11916/pdf#page=1"
+  },
+  {
+    "kind": "new-node",
+    "id": "abu-dhabi-investment-office",
+    "verifiedAt": "2026-12-20",
+    "sourceUrls": [
+      "https://www.added.gov.ae/en/set-up/advice-and-support/financial-advice",
+      "https://www.virgingalactic.com/news/virgin-galactic-and-abu-dhabi-investment-office-to-jointly-explore-the-feasibility-of-spaceflight-operations-in-abu-dhabi"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "virgin-galactic",
+    "target": "abu-dhabi-investment-office",
+    "type": "partnership",
+    "label": "アブダビのアル・ダフラ地域での宇宙飛行事業を共同で検討する非拘束の基本条件書に署名",
+    "labelEn": "Signed a non-binding term sheet to jointly assess spaceflight operations in Abu Dhabi’s Al Dhafra region",
+    "year": 2026,
+    "announcedAt": "2026-12-14",
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.virgingalactic.com/news/virgin-galactic-and-abu-dhabi-investment-office-to-jointly-explore-the-feasibility-of-spaceflight-operations-in-abu-dhabi"
+  },
+  {
+    "kind": "node-update",
+    "id": "galactic-energy",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-20",
+    "sourceUrls": [
+      "https://www.sina.cn/media/6791426002",
+      "https://app.xinhuanet.com/news/article.html?articleId=20261218bb9159295b234fc7a6bcd0a1c4f18e12"
+    ],
+    "before": {
+      "description": "星河動力は小型固体ロケット「谷神星1号（Ceres-1）」を陸上・海上で運用。2026年9月1日に液体ロケット「智神星1号（Pallas-1）」が初飛行で入軌し、11月7日には固体の「谷神星2号」遥3が気象衛星など4機を軌道投入した。",
+      "descriptionEn": "Galactic Energy operates the small solid Ceres-1 from land and sea. Its liquid Pallas-1 reached orbit on its maiden flight on September 1, 2026, and Ceres-2 Y3 orbited four satellites, including a weather satellite, on November 7."
+    },
+    "after": {
+      "description": "星河動力は小型固体ロケット「谷神星1号（Ceres-1）」を陸上・海上で運用。2026年9月1日に液体ロケット「智神星1号（Pallas-1）」が初飛行で入軌し、11月7日には固体の「谷神星2号」遥3が気象衛星など4機を軌道投入した。12月18日には「智神星1号」向けの実証機「火鳥6号」が垂直離着陸試験に成功した。",
+      "descriptionEn": "Galactic Energy operates the small solid Ceres-1 from land and sea. Its liquid Pallas-1 reached orbit on its maiden flight on September 1, 2026, and Ceres-2 Y3 orbited four satellites, including a weather satellite, on November 7. On December 18, the Firebird-6 demonstrator for Pallas-1 completed a vertical takeoff and landing test."
+    }
+  },
+  {
+    "kind": "new-link",
+    "source": "axiom-space",
+    "target": "kepler-communications",
+    "type": "partnership",
+    "label": "Keplerの光データ中継衛星を使い、処理を止めずに実行中の暗号化AI処理を衛星間で移す軌道上実証を実施",
+    "labelEn": "Demonstrated uninterrupted migration of a live encrypted AI workload between satellites on Kepler’s optical data relay network",
+    "year": 2026,
+    "announcedAt": "2026-12-16",
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.axiomspace.com/release/axiom-space-demonstrates-post-quantum-encrypted-ai-workload-orchestration-and-live-migration-on-kepler-satellites"
+  },
+  {
     "kind": "new-node",
     "id": "one-stop-systems",
     "verifiedAt": "2026-12-18",
