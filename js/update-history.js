@@ -1,6 +1,299 @@
 window.UPDATE_HISTORY = [
   {
     "kind": "node-update",
+    "id": "sky-perfect-jsat",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-22",
+    "sourceUrls": [
+      "https://www.skyperfectjsat.space/jp/news/20261221?lang=ja"
+    ],
+    "before": {
+      "description": "アジア最大級の衛星通信事業者。レーザーデブリ除去事業をOrbital Lasersとしてカーブアウトした。",
+      "descriptionEn": "One of Asia's largest satellite communications operators. It carved out its laser-based debris removal business as Orbital Lasers."
+    },
+    "after": {
+      "description": "アジア最大級の衛星通信事業者。レーザーデブリ除去事業をOrbital Lasersとしてカーブアウトした。 Planetから調達する自社グループ初の地球観測衛星を「JSAT Penguin」と命名。初号機は出荷前検査を完了し、SpaceXのTransporter-19で打上げ予定。",
+      "descriptionEn": "One of Asia's largest satellite communications operators. It carved out its laser-based debris removal business as Orbital Lasers. Named its group’s first proprietary Earth observation satellites, procured from Planet, JSAT Penguin. The first satellite completed pre-shipment inspection and is slated to fly on SpaceX’s Transporter-19."
+    }
+  },
+  {
+    "kind": "new-link",
+    "source": "sky-perfect-jsat",
+    "target": "planet-labs",
+    "type": "customer",
+    "label": "グループ会社のJSAT Beyond Innovationが保有する地球観測衛星をPlanetから調達",
+    "labelEn": "Procuring Earth observation satellites from Planet for ownership by group company JSAT Beyond Innovation",
+    "year": 2025,
+    "announcedAt": "2025-02-05",
+    "verifiedAt": "2026-12-22",
+    "sourceUrl": "https://www.skyperfectjsat.space/en/news/planetlabspelican"
+  },
+  {
+    "kind": "new-node",
+    "id": "cerberus-capital-management",
+    "verifiedAt": "2026-12-22",
+    "sourceUrls": [
+      "https://www.prnewswire.com/news-releases/cerberus-completes-acquisition-of-airbus-us-space-systems-business-and-becomes-republic-space-302970747.html",
+      "https://www.cerberus.com/our-firm/locations/"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "republic-space",
+    "verifiedAt": "2026-12-22",
+    "sourceUrls": [
+      "https://www.prnewswire.com/news-releases/cerberus-completes-acquisition-of-airbus-us-space-systems-business-and-becomes-republic-space-302970747.html"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "cerberus-capital-management",
+    "target": "republic-space",
+    "type": "acquisition",
+    "label": "運用ファンド・口座がAirbus U.S. Space & Defenseの米国宇宙システム事業の買収を完了。事業はRepublic Spaceとして独立",
+    "labelEn": "Cerberus-managed funds and accounts closed the acquisition of the U.S. Space Systems business of Airbus U.S. Space & Defense, which will operate independently as Republic Space",
+    "year": 2026,
+    "announcedAt": "2026-12-17",
+    "verifiedAt": "2026-12-22",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/cerberus-completes-acquisition-of-airbus-us-space-systems-business-and-becomes-republic-space-302970747.html"
+  },
+  {
+    "kind": "new-node",
+    "id": "terma",
+    "verifiedAt": "2026-12-22",
+    "sourceUrls": [
+      "https://www.terma.com/news-events/news/latest-news/terma-acquires-space-inventor-to-become-one-of-northern-europes-leading-satellite-companies/",
+      "https://www.terma.com/reports/annual-2022-2023/annual-report-2022-2023.html"
+    ]
+  },
+  {
+    "kind": "node-update",
+    "id": "space-inventor",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-22",
+    "sourceUrls": [
+      "https://www.terma.com/news-events/news/latest-news/terma-acquires-space-inventor-to-become-one-of-northern-europes-leading-satellite-companies/"
+    ],
+    "before": {
+      "description": "モジュール式の小型衛星プラットフォームとサブシステム（電源、通信、姿勢制御等）を開発・製造するデンマークの企業。",
+      "descriptionEn": "Danish company designing and manufacturing modular small satellite platforms and subsystems including power, communications, and attitude control."
+    },
+    "after": {
+      "description": "モジュール式の小型衛星プラットフォームとサブシステム（電源、通信、姿勢制御等）を開発・製造するデンマークの企業。 2026年12月14日、Termaが買収完了を発表した。",
+      "descriptionEn": "Danish company designing and manufacturing modular small satellite platforms and subsystems including power, communications, and attitude control. Terma announced the completion of its acquisition on December 14, 2026."
+    }
+  },
+  {
+    "kind": "new-link",
+    "source": "terma",
+    "target": "space-inventor",
+    "type": "acquisition",
+    "label": "Space Inventorの買収を完了し、衛星プラットフォームの開発・運用を事業に追加",
+    "labelEn": "Completed the acquisition of Space Inventor, adding satellite platform development and operations",
+    "year": 2026,
+    "announcedAt": "2026-12-14",
+    "verifiedAt": "2026-12-22",
+    "sourceUrl": "https://www.terma.com/news-events/news/latest-news/terma-acquires-space-inventor-to-become-one-of-northern-europes-leading-satellite-companies/"
+  },
+  {
+    "kind": "new-node",
+    "id": "bansat",
+    "verifiedAt": "2026-12-22",
+    "sourceUrls": [
+      "https://es.linkedin.com/posts/bansat_bansat-geespace-conectividadsatelital-activity-7539411293485580289-6gcs",
+      "https://cn.linkedin.com/company/geespace"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "bansat",
+    "target": "geespace",
+    "type": "partnership",
+    "label": "GEESATCOMのコロンビア展開で提携。BANSATが衛星IoT端末向け周波数の20年間の利用許可を取得（MinTIC決議04303）",
+    "labelEn": "Partnered to deploy GEESATCOM in Colombia. BANSAT received a 20-year spectrum-use permit for satellite IoT terminals under MinTIC Resolution 04303",
+    "year": 2026,
+    "announcedAt": "2026-12-15",
+    "verifiedAt": "2026-12-22",
+    "sourceUrl": "https://cn.linkedin.com/company/geespace"
+  },
+  {
+    "kind": "new-node",
+    "id": "kt-sat",
+    "verifiedAt": "2026-12-22",
+    "sourceUrls": [
+      "https://www.ktsat.com/content/view.do?cttNm=about&cttNo=01",
+      "https://www.ascendarc.com/articles/ktsat-ascendarc-partner-hts-internet-asia",
+      "https://newsroom.arianespace.com/arianespace-to-launch-kt-sats-next-high-throughput-satellite-built-by-ascendarc-on-ariane-6/?lang=eng"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "ascendarc",
+    "verifiedAt": "2026-12-22",
+    "sourceUrls": [
+      "https://www.ascendarc.com/articles/ktsat-ascendarc-partner-hts-internet-asia",
+      "https://newsroom.arianespace.com/arianespace-to-launch-kt-sats-next-high-throughput-satellite-built-by-ascendarc-on-ariane-6/?lang=eng"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "kt-sat",
+    "target": "ascendarc",
+    "type": "customer",
+    "label": "大容量静止通信衛星KOREASAT 9をAscendArcから調達",
+    "labelEn": "Procuring the KOREASAT 9 high-throughput geostationary communications satellite from AscendArc",
+    "year": 2025,
+    "verifiedAt": "2026-12-22",
+    "sourceUrl": "https://www.ascendarc.com/articles/ktsat-ascendarc-partner-hts-internet-asia"
+  },
+  {
+    "kind": "new-link",
+    "source": "ascendarc",
+    "target": "arianespace",
+    "type": "partnership",
+    "label": "KOREASAT 9の打上げ事業者として選定。Ariane 6の相乗りで2028年後半に打上げ予定",
+    "labelEn": "Selected Arianespace to launch KOREASAT 9 on an Ariane 6 rideshare planned for the second half of 2028",
+    "year": 2026,
+    "verifiedAt": "2026-12-22",
+    "sourceUrl": "https://newsroom.arianespace.com/arianespace-to-launch-kt-sats-next-high-throughput-satellite-built-by-ascendarc-on-ariane-6/?lang=eng"
+  },
+  {
+    "kind": "new-link",
+    "source": "planet-labs",
+    "target": "stoke-space",
+    "type": "launch-contract",
+    "label": "地球観測衛星のNovaによる複数回の打上げ契約を締結",
+    "labelEn": "Signed a multi-launch agreement for Earth observation satellites on Nova",
+    "year": 2026,
+    "announcedAt": "2026-11-09",
+    "verifiedAt": "2026-12-22",
+    "sourceUrl": "https://www.stokespace.com/news/stoke-and-planet-announce-multi-launch-agreement"
+  },
+  {
+    "kind": "node-update",
+    "id": "satellogic",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-22",
+    "sourceUrls": [
+      "https://satellogic.com/news/press-releases/satellogic-signs-13-million-agreement-to-deliver-in-orbitnewsat-satellite-to-an-international-government-customer/"
+    ],
+    "before": {
+      "description": "中南米発の地球観測企業。サブメートル級の「NewSat」コンステレーションを運用し、専用衛星群のサービス提供も行う。",
+      "descriptionEn": "A Latin American-founded Earth observation company operating a sub-meter NewSat constellation and offering dedicated satellite fleets as a service."
+    },
+    "after": {
+      "description": "中南米発の地球観測企業。サブメートル級の「NewSat」コンステレーションを運用し、専用衛星群のサービス提供も行う。 2026年12月、顧客名非公表の政府機関と、運用中のNewSat衛星1機を軌道上で譲渡する1,300万ドルの契約を締結。引渡しは契約・規制上の手続きに従う。",
+      "descriptionEn": "A Latin American-founded Earth observation company operating a sub-meter NewSat constellation and offering dedicated satellite fleets as a service. In December 2026 it signed a $13 million agreement with an undisclosed government agency for the in-orbit transfer of one operational NewSat satellite. The transfer is subject to contractual and regulatory milestones."
+    }
+  },
+  {
+    "kind": "new-node",
+    "id": "airtel-africa",
+    "verifiedAt": "2026-12-22",
+    "sourceUrls": [
+      "https://www.airtel.africa/our-offices",
+      "https://cdn-webportal.airtelstream.net/website/investor/main/pdf/press-release/Press_release_Airtel_Africa_SpaceX.pdf#page=1",
+      "https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf#page=17"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "airtel-africa",
+    "target": "spacex",
+    "type": "partnership",
+    "label": "アフリカ14市場を対象とするStarlinkの衛星・携帯直接通信の導入で提携",
+    "labelEn": "Partnered to introduce Starlink Direct-to-Cell across Airtel Africa’s 14 markets",
+    "year": 2025,
+    "announcedAt": "2025-12-16",
+    "verifiedAt": "2026-12-22",
+    "sourceUrl": "https://cdn-webportal.airtelstream.net/website/investor/main/pdf/press-release/Press_release_Airtel_Africa_SpaceX.pdf#page=1"
+  },
+  {
+    "kind": "node-update",
+    "id": "boeing",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-22",
+    "sourceUrls": [
+      "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/"
+    ],
+    "before": {
+      "description": "米航空宇宙大手。有人宇宙船「スターライナー」、SLSロケットのコアステージ、商業衛星を手がけ、ロッキード・マーティンとULAを共同保有する。",
+      "descriptionEn": "A US aerospace giant building the Starliner crew capsule, the SLS core stage, and commercial satellites, and co-owning United Launch Alliance with Lockheed Martin."
+    },
+    "after": {
+      "description": "米航空宇宙大手。有人宇宙船「スターライナー」、SLSロケットのコアステージ、商業衛星を手がけ、ロッキード・マーティンとULAを共同保有する。 NASAと2026年12月に飛行準備審査を開始。無人のStarliner-1は2027年1月19日（米東部時間）以降のAtlas Vによる打上げを目指す。",
+      "descriptionEn": "A US aerospace giant building the Starliner crew capsule, the SLS core stage, and commercial satellites, and co-owning United Launch Alliance with Lockheed Martin. NASA and Boeing began flight readiness reviews in December 2026. The uncrewed Starliner-1 is targeting launch on Atlas V no earlier than January 19, 2027 (U.S. Eastern time)."
+    }
+  },
+  {
+    "kind": "link-update",
+    "source": "amazon-kuiper",
+    "target": "spacex",
+    "type": "launch-contract",
+    "verifiedAt": "2026-12-22",
+    "sourceUrls": [
+      "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
+    ],
+    "before": {
+      "source": "amazon-kuiper",
+      "target": "spacex",
+      "type": "launch-contract",
+      "label": "Falcon 9でのKuiper打上げ契約（3回）",
+      "labelEn": "Kuiper launch contract on Falcon 9 (3 launches)",
+      "year": 2023,
+      "sourceUrl": "https://www.aboutamazon.com/news/innovation-at-amazon/amazon-project-kuiper-spacex-launch",
+      "verifiedAt": "2026-12-18"
+    },
+    "after": {
+      "source": "amazon-kuiper",
+      "target": "spacex",
+      "type": "launch-contract",
+      "label": "Falcon 9で計13回の打上げを計画。2026年12月19日の4回目（LF-04）でAmazon Leo衛星24機を展開",
+      "labelEn": "Plans 13 Falcon 9 missions in total. The fourth, LF-04, deployed 24 Amazon Leo satellites on December 19, 2026",
+      "year": 2026,
+      "sourceUrl": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
+      "verifiedAt": "2026-12-22",
+      "announcedAt": "2026-12-19"
+    }
+  },
+  {
+    "kind": "new-link",
+    "source": "ispace",
+    "target": "kddi",
+    "type": "partnership",
+    "label": "月面・月周辺の通信網とサービスの共同開発に向けた覚書を締結",
+    "labelEn": "Signed an MoU to collaborate on developing lunar surface and cislunar communications networks and services",
+    "year": 2026,
+    "announcedAt": "2026-11-12",
+    "verifiedAt": "2026-12-22",
+    "sourceUrl": "https://www.ispace-inc.com/2026/11/12/ispace-and-kddi-collaborate-to-develop-lunar-communications-network-and-services/"
+  },
+  {
+    "kind": "new-link",
+    "source": "ispace",
+    "target": "ntt",
+    "type": "partnership",
+    "label": "IOWNを活用した地球・月間の光通信や月面でのレーザー送電の研究開発・実証に向けて協業契約を締結",
+    "labelEn": "Signed a collaboration agreement on R&D and demonstrations of IOWN-based Earth–Moon optical communications and lunar laser power transmission",
+    "year": 2026,
+    "announcedAt": "2026-11-16",
+    "verifiedAt": "2026-12-22",
+    "sourceUrl": "https://www.ispace-inc.com/2026/11/16/ntt-and-ispace-enter-into-collaboration-agreement-to-realize-cislunar-and-lunar-infrastructure-using-iown-optical-communication-technologies/"
+  },
+  {
+    "kind": "node-update",
     "id": "pale-blue",
     "fields": [
       "description",
