@@ -1,5 +1,362 @@
 window.UPDATE_HISTORY = [
   {
+    "kind": "new-node",
+    "id": "satim",
+    "verifiedAt": "2026-12-24",
+    "sourceUrls": [
+      "https://satim.co/",
+      "https://www.satim.co/news/satim-and-imsar-sign-mou-to-integrate-orec-into-lisa3d/",
+      "https://vantor.com/blog/vantor-satim-sar-analytics-sentry/"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "maxar",
+    "target": "satim",
+    "type": "partnership",
+    "label": "SentryにSATIMのSAR画像解析エンジンORECを組み込む提携を発表。2027年1月の提供開始を予定",
+    "labelEn": "Announced a partnership to integrate SATIM’s OREC radar imagery analytics into Sentry, with availability targeted for January 2027",
+    "year": 2026,
+    "announcedAt": "2026-12-17",
+    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://vantor.com/blog/vantor-satim-sar-analytics-sentry/"
+  },
+  {
+    "kind": "node-update",
+    "id": "maxar",
+    "fields": [
+      "name",
+      "nameEn",
+      "aliases",
+      "url",
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-24",
+    "sourceUrls": [
+      "https://vantor.com/blog/vantor-rebrands-from-maxar-intelligence-unveils-ai-powered-platform/",
+      "https://vantor.com/blog/vantor-satim-sar-analytics-sentry/",
+      "https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm",
+      "https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-completes-acquisition-lanteris-space-systems"
+    ],
+    "before": {
+      "name": "Maxar Technologies",
+      "nameEn": "Maxar Technologies",
+      "aliases": null,
+      "url": "https://www.maxar.com",
+      "description": "高解像度観測コンステレーション「WorldView Legion」を運用する地球インテリジェンス・衛星製造大手。NASA月ゲートウェイの電力推進要素（PPE）も製造する。",
+      "descriptionEn": "A leading Earth intelligence and satellite manufacturer operating the WorldView Legion high-resolution constellation and building NASA Gateway's Power and Propulsion Element."
+    },
+    "after": {
+      "name": "Vantor（旧Maxar）",
+      "nameEn": "Vantor (formerly Maxar)",
+      "aliases": [
+        "Vantor",
+        "Maxar",
+        "Maxar Technologies",
+        "Maxar Intelligence"
+      ],
+      "url": "https://vantor.com/",
+      "description": "高解像度の地球観測衛星WorldViewを運用し、衛星画像と空間情報解析を提供する。2025年にMaxarからVantorへ改称した。旧衛星製造部門はLanteris Space Systemsとなり、Intuitive Machinesが2026年1月に買収を完了した。2026年12月にはSATIMのSAR画像解析をSentryに組み込む提携を発表した。",
+      "descriptionEn": "Operates the high-resolution WorldView Earth observation satellites and provides imagery and spatial analytics. Maxar became Vantor in 2025. Its former satellite manufacturing business became Lanteris Space Systems, which Intuitive Machines acquired in January 2026. Vantor announced a partnership in December 2026 to integrate SATIM’s radar imagery analytics into Sentry."
+    }
+  },
+  {
+    "kind": "new-node",
+    "id": "starlab-space",
+    "verifiedAt": "2026-12-24",
+    "sourceUrls": [
+      "https://starlab-space.com/press-releases/voyager-space-and-airbus-finalize-starlab-space-llc-joint-venture-2/",
+      "https://www.mitsubishielectric.co.jp/ja/pr/2026/1223_ds/"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "mitsubishi-electric",
+    "target": "starlab-space",
+    "type": "investment",
+    "label": "出資を実施。商業宇宙ステーション向けの物資補給・軌道上サービスの事業化を目指す",
+    "labelEn": "Made an equity investment and aims to develop commercial station resupply and in-orbit services",
+    "year": 2026,
+    "announcedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://www.mitsubishielectric.co.jp/ja/pr/2026/1223_ds/"
+  },
+  {
+    "kind": "new-link",
+    "source": "voyager-technologies",
+    "target": "starlab-space",
+    "type": "partnership",
+    "label": "Airbusと商業宇宙ステーションを開発・運営する合弁会社を設立",
+    "labelEn": "Established a joint venture with Airbus to develop and operate a commercial space station",
+    "year": 2024,
+    "announcedAt": "2024-01-09",
+    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://starlab-space.com/press-releases/voyager-space-and-airbus-finalize-starlab-space-llc-joint-venture-2/"
+  },
+  {
+    "kind": "new-node",
+    "id": "eta-space",
+    "verifiedAt": "2026-12-24",
+    "sourceUrls": [
+      "https://etaspace.com/about",
+      "https://www.nasa.gov/space-travel-technology/liquid-oxygen-flight-demonstration/",
+      "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "eta-space",
+    "target": "rocket-lab",
+    "type": "launch-contract",
+    "label": "Rocket LabがPhotonバスを供給し、LOXSATを搭載した機体を12月23日にニュージーランドからElectronで高度450kmの軌道へ投入。液体酸素管理の実験はその後に実施予定",
+    "labelEn": "Rocket Lab supplied the Photon bus and launched it with LOXSAT aboard an Electron from New Zealand into a 450 km orbit on December 23. Liquid oxygen management experiments are planned after deployment",
+    "year": 2026,
+    "announcedAt": "2026-12-23",
+    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/"
+  },
+  {
+    "kind": "new-node",
+    "id": "astrolab",
+    "verifiedAt": "2026-12-24",
+    "sourceUrls": [
+      "https://www.astrolab.space/2026/12/21/nasa-awards-astrolab-5-million-contract-to-develop-technology-to-connect-lunar-infrastructure/",
+      "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "max-space",
+    "verifiedAt": "2026-12-24",
+    "sourceUrls": [
+      "https://www.getmaxspace.com/about",
+      "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+    ]
+  },
+  {
+    "kind": "node-update",
+    "id": "astrobotic",
+    "fields": [
+      "funding",
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-24",
+    "sourceUrls": [
+      "https://voyagertechnologies.com/press-releases/voyager-awarded-298m-nasa-contract-under-completed-astrobotic-acquisition/",
+      "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+    ],
+    "before": {
+      "funding": "2026年にVoyager Technologiesによる買収に合意",
+      "description": "ピッツバーグ拠点の月輸送企業。初号機ペレグリンは2024年1月に月到達前に失敗したが、搭載能力625kgの大型着陸船「グリフィン-1」（NASAのCLPS計画で「ムーンベース2」と命名）を2026年6月に公開し、Astrolab社のFLIPローバーなど6カ国のペイロードを載せて2026年末にファルコンヘビーで打上げ予定。2026年にはVoyager Technologiesによる買収に合意した。月面電力網「LunaGrid」や小型ローバーの開発も手掛ける。",
+      "descriptionEn": "Astrobotic is a Pittsburgh-based lunar logistics company whose first Peregrine lander failed en route to the Moon in January 2024; its much larger Griffin-1 lander (625 kg payload capacity), designated 'Moon Base 2' by NASA under CLPS, is scheduled to launch on a Falcon Heavy in late 2026 carrying Astrolab's FLIP rover and payloads from six nations. In 2026 it agreed to be acquired by Voyager Technologies; it also develops lunar power infrastructure (LunaGrid) and rovers such as CubeRover."
+    },
+    "after": {
+      "funding": "2026年にVoyager Technologiesが買収を完了",
+      "description": "ピッツバーグ拠点の月輸送企業で、2026年にVoyager Technologiesが買収を完了し、Voyager Lunar Systemsとして事業を展開する。初号機Peregrineは2024年1月に月到達前に失敗した。NASAによると、月面への精密着陸と重量貨物輸送を実証するGriffin-1は2027年初めの打上げを目指す。月面電力網LunaGridや小型ローバーも開発する。",
+      "descriptionEn": "Pittsburgh-based lunar delivery company acquired by Voyager Technologies in 2026 and operating as Voyager Lunar Systems. Its first lander, Peregrine, failed before reaching the Moon in January 2024. NASA targets early 2027 for the launch of Griffin-1, a precision landing and heavy cargo delivery demonstration. The company also develops the LunaGrid lunar power network and small rovers."
+    }
+  },
+  {
+    "kind": "new-link",
+    "source": "nasa",
+    "target": "astrobotic",
+    "type": "customer",
+    "label": "Voyager Technologiesに、Voyager Lunar Systemsが担当するCLPSの月南極域向けLID-1輸送を発注。Northrop Grumman製ペイロードを2029年までに届ける計画で、契約額はオプション2件込みで最大約1.6億ドル",
+    "labelEn": "Awarded Voyager Technologies a CLPS task order for Voyager Lunar Systems to deliver the Northrop Grumman-built LID-1 payload to the lunar south polar region by 2029. The total potential value is about $160 million including two options",
+    "year": 2026,
+    "announcedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+  },
+  {
+    "kind": "new-link",
+    "source": "nasa",
+    "target": "astrolab",
+    "type": "customer",
+    "label": "月面設備の連結機構を試作し、模擬月面環境で地上実証する500万ドルの開発契約",
+    "labelEn": "Awarded a $5 million contract to prototype a lunar surface mating system and demonstrate it in a simulated lunar environment",
+    "year": 2026,
+    "announcedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://www.astrolab.space/2026/12/21/nasa-awards-astrolab-5-million-contract-to-develop-technology-to-connect-lunar-infrastructure/"
+  },
+  {
+    "kind": "new-link",
+    "source": "nasa",
+    "target": "max-space",
+    "type": "customer",
+    "label": "月面の居住・物流設備を連結するシステムの概念開発契約。Astrolab、Max Space、Vastへの発注総額は約1,350万ドル",
+    "labelEn": "Awarded a concept development contract for systems to connect lunar habitats and logistics modules. NASA awarded about $13.5 million in total to Astrolab, Max Space, and Vast",
+    "year": 2026,
+    "announcedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+  },
+  {
+    "kind": "new-link",
+    "source": "nasa",
+    "target": "vast",
+    "type": "customer",
+    "label": "月面の居住・物流設備を連結するシステムの概念開発契約。Astrolab、Max Space、Vastへの発注総額は約1,350万ドル",
+    "labelEn": "Awarded a concept development contract for systems to connect lunar habitats and logistics modules. NASA awarded about $13.5 million in total to Astrolab, Max Space, and Vast",
+    "year": 2026,
+    "announcedAt": "2026-12-21",
+    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+  },
+  {
+    "kind": "node-update",
+    "id": "galaxyspace",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-24",
+    "sourceUrls": [
+      "https://www.ncsti.gov.cn/kjdt/scyq/bjjjjskfq/jkdt/202612/t20261222_270487.html"
+    ],
+    "before": {
+      "description": "北京の商業衛星メーカー。低軌道通信衛星に加え、地球観測衛星も開発。2026年8月25日、同社がバスを製造したAIRSAT-14・15と、機体を開発したタイのGISTDA CubeSat-1が長征6号丙で入軌した。",
+      "descriptionEn": "Beijing satellite manufacturer building communications and Earth observation spacecraft. On August 25, 2026, Long March 6C orbited AIRSAT-14 and AIRSAT-15, for which GalaxySpace supplied the platforms, and Thailand’s GISTDA CubeSat-1, which it built."
+    },
+    "after": {
+      "description": "北京の商業衛星メーカー。低軌道通信衛星に加え、地球観測衛星も開発。2026年8月25日、同社がバスを製造したAIRSAT-14・15と、機体を開発したタイのGISTDA CubeSat-1が長征6号丙で入軌した。2026年12月21日には同社が開発した衛星インターネット低軌道第32グループが長征8号甲で所定軌道に入った。",
+      "descriptionEn": "Beijing satellite manufacturer building communications and Earth observation spacecraft. On August 25, 2026, Long March 6C orbited AIRSAT-14 and AIRSAT-15, for which GalaxySpace supplied the platforms, and Thailand’s GISTDA CubeSat-1, which it built. On December 21, 2026, a Long March 8A placed the 32nd group of low Earth orbit internet satellites, built by GalaxySpace, into their planned orbit."
+    }
+  },
+  {
+    "kind": "new-link",
+    "source": "isro",
+    "target": "kasa",
+    "type": "partnership",
+    "label": "2025年10月の覚書に基づく初の合同作業部会で、衛星測位、月探査、深宇宙通信・地上局支援の協力候補を協議",
+    "labelEn": "Held the first joint working group under their October 2025 MoU and discussed potential cooperation in satellite navigation, lunar exploration, deep-space communications, and ground-station support",
+    "year": 2026,
+    "announcedAt": "2026-12-22",
+    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://www.isro.gov.in/isro_kasa_space_agencies_meeting.html"
+  },
+  {
+    "kind": "node-update",
+    "id": "arianespace",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-24",
+    "sourceUrls": [
+      "https://www.ariane.group/en/news/lancement-va272-reprogramme-debut-janvier-2027/"
+    ],
+    "before": {
+      "description": "世界初の商業打上げサービス会社で、アリアン6の打上げ販売を担う。欧州の基幹ミッションの打上げを担当する。",
+      "descriptionEn": "The world's first commercial launch services company, responsible for selling Ariane 6 launches. It handles launches for Europe's flagship missions."
+    },
+    "after": {
+      "description": "世界初の商業打上げサービス会社で、アリアン6の打上げ販売を担う。欧州の基幹ミッションの打上げを担当する。気象衛星Metop-SGB1を搭載するVA272は、地上支援設備の技術的問題を受けて2027年1月初旬へ延期された。",
+      "descriptionEn": "The world's first commercial launch services company, responsible for selling Ariane 6 launches. It handles launches for Europe's flagship missions. VA272, carrying the Metop-SGB1 weather satellite, was postponed to early January 2027 after a technical issue with ground support equipment."
+    }
+  },
+  {
+    "kind": "new-node",
+    "id": "southern-launch",
+    "verifiedAt": "2026-12-24",
+    "sourceUrls": [
+      "https://sasic.sa.gov.au/news/sas-orbital-launch-ambitions-gain-momentum/",
+      "https://sasic.sa.gov.au/news/southern-launch-expands-into-the-act/"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "verra-space",
+    "verifiedAt": "2026-12-24",
+    "sourceUrls": [
+      "https://www.endurosat.com/news/verra-space-and-endurosat-to-demonstrate-physics-ai-for-situational-awareness-in-orbit/",
+      "https://find-and-update.company-information.service.gov.uk/company/16688843"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "verra-space",
+    "target": "endurosat",
+    "type": "customer",
+    "label": "物理モデルを用いたAIの軌道上実証を契約。EnduroSatが衛星バス、ソフトウェア統合、打上げ手配、軌道上運用を担当し、実証は2027年7月を予定",
+    "labelEn": "Contracted an in-orbit demonstration of physics-based AI. EnduroSat will provide the bus, software integration, launch procurement, and in-orbit operations, with the demonstration planned for July 2027",
+    "year": 2026,
+    "announcedAt": "2026-12-15",
+    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://www.endurosat.com/news/verra-space-and-endurosat-to-demonstrate-physics-ai-for-situational-awareness-in-orbit/"
+  },
+  {
+    "kind": "new-node",
+    "id": "cisco-systems",
+    "verifiedAt": "2026-12-24",
+    "sourceUrls": [
+      "https://news-blogs.cisco.com/emea/2026/12/02/cisco-thales-alenia-space-announce-strategic-cooperation-to-design-europes-first-orbital-computing-infrastructure/",
+      "https://www.thalesaleniaspace.com/en/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design-europes-first"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "thales-alenia-space",
+    "target": "cisco-systems",
+    "type": "partnership",
+    "label": "欧州の軌道上コンピューティング基盤の設計で戦略協力を発表。シスコはネットワーク技術を担う",
+    "labelEn": "Announced strategic cooperation to design European orbital computing infrastructure, with Cisco contributing networking technology",
+    "year": 2026,
+    "announcedAt": "2026-12-02",
+    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://news-blogs.cisco.com/emea/2026/12/02/cisco-thales-alenia-space-announce-strategic-cooperation-to-design-europes-first-orbital-computing-infrastructure/"
+  },
+  {
+    "kind": "node-update",
+    "id": "blue-canyon-technologies",
+    "fields": [
+      "name",
+      "nameEn",
+      "aliases",
+      "url",
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-24",
+    "sourceUrls": [
+      "https://mda.space/article/mda-space-completes-acquisition-of-blue-canyon-technologies",
+      "https://mdaspaceusa.com/news-archive/"
+    ],
+    "before": {
+      "name": "Blue Canyon Technologies",
+      "nameEn": "Blue Canyon Technologies",
+      "aliases": null,
+      "url": "https://www.bluecanyontech.com/",
+      "description": "RTX（旧レイセオン）傘下の小型衛星バス・姿勢制御コンポーネントの大手メーカー。",
+      "descriptionEn": "RTX-owned leading manufacturer of small satellite buses and attitude control components such as reaction wheels and star trackers."
+    },
+    "after": {
+      "name": "MDA Space USA（旧Blue Canyon Technologies）",
+      "nameEn": "MDA Space USA (formerly Blue Canyon Technologies)",
+      "aliases": [
+        "Blue Canyon Technologies"
+      ],
+      "url": "https://mdaspaceusa.com/",
+      "description": "小型衛星バス、姿勢制御コンポーネント、ミッションサービスを手がける米国企業。MDA Spaceが2026年11月27日にRTXからの買収を完了し、MDA Space USAとして運営する。",
+      "descriptionEn": "U.S. small satellite bus, attitude control component, and mission services provider. MDA Space completed its acquisition of the business from RTX on November 27, 2026, and operates it as MDA Space USA."
+    }
+  },
+  {
+    "kind": "new-link",
+    "source": "jaxa",
+    "target": "mitsubishi-heavy",
+    "type": "launch-contract",
+    "label": "火星衛星探査機MMXを10月20日に種子島からH3ロケット10号機で打ち上げ、探査機の正常分離を確認",
+    "labelEn": "Launched the Martian Moons eXploration spacecraft from Tanegashima on H3 Flight 10 on October 20 and confirmed spacecraft separation",
+    "year": 2026,
+    "announcedAt": "2026-10-20",
+    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://www.jaxa.jp/press/2026/10/20261020-1_j.html"
+  },
+  {
     "kind": "node-update",
     "id": "pale-blue",
     "fields": [
