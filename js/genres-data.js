@@ -14,7 +14,7 @@ window.GENRE_DATA = {
       nameEn: 'LEO-PNT / Satellite Navigation',
       description: 'GPSやガリレオなど従来のGNSSは高度約2万kmの中軌道から微弱な信号を送るため、妨害（ジャミング）やなりすまし（スプーフィング）に弱いことが安全保障上の課題になっている。これを高度500〜1,000km程度の低軌道（LEO）衛星群で補完・強化するのがLEO-PNT。地上に近いぶん信号強度を大幅に高められ、都市部や屋内での受信性や測位精度の向上も期待される。米国ではXona Space Systemsが2025年に初の量産型衛星Pulsar-0を打ち上げてLEOから世界初の認証付き航法信号を送信し、欧州ではESAがThales Alenia SpaceとGMVを主契約者とする計11機の実証ミッション「Celeste」を進め、2026年3月に初号2機が軌道投入された。',
       descriptionEn: 'Traditional GNSS such as GPS and Galileo broadcast weak signals from medium Earth orbit at ~20,000 km, making them vulnerable to jamming and spoofing — now a major national-security concern. LEO-PNT complements and hardens them with constellations in low Earth orbit at roughly 500–1,000 km: being much closer to the ground allows far stronger signals and better accuracy and availability in cities and indoors. In the US, Xona Space Systems launched its first production-class satellite Pulsar-0 in 2025 and broadcast the first authenticated navigation signal from LEO, while in Europe ESA is running the 11-satellite Celeste in-orbit demonstration with Thales Alenia Space and GMV as prime contractors — its first two satellites reached orbit in March 2026.',
-      nodeIds: ['xona-space', 'thales-alenia-space', 'gmv', 'ohb', 'esa', 'locationmind', 'javad-gnss', 'institute-of-navigation', 'nautilus-navigation-in-space'],
+      nodeIds: ['xona-space', 'thales-alenia-space', 'gmv', 'ohb', 'esa', 'locationmind', 'javad-gnss', 'institute-of-navigation', 'nautilus-navigation-in-space', 'beijing-future-navigation'],
     },
     {
       id: 'optical-eo',
