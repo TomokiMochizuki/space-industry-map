@@ -1,5 +1,238 @@
 window.UPDATE_HISTORY = [
   {
+    "kind": "node-update",
+    "id": "spacex",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-26",
+    "sourceUrls": [
+      "https://www.spacex.com/launches/starship-flight-16/"
+    ],
+    "before": {
+      "description": "ファルコン9/ヘビーとStarlink（衛星9,800機超・契約者1,000万人超）で世界の打上げ・衛星通信市場を支配し、完全再使用型Starshipは統合飛行試験を12回実施、2026年後半の商業運用開始を目指す。2026年2月にxAIと合併（合併時評価額1.25兆ドル）した後、同年6月に史上最大のIPOを実施し、当初発行分で約750億ドル、追加割当込みで約857億ドルを調達した（評価額1.77兆ドル）。2025年の売上高は187億ドル。",
+      "descriptionEn": "SpaceX operates the world's dominant launch business with Falcon 9/Heavy and the Starlink constellation (over 9,800 satellites, 10M+ subscribers), and is developing the fully reusable Starship, which has completed 12 integrated flight tests with commercial operations targeted for late 2026. After merging with xAI in February 2026 at a combined $1.25 trillion valuation, the company completed the largest IPO in history in June 2026, raising about $75 billion in the base offering and about $85.7 billion including the underwriters' option, at a $1.77 trillion valuation. Revenue was $18.7 billion in 2025 and is projected to roughly double in 2026."
+    },
+    "after": {
+      "description": "ファルコン9/ヘビーとStarlink（衛星9,800機超・契約者1,000万人超）で世界の打上げ・衛星通信市場を支配し、2026年12月のStarship第16回飛行試験では、Starlink V3衛星24機を軌道に投入し、Super Heavyと上段の両方を発射塔で回収した。2026年2月にxAIと合併（合併時評価額1.25兆ドル）した後、同年6月に史上最大のIPOを実施し、当初発行分で約750億ドル、追加割当込みで約857億ドルを調達した（評価額1.77兆ドル）。2025年の売上高は187億ドル。",
+      "descriptionEn": "SpaceX operates the world's dominant launch business with Falcon 9/Heavy and the Starlink constellation (over 9,800 satellites, 10M+ subscribers), and is developing Starship. On the 16th flight test in December 2026, Starship deployed 24 Starlink V3 satellites into orbit, and both Super Heavy and the upper stage were caught at the launch tower. After merging with xAI in February 2026 at a combined $1.25 trillion valuation, the company completed the largest IPO in history in June 2026, raising about $75 billion in the base offering and about $85.7 billion including the underwriters' option, at a $1.77 trillion valuation. Revenue was $18.7 billion in 2025 and is projected to roughly double in 2026."
+    }
+  },
+  {
+    "kind": "new-node",
+    "id": "kioxia",
+    "verifiedAt": "2026-12-26",
+    "sourceUrls": [
+      "https://www.kioxia.com/ja-jp/about/news/2026/20261221-1.html",
+      "https://fund.jaxa.jp/selectedcompany/theme76/"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "jaxa",
+    "target": "kioxia",
+    "type": "grant",
+    "label": "3月の採択を経て自己再生SSD研究開発への補助金交付が決定。12月に研究開始を公表",
+    "labelEn": "Following selection in March, grant funding was approved for self-recovering SSD R&D. Kioxia announced the start of research in December",
+    "year": 2026,
+    "announcedAt": "2026-12-21",
+    "verifiedAt": "2026-12-26",
+    "sourceUrl": "https://www.kioxia.com/ja-jp/about/news/2026/20261221-1.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "kioxia",
+    "target": "axelspace",
+    "type": "partnership",
+    "label": "自己再生SSDの用途・仕様・地上試験に関する助言を行う協力機関として参画",
+    "labelEn": "Axelspace joined as a research partner advising on use cases, specifications and ground testing for the self-recovering SSD",
+    "year": 2026,
+    "announcedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
+    "sourceUrl": "https://tdnet-pdf.kabutan.jp/20261224/140120261224502785.pdf#page=1"
+  },
+  {
+    "kind": "new-link",
+    "source": "kioxia",
+    "target": "space-bd",
+    "type": "partnership",
+    "label": "自己再生SSDの用途・仕様・地上試験に関する助言を行う協力機関として参画",
+    "labelEn": "Space BD joined as a research partner advising on use cases, specifications and ground testing for the self-recovering SSD",
+    "year": 2026,
+    "announcedAt": "2026-12-21",
+    "verifiedAt": "2026-12-26",
+    "sourceUrl": "https://www.kioxia.com/ja-jp/about/news/2026/20261221-1.html"
+  },
+  {
+    "kind": "new-link",
+    "source": "aalto-university",
+    "target": "iceye",
+    "type": "partnership",
+    "label": "フィンランド技術産業100周年財団から750万ユーロの助成を受けた超低軌道研究プログラムSpace Sampoを企業パートナーとして支援",
+    "labelEn": "ICEYE supports Space Sampo, a very low Earth orbit R&D program that received €7.5 million from the Technology Industries of Finland Centennial Foundation",
+    "year": 2026,
+    "announcedAt": "2026-12-21",
+    "verifiedAt": "2026-12-26",
+    "sourceUrl": "https://www.aalto.fi/en/news/eur-165-million-in-funding-to-revolutionise-quantum-computing-and-conquer-very-low-earth-orbit"
+  },
+  {
+    "kind": "new-link",
+    "source": "aalto-university",
+    "target": "kuva-space",
+    "type": "partnership",
+    "label": "フィンランド技術産業100周年財団から750万ユーロの助成を受けた超低軌道研究プログラムSpace Sampoを企業パートナーとして支援",
+    "labelEn": "Kuva Space supports Space Sampo, a very low Earth orbit R&D program that received €7.5 million from the Technology Industries of Finland Centennial Foundation",
+    "year": 2026,
+    "announcedAt": "2026-12-21",
+    "verifiedAt": "2026-12-26",
+    "sourceUrl": "https://www.aalto.fi/en/news/eur-165-million-in-funding-to-revolutionise-quantum-computing-and-conquer-very-low-earth-orbit"
+  },
+  {
+    "kind": "new-node",
+    "id": "office-of-space-commerce",
+    "verifiedAt": "2026-12-26",
+    "sourceUrls": [
+      "https://space.commerce.gov/osc-leolabs-partner-to-deliver-first-ever-commercial-data-for-tracss/"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "leolabs",
+    "verifiedAt": "2026-12-26",
+    "sourceUrls": [
+      "https://leolabs.space/about/",
+      "https://www.leolabs.space/wp-content/uploads/2021/06/LeoLabs-Series-B-Press-Release-Final-Version-03-June-2021.pdf#page=3",
+      "https://space.commerce.gov/osc-leolabs-partner-to-deliver-first-ever-commercial-data-for-tracss/"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "office-of-space-commerce",
+    "target": "leolabs",
+    "type": "partnership",
+    "label": "LeoLabs Federalと1年間の共同研究開発協定（CRADA）を締結。TraCSSの運用環境に民間の軌道データを取り込む",
+    "labelEn": "Signed a one-year CRADA with LeoLabs Federal to ingest commercial ephemeris data into the TraCSS production system",
+    "year": 2026,
+    "announcedAt": "2026-12-18",
+    "verifiedAt": "2026-12-26",
+    "sourceUrl": "https://space.commerce.gov/osc-leolabs-partner-to-deliver-first-ever-commercial-data-for-tracss/"
+  },
+  {
+    "kind": "new-node",
+    "id": "antariksh-vc-fund",
+    "verifiedAt": "2026-12-26",
+    "sourceUrls": [
+      "https://www.sidbiventure.co.in/antariksh_venture_capital_fund.html",
+      "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353743&reg=3&lang=1"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "antariksh-vc-fund",
+    "target": "dhruva-space",
+    "type": "investment",
+    "label": "5億9,990万ルピーの投資実行をインド政府が国会答弁で公表",
+    "labelEn": "India’s government disclosed an executed INR 59.99 crore investment in a parliamentary reply",
+    "year": 2026,
+    "announcedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
+    "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353743&reg=3&lang=1"
+  },
+  {
+    "kind": "new-link",
+    "source": "antariksh-vc-fund",
+    "target": "satsure",
+    "type": "investment",
+    "label": "5億9,970万ルピーの投資実行をインド政府が国会答弁で公表",
+    "labelEn": "India’s government disclosed an executed INR 59.97 crore investment in a parliamentary reply",
+    "year": 2026,
+    "announcedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
+    "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353743&reg=3&lang=1"
+  },
+  {
+    "kind": "new-node",
+    "id": "beijing-future-navigation",
+    "verifiedAt": "2026-12-26",
+    "sourceUrls": [
+      "https://www.wuhan.gov.cn/sy/whyw/202612/t20261223_2901884.shtml",
+      "https://www.cnsa.gov.cn/n6758823/n6758838/c6803249/content.html"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "beijing-future-navigation",
+    "target": "expace",
+    "type": "launch-contract",
+    "label": "快舟1号甲が微厘空間07組01・02星を酒泉から打ち上げ、予定軌道へ投入",
+    "labelEn": "Kuaizhou-1A launched Weili Kongjian Group 07 satellites 01 and 02 from Jiuquan into their intended orbit",
+    "year": 2026,
+    "announcedAt": "2026-12-22",
+    "verifiedAt": "2026-12-26",
+    "sourceUrl": "https://www.wuhan.gov.cn/sy/whyw/202612/t20261223_2901884.shtml"
+  },
+  {
+    "kind": "new-node",
+    "id": "spacebel",
+    "verifiedAt": "2026-12-26",
+    "sourceUrls": [
+      "https://www.spacebel.com/",
+      "https://www.spacebel.com/en/contact-us",
+      "https://www.spacebel.com/en/news/the_first_%E2%80%98made_in_belgium%E2%80%99_commercial_satellite_for_the_democratic_republic_of_the_congo_a_landmark_contract_for_spacebel_000260/14",
+      "https://www.spacebel.com/news/RDC-SAT-Official-Launch-of-the-Project-and-VIP-Visit-to-SPACEBEL"
+    ]
+  },
+  {
+    "kind": "new-node",
+    "id": "drc-higher-education-ministry",
+    "verifiedAt": "2026-12-26",
+    "sourceUrls": [
+      "https://www.spacebel.com/en/news/the_first_%E2%80%98made_in_belgium%E2%80%99_commercial_satellite_for_the_democratic_republic_of_the_congo_a_landmark_contract_for_spacebel_000260/14"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "drc-higher-education-ministry",
+    "target": "spacebel",
+    "type": "customer",
+    "label": "地球観測衛星RDC-SATの供給、運用開始支援、保守に関する契約を締結",
+    "labelEn": "Signed contracts for the supply, commissioning, servicing and maintenance of the RDC-SAT Earth observation satellite",
+    "year": 2026,
+    "announcedAt": "2026-06-17",
+    "verifiedAt": "2026-12-26",
+    "sourceUrl": "https://www.spacebel.com/en/news/the_first_%E2%80%98made_in_belgium%E2%80%99_commercial_satellite_for_the_democratic_republic_of_the_congo_a_landmark_contract_for_spacebel_000260/14"
+  },
+  {
+    "kind": "new-node",
+    "id": "nec-xon",
+    "verifiedAt": "2026-12-26",
+    "sourceUrls": [
+      "https://www.eutelsat.com/media-press/media-centre/news/eutelsat-and-nec-xon-seal-agreement-eutelsat-oneweb-capacity"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "nec-xon",
+    "target": "eutelsat-oneweb",
+    "type": "customer",
+    "label": "サブサハラ・アフリカの企業向けにOneWebの低軌道衛星通信容量を複数年契約で調達",
+    "labelEn": "Signed a multiyear deal for OneWeb low Earth orbit capacity to serve enterprises in sub-Saharan Africa",
+    "year": 2024,
+    "announcedAt": "2024-03-21",
+    "verifiedAt": "2026-12-26",
+    "sourceUrl": "https://www.eutelsat.com/media-press/media-centre/news/eutelsat-and-nec-xon-seal-agreement-eutelsat-oneweb-capacity"
+  },
+  {
+    "kind": "new-node",
+    "id": "heo",
+    "verifiedAt": "2026-12-26",
+    "sourceUrls": [
+      "https://www.heospace.com/stories/heo-raises-us-25-million-to-expand-the-worlds-largest-commercial-non-earth-imaging-network-into-geo",
+      "https://www.heospace.com/stories/heo-appoints-former-nasa-executive-charity-weeden-to-lead-u-s-operations-as-demand-for-space-intelligence-grows"
+    ]
+  },
+  {
     "kind": "new-node",
     "id": "satim",
     "verifiedAt": "2026-12-24",

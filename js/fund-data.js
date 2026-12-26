@@ -267,6 +267,7 @@ window.FUND_DATA = {
     },
   ],
   recent: [
+    {"date":"2026-12-21","text":"キオクシアが自己再生SSDの補助金交付決定と研究開発開始を発表。アクセルスペースとSpace BDが用途・仕様・地上試験に関して助言する。","textEn":"Kioxia announced grant approval and the start of R&D on a self-recovering SSD. Axelspace and Space BD advise on use cases, specifications and ground testing.","sourceUrl":"https://www.kioxia.com/ja-jp/about/news/2026/20261221-1.html","verifiedAt":"2026-12-26"},
     { date: '2026-12-02', text: '第2期の小型SAR衛星の軌道上実証について、SynspectiveがJAXAから補助金交付決定通知書を受領。交付決定額は12億9,939万7,000円（2029年3月末までの補助事業期間、間接経費含む）。' },
     { date: '2026-10-16', text: '第3期「LEO拠点リブースト技術」の採択結果を公表。代表機関は日本低軌道社中。採択と契約締結・交付決定を区別して記載。' },
     { date: '2026-09', text: '第2期の追加公募が開始。ロケット部品・コンポーネント等は11月19日正午、衛星データ利用システム実装加速化事業は11月26日正午が締切（2026年10月19日確認）。' },
