@@ -1,5 +1,111 @@
 window.UPDATE_HISTORY = [
   {
+    "kind": "node-update",
+    "id": "rocket-lab",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-28",
+    "sourceUrls": [
+      "https://rocketlabcorp.com/updates/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch-and-nbsp/"
+    ],
+    "before": {
+      "description": "Electron・HASTEによる打上げと衛星・部品製造を展開。2026年10月14日、Neutronの初飛行予定を2027年へ変更した。Synspectiveとは追加20回のElectron専用打上げ契約を締結。 2026年12月17日（米国時間）にIridiumの買収を完了し、低軌道衛星通信網の運用を事業に加えた。",
+      "descriptionEn": "Provides Electron/HASTE launches and space systems. On October 14, 2026, moved Neutron's expected debut to 2027. Signed 20 additional dedicated Electron launches with Synspective. On December 17, 2026 (U.S. time), it closed the Iridium acquisition, adding operation of a low Earth orbit satellite communications network."
+    },
+    "after": {
+      "description": "Electron・HASTEによる打上げと衛星・部品製造を展開。2026年10月14日、Neutronの初飛行予定を2027年へ変更した。Synspectiveとは追加20回のElectron専用打上げ契約を締結。 2026年12月17日（米国時間）にIridiumの買収を完了し、低軌道衛星通信網の運用を事業に加えた。 2026年はElectronとHASTEの計26ミッションすべてに成功し、年間最多を更新。最終便はマヒアから顧客非公表の地球観測衛星1機を高度470kmの低軌道に投入した。",
+      "descriptionEn": "Provides Electron/HASTE launches and space systems. On October 14, 2026, moved Neutron's expected debut to 2027. Signed 20 additional dedicated Electron launches with Synspective. On December 17, 2026 (U.S. time), it closed the Iridium acquisition, adding operation of a low Earth orbit satellite communications network. In 2026 it set a company record with 26 Electron and HASTE missions, all successful. The final flight deployed one Earth observation satellite for an undisclosed customer into a 470 km low Earth orbit from Mahia."
+    }
+  },
+  {
+    "kind": "node-update",
+    "id": "geespace",
+    "fields": [
+      "description",
+      "descriptionEn"
+    ],
+    "verifiedAt": "2026-12-28",
+    "sourceUrls": [
+      "https://gxt.shandong.gov.cn/art/2026/12/27/art_15164_10380876.html"
+    ],
+    "before": {
+      "description": "吉利系の衛星企業で、低軌道衛星網GEESATCOMを運用する。工業情報化部は2026年8月、同衛星網を使ったIoT接続サービスの2年間の商用試験を承認。青島の全額出資子会社が衛星の追跡・管制・運用を担う。",
+      "descriptionEn": "Geely-affiliated operator of the GEESATCOM low Earth orbit constellation. In August 2026, China’s industry ministry approved a two-year commercial satellite IoT trial using the network. Its wholly owned Qingdao subsidiary manages spacecraft tracking and operations."
+    },
+    "after": {
+      "description": "吉利系の衛星企業で、低軌道衛星網GEESATCOMを運用する。工業情報化部は2026年8月、同衛星網を使ったIoT接続サービスの2年間の商用試験を承認。青島の全額出資子会社が衛星の追跡・管制・運用を担う。 2026年12月27日、東方航天港を拠点とする捷龍3号の海上打上げで、第7陣のIoT通信衛星12機が予定軌道に入った。",
+      "descriptionEn": "Geely-affiliated operator of the GEESATCOM low Earth orbit constellation. In August 2026, China’s industry ministry approved a two-year commercial satellite IoT trial using the network. Its wholly owned Qingdao subsidiary manages spacecraft tracking and operations. On December 27, 2026, a Smart Dragon-3 sea launch supported by Oriental Spaceport placed its seventh batch of 12 IoT communications satellites into their planned orbit."
+    }
+  },
+  {
+    "kind": "new-link",
+    "source": "geespace",
+    "target": "oriental-spaceport",
+    "type": "partnership",
+    "label": "東方航天港が、吉利星座第7陣のIoT通信衛星12機を軌道投入した捷龍3号の海上打上げを支援",
+    "labelEn": "Oriental Spaceport supported the Smart Dragon-3 sea launch that placed 12 satellites from Geespace’s seventh batch into their planned orbit",
+    "year": 2026,
+    "announcedAt": "2026-12-27",
+    "verifiedAt": "2026-12-28",
+    "sourceUrl": "https://gxt.shandong.gov.cn/art/2026/12/27/art_15164_10380876.html"
+  },
+  {
+    "kind": "new-node",
+    "id": "zte",
+    "verifiedAt": "2026-12-28",
+    "sourceUrls": [
+      "https://www.zte.com.cn/china/about/news/20261217C1.html",
+      "https://www.zte.com.cn/global/about/corporate_information.html"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "china-mobile",
+    "target": "zte",
+    "type": "partnership",
+    "label": "中国移動が主導する「中国移動03星」を深圳東方紅と共同開発。携帯端末と衛星の直接通信などの実証機は12月16日に軌道投入",
+    "labelEn": "Co-developed China Mobile 03 with Shenzhen Dongfanghong under China Mobile’s lead. The satellite, designed to test direct-to-device connectivity and other technologies, reached orbit on December 16",
+    "year": 2026,
+    "announcedAt": "2026-12-17",
+    "verifiedAt": "2026-12-28",
+    "sourceUrl": "https://www.zte.com.cn/china/about/news/20261217C1.html"
+  },
+  {
+    "kind": "new-node",
+    "id": "nigcomsat",
+    "verifiedAt": "2026-12-28",
+    "sourceUrls": [
+      "https://www.thalesaleniaspace.com/en/press-releases/thales-alenia-space-wins-nigcomsat-contract-build-nigcomsat-2a-geostationary",
+      "https://nigcomsat.gov.ng/news/nigcomsat-rejects-attempts-to-discredit-nigcomsat-2a-and-nigcomsat-2b-procurement-process"
+    ]
+  },
+  {
+    "kind": "new-link",
+    "source": "nigcomsat",
+    "target": "thales-alenia-space",
+    "type": "customer",
+    "label": "静止通信衛星NigComSat-2Aの開発契約を締結。西・中部アフリカから南部アフリカをカバーする計画",
+    "labelEn": "Signed a contract to develop the NigComSat-2A geostationary communications satellite, designed to cover West and Central Africa through Southern Africa",
+    "year": 2026,
+    "announcedAt": "2026-09-14",
+    "verifiedAt": "2026-12-28",
+    "sourceUrl": "https://www.thalesaleniaspace.com/en/press-releases/thales-alenia-space-wins-nigcomsat-contract-build-nigcomsat-2a-geostationary"
+  },
+  {
+    "kind": "new-link",
+    "source": "esa",
+    "target": "thales-alenia-space",
+    "type": "customer",
+    "label": "イタリアの地球観測計画IRIDE向けにNimbus SAR衛星6機を1億700万ユーロで追加発注し、SAR衛星の発注総数は12機に",
+    "labelEn": "Signed a €107 million contract for six additional Nimbus SAR satellites for Italy’s IRIDE Earth observation program, bringing the total number of SAR satellites ordered to 12",
+    "year": 2024,
+    "announcedAt": "2024-10-16",
+    "verifiedAt": "2026-12-28",
+    "sourceUrl": "https://www.thalesaleniaspace.com/en/press-releases/esa-orders-6-additional-radar-based-satellites-thales-alenia-space-iride-earth"
+  },
+  {
     "kind": "new-node",
     "id": "satim",
     "verifiedAt": "2026-12-24",
