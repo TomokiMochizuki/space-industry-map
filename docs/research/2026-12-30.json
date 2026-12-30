@@ -1,0 +1,120 @@
+{
+  "verifiedAt": "2026-12-30",
+  "coverage": "Live searches started with December 24–30 JST across Japan, Taiwan, China, South Korea, India, Oceania, Europe, North America, Latin America, Africa and the Middle East. The December 15–24 research entries, the November 30 and October 19 checkpoints and supplied PRs #20 and #21 guided targeted backfill. Findings were checked against the graph, genre and fund data and the update history.",
+  "notes": [
+    "CNES confirmed successful orbital deployment on VV31. ASI confirmed that the launch brought IRIDE to 45 satellites in orbit. The six launched satellites were the first Nimbus SAR batch. PR #21 covers the separate October 2024 order for six additional satellites and gives the launch as scheduled at its cutoff.",
+    "TASA confirmed that FS-8B left its integration facility on December 28 for launch preparations. February 2027 is the target for its SpaceX rideshare. The signed CesiumAstro supply contract is for the separate B5G communications program.",
+    "InspeCity announced a signed 17-unit contract on December 3. Flight units remain subject to qualification and customer authorization to proceed. The supply relationship resurfaced during the late-December review.",
+    "December reporting on Lightspeed prompted backfill of the 14 signed Falcon 9 launches based on Telesat’s own account. The reported withdrawal of SpaceX’s FCC deferral request could not be verified from the accessible joint filing and is omitted. A potential additional launch is outside the recorded 14.",
+    "PR #20 covers Starship Flight 16, Kioxia, Space Sampo, OSC–LeoLabs, Weili Kongjian, Antariksh, RDC-SAT, NEC XON and HEO. PR #21 also covers Rocket Lab’s annual launch record, Geespace, ZTE and NigComSat-2A. The unnamed customer in Rocket Lab’s launch announcement was kept unnamed.",
+    "The existing graph covers India’s national Earth observation consortium. India’s December 24 parliamentary answer confirms three satellite service authorizations and states that commercial operation is subject to further conditions. NASRDA reported signed MoUs at the Abuja conference but did not attribute individual scopes to specific counterparties in its notice. Reporting on Arab Satellite 813 data access and the Kuaizhou-12 test did not yield matching participant releases."
+  ],
+  "evidence": [
+    {
+      "kind": "node-update",
+      "id": "asi",
+      "fields": [
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2026-12-30",
+      "sourceUrls": [
+        "https://www.asi.it/2026/12/iride-lanciati-i-primi-sei-satelliti-radar-nimbus-con-vega-c/",
+        "https://www.esa.int/it/articoli/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride"
+      ],
+      "before": {
+        "description": "イタリアの宇宙機関。11億ユーロ規模の地球観測コンステレーション「IRIDE」をESAと共同で推進し、国内73社が参画する。",
+        "descriptionEn": "Italy's space agency. Together with ESA it promotes IRIDE, a 1.1-billion-euro Earth observation constellation program involving 73 Italian companies."
+      },
+      "after": {
+        "description": "イタリアの宇宙機関。ESAと共同で11億ユーロ規模の地球観測計画「IRIDE」を推進する。2026年12月28日に最初のNimbus SAR衛星6機がVega-Cで軌道に入り、IRIDE全体の軌道上衛星は45機になった。",
+        "descriptionEn": "Italy’s space agency. It advances the €1.1 billion IRIDE Earth observation program with ESA. On December 28, 2026, the first six Nimbus SAR satellites reached orbit on Vega-C, bringing the total number of IRIDE satellites in orbit to 45."
+      }
+    },
+    {
+      "kind": "new-node",
+      "id": "taiwan-space-agency",
+      "verifiedAt": "2026-12-30",
+      "sourceUrls": [
+        "https://www.tasa.org.tw/zh-TW/about-tasa/introduction",
+        "https://www.tasa.org.tw/zh-TW/announcements/detail/80d3e56c-7bf8-41a8-ac9e-5edd1f058916",
+        "https://www.cesiumastro.com/press-release/cesiumastro-to-deliver-space-payloads-and-ground-systems-for-taiwans-first-national-communications-satellite-constellation"
+      ]
+    },
+    {
+      "kind": "new-node",
+      "id": "inspecity",
+      "verifiedAt": "2026-12-30",
+      "sourceUrls": [
+        "https://www.inspecity.com/in-the-news/inspecity-signs-first-international-commercial-contract-with-taiwan%E2%80%99s-letscom-for-17-satellite-propulsion-systems"
+      ]
+    },
+    {
+      "kind": "new-node",
+      "id": "letscom",
+      "verifiedAt": "2026-12-30",
+      "sourceUrls": [
+        "https://www.inspecity.com/in-the-news/inspecity-signs-first-international-commercial-contract-with-taiwan%E2%80%99s-letscom-for-17-satellite-propulsion-systems"
+      ]
+    },
+    {
+      "kind": "new-link",
+      "source": "asi",
+      "target": "avio",
+      "type": "launch-contract",
+      "label": "Avioが12月28日、ASIが保有するIRIDE計画向けにThales Alenia Space製のNimbus SAR衛星6機をVega-C（VV31）で軌道投入",
+      "labelEn": "On December 28, Avio orbited six Thales Alenia Space-built Nimbus SAR satellites for ASI’s IRIDE program on Vega-C flight VV31",
+      "year": 2026,
+      "announcedAt": "2026-12-28",
+      "sourceUrl": "https://cnes.fr/communiques/lancement-reussi-de-9eme-mission-de-vega-c-succes-de-mise-orbite-de-6-satellites",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "kind": "new-link",
+      "source": "taiwan-space-agency",
+      "target": "spacex",
+      "type": "launch-contract",
+      "label": "光学地球観測衛星FS-8Bを米国へ向けて搬出。SpaceXのTransporter-19相乗り便で2027年2月の打上げを目指す",
+      "labelEn": "Dispatched the FS-8B optical Earth observation satellite to the United States for launch preparations. The target is a February 2027 launch on SpaceX’s Transporter-19 rideshare",
+      "year": 2026,
+      "announcedAt": "2026-12-28",
+      "sourceUrl": "https://www.tasa.org.tw/zh-TW/announcements/detail/80d3e56c-7bf8-41a8-ac9e-5edd1f058916",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "kind": "new-link",
+      "source": "letscom",
+      "target": "inspecity",
+      "type": "customer",
+      "label": "衛星用推進装置GITA-mとGITA-sを計17基調達する契約を締結。飛行用機器は適格性確認とLETSCOMの作業開始承認が条件",
+      "labelEn": "Signed a contract for a total of 17 GITA-m and GITA-s satellite propulsion systems. Flight units are subject to qualification and LETSCOM’s authorization to proceed",
+      "year": 2026,
+      "announcedAt": "2026-12-03",
+      "sourceUrl": "https://www.inspecity.com/in-the-news/inspecity-signs-first-international-commercial-contract-with-taiwan%E2%80%99s-letscom-for-17-satellite-propulsion-systems",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "kind": "new-link",
+      "source": "taiwan-space-agency",
+      "target": "cesiumastro",
+      "type": "customer",
+      "label": "低軌道通信衛星B5G向けに衛星搭載の通信ペイロードと地上利用者端末の供給を契約",
+      "labelEn": "Contracted for space communications payloads and ground user terminals for the B5G low Earth orbit communications program",
+      "year": 2025,
+      "announcedAt": "2025-04-01",
+      "sourceUrl": "https://www.cesiumastro.com/press-release/cesiumastro-to-deliver-space-payloads-and-ground-systems-for-taiwans-first-national-communications-satellite-constellation",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "kind": "new-link",
+      "source": "telesat",
+      "target": "spacex",
+      "type": "launch-contract",
+      "label": "低軌道通信衛星群Lightspeed向けのFalcon 9打上げ14回を契約",
+      "labelEn": "Contracted 14 Falcon 9 launches for the Lightspeed low Earth orbit communications constellation",
+      "year": 2023,
+      "sourceUrl": "https://www.telesat.com/blog/why-the-telesat-lightspeed-network-is-so-efficient/",
+      "verifiedAt": "2026-12-30"
+    }
+  ]
+}
