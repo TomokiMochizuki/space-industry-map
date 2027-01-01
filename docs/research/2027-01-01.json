@@ -1,0 +1,141 @@
+{
+  "verifiedAt": "2027-01-01",
+  "coverage": "Live searches started with December 26, 2026–January 1, 2027 JST and covered Japan, Taiwan, China, South Korea, India, Oceania, Europe, North America, Latin America, Africa and the Middle East. The December 15–24 research entries and the November 30 and October 19 checkpoints guided targeted backfill. Findings were compared with the graph, genre and fund data, update history, and the supplied open PRs #20–22.",
+  "notes": [
+    "Iris 2 announced that CONSOB resumed review of the tender offer document effective December 31, with the review period due to expire January 7. The review deadline is a procedural date and the tender offer remains proposed.",
+    "SpaceLaunch’s January 27 award announcement identifies the contract counterparty and Avio as the launch vehicle provider. INPE subsequently gave September 2027 as the target. December IRIDE coverage prompted a check of other Vega-C customers. The contract date field follows the supplier’s public announcement.",
+    "December sector recaps surfaced the signed November 2025 Eutelsat–Paratus agreement and the September 2026 Altair-Next Gen announcement. Paratus confirmed that it launched service in Namibia in October 2026. The $1 billion Altair-Next Gen figure describes the announced program. WAM describes MaiaSpace as the preferred provider subject to commercial availability.",
+    "Australia’s proposed W-7 airspace notice prompted a review of the mission pages. Varda and Southern Launch confirm W-7’s return, using U.S. and Australian local dates respectively. Varda confirms returns of W-8 and W-9. The 20-return agreement was signed in 2025.",
+    "IRIDE/VV31, FS-8B, the TASA communications supply contract, InspeCity–LETSCOM, Telesat–SpaceX, Geespace, Rocket Lab’s year-end launch tally and Starship Flight 16 already appear in supplied open PRs. The checkout covers Starliner-1’s target, Amazon Leo’s launch orders, India’s Skyroot orbital debut and Japan’s December Mitsubishi Electric–Starlab investment.",
+    "The Lunarlink FCC attachments and the SpaceX announcement could not be opened in the available web results. OneWeb capacity for Ukraine and Shengfan’s flexible solar-array test lacked accessible matching primary announcements. The Japan SDA notice gives a future launch date."
+  ],
+  "evidence": [
+    {
+      "kind": "node-update",
+      "id": "avio",
+      "fields": [
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2027-01-01",
+      "sourceUrls": [
+        "https://www.iceye.com/iceye-announces-an-all-cash-public-tender-offer-in-respect-of-all-ordinary-shares-of-avio-to-create-a-european-sovereign-space-and-defense-champion",
+        "https://www.iceye.com/hubfs/Comunicato%20stampa%20relativo%20al%20deposito%20del%20Documento%20di%20Offerta%20presso%20CONSOB%20%2807.12.2026%29%20%5BITA%5D.pdf#page=1"
+      ],
+      "before": {
+        "description": "イタリアの推進・打上げ機大手で、小型ロケットVegaシリーズの主契約企業。2025年以降はVegaの商業打上げサービスを自社で展開する。 ICEYE傘下のIris 2がAvio全普通株を対象とする公開買付けの書類を提出。2026年12月16日、イタリアの証券規制当局CONSOBは追加情報の取得に向け、承認審査期間の進行を最長15日間停止した。買付けは審査段階。",
+        "descriptionEn": "An Italian propulsion and launch vehicle company and the prime contractor for the Vega small launcher series. From 2025 it markets Vega commercial launch services on its own. ICEYE subsidiary Iris 2 filed documents for a proposed public tender offer for all Avio ordinary shares. On December 16, 2026, Italy’s securities regulator CONSOB paused the approval review period for up to 15 days to obtain additional information. The offer remains under review."
+      },
+      "after": {
+        "description": "イタリアの推進・打上げ機大手で、小型ロケットVegaシリーズの主契約企業。2025年以降はVegaの商業打上げサービスを自社で展開する。ICEYE傘下のIris 2がAvio全普通株を対象とする公開買付けの書類を提出。イタリアの証券規制当局CONSOBは2026年12月31日付で承認審査を再開した。公表された審査期限は2027年1月7日で、買付けは審査段階。",
+        "descriptionEn": "An Italian propulsion and launch vehicle company and the prime contractor for the Vega small launcher series. From 2025 it markets Vega commercial launch services on its own. ICEYE subsidiary Iris 2 filed documents for a proposed public tender offer for all Avio ordinary shares. Italy’s securities regulator CONSOB resumed its review of the offer document effective December 31, 2026. The published review deadline is January 7, 2027, and the offer remains under review."
+      }
+    },
+    {
+      "kind": "node-update",
+      "id": "varda-space",
+      "fields": [
+        "description",
+        "descriptionEn"
+      ],
+      "verifiedAt": "2027-01-01",
+      "sourceUrls": [
+        "https://www.varda.com/mission/w-8",
+        "https://www.varda.com/mission/w-9",
+        "https://www.varda.com/mission/w-7",
+        "https://www.southernlaunch.space/mission-overview-w7"
+      ],
+      "before": {
+        "description": "微小重力環境での医薬品製造と再突入カプセルによる回収を行う企業で、カプセルは米軍の極超音速試験プラットフォームとしても活用されている。2026年は1月のW-5（自社開発衛星バスの初飛行）と5月のW-6（空軍研究所のPrometheusプログラム）の2回の再突入に成功し、通算6ミッションを完了。2025年7月のシリーズC（1億8,700万ドル）を含め累計3億2,900万ドルを調達している。",
+        "descriptionEn": "Varda Space Industries manufactures pharmaceuticals in microgravity and returns them via reentry capsules, which double as hypersonic testbeds for the US military. The company completed its fifth and sixth missions in 2026 — W-5 in January (first flight of its in-house satellite bus) and W-6 in May under the Air Force Research Laboratory's Prometheus program — landing at Koonibba Test Range in Australia. It has raised $329M in total, including a $187M Series C in July 2025."
+      },
+      "after": {
+        "description": "微小重力環境での医薬品製造と再突入カプセルによる回収を行う企業で、カプセルは米軍の極超音速試験プラットフォームとしても活用されている。2026年後半にW-8、W-9、W-7が帰還した。W-7は医薬品の結晶化実験を実施し、豪州のクーニッバ試験場に着陸した。2025年7月のシリーズC（1億8,700万ドル）を含め累計3億2,900万ドルを調達している。",
+        "descriptionEn": "Varda Space Industries manufactures pharmaceuticals in microgravity and returns them via reentry capsules, which also serve as hypersonic testbeds for the U.S. military. W-8, W-9, and W-7 returned in late 2026. W-7 conducted a pharmaceutical crystallization experiment and landed at Australia’s Koonibba Test Range. Varda has raised $329 million in total, including a $187 million Series C in July 2025."
+      }
+    },
+    {
+      "kind": "new-node",
+      "id": "inpe",
+      "verifiedAt": "2027-01-01",
+      "sourceUrls": [
+        "https://www.gov.br/inpe/pt-br/acesso-a-informacao/perguntas-frequentes/sobre-o-inpe/",
+        "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/inpe-realiza-operacoes-de-preparacao-para-o-lancamento-do-amazonia-1b"
+      ]
+    },
+    {
+      "kind": "new-node",
+      "id": "spacelaunch",
+      "verifiedAt": "2027-01-01",
+      "sourceUrls": [
+        "https://www.spacelaunch.space/latestnews"
+      ]
+    },
+    {
+      "kind": "new-node",
+      "id": "paratus-group",
+      "verifiedAt": "2027-01-01",
+      "sourceUrls": [
+        "https://www.eutelsat.com/media-press/media-centre/news/eutelsat-and-paratus-sign-new-agreement-expand-leo-connectivity",
+        "https://paratus.africa/namibia/news/paratus-namibia-launches-eutelsat-oneweb-leo/"
+      ]
+    },
+    {
+      "kind": "new-node",
+      "id": "marlan-space",
+      "verifiedAt": "2027-01-01",
+      "sourceUrls": [
+        "https://www.ihcuae.com/",
+        "https://www.wam.ae/en/article/c25ry3z-marlan-space-loft-orbital-build-world%E2%80%99s-largest"
+      ]
+    },
+    {
+      "kind": "new-link",
+      "source": "inpe",
+      "target": "spacelaunch",
+      "type": "launch-contract",
+      "label": "地球観測衛星Amazonia-1Bの打上げ関連サービスを発注。SpaceLaunchがミッション管理と機体統合を担当し、AvioのVega-Cで2027年に打上げ予定",
+      "labelEn": "Awarded launch services for the Amazonia-1B Earth observation satellite. SpaceLaunch will manage the mission and vehicle integration for a planned 2027 launch on Avio’s Vega-C",
+      "year": 2026,
+      "announcedAt": "2026-01-27",
+      "verifiedAt": "2027-01-01",
+      "sourceUrl": "https://www.spacelaunch.space/latestnews"
+    },
+    {
+      "kind": "new-link",
+      "source": "eutelsat-oneweb",
+      "target": "paratus-group",
+      "type": "partnership",
+      "label": "南アフリカ、アンゴラ、ナミビア、ボツワナ、ザンビアでOneWeb低軌道衛星通信の提供を拡大する複数年契約を締結",
+      "labelEn": "Signed a multi-year agreement to expand OneWeb low Earth orbit connectivity in South Africa, Angola, Namibia, Botswana, and Zambia",
+      "year": 2025,
+      "announcedAt": "2025-11-12",
+      "verifiedAt": "2027-01-01",
+      "sourceUrl": "https://www.eutelsat.com/media-press/media-centre/news/eutelsat-and-paratus-sign-new-agreement-expand-leo-connectivity"
+    },
+    {
+      "kind": "new-link",
+      "source": "varda-space",
+      "target": "southern-launch",
+      "type": "customer",
+      "label": "南オーストラリア州クーニッバ試験場で2028年までに追加20回の宇宙機帰還を支援する契約を締結",
+      "labelEn": "Signed an agreement to support 20 additional spacecraft returns at South Australia’s Koonibba Test Range through 2028",
+      "year": 2025,
+      "announcedAt": "2025-09-30",
+      "verifiedAt": "2027-01-01",
+      "sourceUrl": "https://www.varda.com/announcements/varda-and-southern-launch-announce-agreement-for-20-reentries-from-orbit-through"
+    },
+    {
+      "kind": "new-link",
+      "source": "marlan-space",
+      "target": "loft-orbital",
+      "type": "partnership",
+      "label": "Altair-Next Genの共同計画を発表。フランスで10億ドル規模の衛星インフラ計画を主導し、衛星はアブダビの合弁会社Orbitworksで製造する計画",
+      "labelEn": "Jointly announced Altair-Next Gen, a $1 billion satellite infrastructure program in France, with spacecraft manufacturing planned at their Orbitworks joint venture in Abu Dhabi",
+      "year": 2026,
+      "announcedAt": "2026-09-09",
+      "verifiedAt": "2027-01-01",
+      "sourceUrl": "https://www.wam.ae/en/article/c25ry3z-marlan-space-loft-orbital-build-world%E2%80%99s-largest"
+    }
+  ]
+}
